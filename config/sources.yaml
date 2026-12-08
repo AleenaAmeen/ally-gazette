@@ -11,7 +11,10 @@ world:
 india:
   - { outlet: "BBC",            url: "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml" }
   - { outlet: "The Hindu",      url: "https://www.thehindu.com/news/national/feeder/default.rss" }
-  - { outlet: "Indian Express", url: "https://indianexpress.com/section/india/feed/" }
+  # Indian Express blocks GitHub's servers (403, probe 2026-12-09), so it was replaced by the three below
+  - { outlet: "Hindustan Times", url: "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml" }
+  - { outlet: "India Today",     url: "https://www.indiatoday.in/rss/1206578" }
+  - { outlet: "The Print",       url: "https://theprint.in/category/india/feed/" }
   - { outlet: "NDTV",           url: "https://feeds.feedburner.com/ndtvnews-india-news" }
   - { outlet: "Siasat",         url: "https://www.siasat.com/news/india/feed/" }
   - { outlet: "Google News",    url: "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-IN&gl=IN&ceid=IN:en" }
