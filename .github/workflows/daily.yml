@@ -34,7 +34,7 @@ jobs:
         continue-on-error: true
         with:
           ref: gh-pages
-          path: .tmp/out/site
+          path: .tmp/pages
 
       - uses: actions/setup-python@v6
         with:
@@ -56,7 +56,8 @@ jobs:
           NASA_API_KEY: ${{ secrets.NASA_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          rm -rf .tmp/out/site/.git
+          mkdir -p .tmp/out/site
+          if [ -d .tmp/pages ]; then rsync -a --exclude .git .tmp/pages/ .tmp/out/site/; fi
           ARGS=""
           if [ -n "${{ inputs.day }}" ]; then ARGS="$ARGS --day ${{ inputs.day }}"; fi
           if [ "${{ inputs.deliver }}" = "false" ]; then ARGS="$ARGS --no-deliver"; fi
@@ -78,7 +79,7 @@ jobs:
           git config user.name "ally-gazette-bot"
           git config user.email "ally-gazette-bot@users.noreply.github.com"
           git add state/history.json
-          git diff --cached --quiet || (git commit -m "state: edition $(date +%F)" && git push)
+          git diff --cached --quiet || (git commit -m "state: edition $(TZ=Asia/Kolkata date +%F)" && git push)
 
       - name: Telegram alert on failure
         if: failure()

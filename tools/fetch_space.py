@@ -25,7 +25,7 @@ def run() -> dict:
         log.warning("launches failed: %s", e)
         failed.append("launches")
     try:
-        key = os.environ.get("NASA_API_KEY", "DEMO_KEY")
+        key = os.environ.get("NASA_API_KEY") or "DEMO_KEY"  # unset secrets arrive as ""
         j = get(f"https://api.nasa.gov/planetary/apod?api_key={key}", timeout=30).json()
         data["apod"] = {"title": j.get("title"), "url": j.get("url"), "media": j.get("media_type"),
                         "explanation": (j.get("explanation") or "")[:400]}
