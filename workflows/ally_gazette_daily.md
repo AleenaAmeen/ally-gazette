@@ -1,0 +1,81 @@
+# Workflow: Ally Gazette daily edition
+
+## Objective
+Build a 1–2 page daily news brief ("Ally Gazette") from free, reputable sources and deliver it to: iPhone widget, Windows desktop widget, Telegram, Gmail and a web page on GitHub Pages. It runs automatically on GitHub Actions at about 06:13 IST every day.
+
+## Pipeline (tools/)
+| Step | Tool | Output |
+|---|---|---|
+| Fetch news feeds | `fetch_rss.py` (sections from `config/sources.yaml`) | `.tmp/raw/rss.json` |
+| Fetch markets | `fetch_markets.py` (yfinance → Yahoo chart API → gold-api / er-api / CoinGecko) | `.tmp/raw/markets.json` |
+| Fetch social | `fetch_social.py` (Reddit RSS, trends24 X trends, GitHub Search, HN Algolia) | `.tmp/raw/social.json` |
+| Fetch space | `fetch_space.py` (Launch Library 2, NASA APOD) | `.tmp/raw/space.json` |
+| Fetch misc | `fetch_misc.py` (Open-Meteo, Google News watchlist, Wikipedia top, TheMealDB) | `.tmp/raw/misc.json` |
+| Rank | `cluster_rank.py`: cluster headlines, score = distinct outlets × recency, "Developing" if seen in the last 4 days | `.tmp/raw/ranked.json` |
+| Compose | `compose_edition.py` + `summarize_gemini.py`: pick items within budget, ≤3 Gemini calls, fallbacks | `.tmp/raw/edition.json` |
+| Render | `render_report.py`: HTML, email HTML, `latest.json`, `latest.txt`, `front-card.png`, archive | `.tmp/out/site/` |
+| Deliver | `deliver_telegram.py`, `deliver_email.py` | — |
+| Orchestrate | `run_edition.py` (also updates `state/history.json`) | — |
+| Source health | `probe_sources.py` | `.tmp/probe.md` |
+
+## Running it
+```
+python tools/run_edition.py --dry-run          # build locally, don't send, don't touch state
+python tools/run_edition.py --no-deliver       # build + update state, don't send
+python tools/run_edition.py --day fri          # force a weekday edition
+python tools/run_edition.py --skip-fetch       # re-render from cached .tmp/raw (fast)
+python tools/probe_sources.py                  # check every source
+```
+Open `.tmp/out/site/index.html` to view it. On GitHub: Actions → "Ally Gazette daily edition" → Run workflow. You can choose the day and turn delivery off.
+
+## Inputs (secrets: in .env locally, GitHub → Settings → Secrets and variables → Actions)
+| Name | Kind | Needed? |
+|---|---|---|
+| `GEMINI_API_KEY` | secret | Recommended. Without it, the edition shows the original headlines and skips ideas, tips and specials |
+| `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | secret | For Telegram delivery and failure alerts |
+| `GMAIL_ADDRESS`, `GMAIL_APP_PASSWORD` | secret | For email (app password needs 2-step verification) |
+| `EMAIL_TO` | secret | Optional comma list. Defaults to `GMAIL_ADDRESS` |
+| `NASA_API_KEY` | secret | Optional. `DEMO_KEY` is used otherwise, and it often returns 503 |
+| `SITE_URL` | **variable** (not secret) | e.g. `https://<user>.github.io/<repo>`. Used for links and widgets |
+
+**Privacy rule:** the repo is public (free GitHub Pages). Never put email addresses, chat IDs or keys in `config/*.yaml` or any committed file.
+
+## One-time setup
+1. **GitHub:** create a *public* repo (e.g. `ally-gazette`) and push this folder. Settings → Pages → Source: "Deploy from a branch" → `gh-pages` / root. This only works after the first run has created the branch.
+2. **Gemini:** at https://aistudio.google.com/apikey, create a key and add it as the `GEMINI_API_KEY` secret. Check which model is on the free tier and set `gemini.model` in `config/settings.yaml`.
+3. **Telegram:** message @BotFather → `/newbot` → copy the token. Send your bot any message, then open `https://api.telegram.org/bot<TOKEN>/getUpdates` and copy `chat.id`. Add both as secrets.
+4. **Gmail:** Google Account → Security → 2-Step Verification on → App passwords → create "Ally Gazette". Add `GMAIL_ADDRESS` and `GMAIL_APP_PASSWORD` as secrets.
+5. **Repo variable:** `SITE_URL` = your Pages URL.
+6. **Probe:** Actions → "Probe sources" → Run. Read the job summary table and swap out any feed that fails from GitHub's servers (see "Known source behaviour").
+7. **iPhone widget:** install *Scriptable*, paste `widgets/iphone_scriptable.js`, set `SITE`, then add a Medium or Large Scriptable widget. Optional: open the edition in Safari → Share → *Add to Home Screen* for an app icon.
+8. **Desktop widget:** install Rainmeter and copy `widgets/rainmeter/AllyGazette` to `Documents\Rainmeter\Skins\`. Set `SiteURL` in the .ini, then load the skin.
+9. **Optional pop-up:** register `widgets/windows_toast.ps1` with Task Scheduler (commands are in the file header).
+
+## Budgets and limits
+- **Length:** about 900–1,100 words (2 printed A4 pages). `render_report.py` warns above 1,100. Item counts are in `config/settings.yaml → limits`. The day special *replaces* a regular slot.
+- **Gemini:** hard limit `gemini.max_calls` (default 3): 1 cluster-merge call, 1 batched write and 1 retry.
+- **Schedule:** cron `43 0 * * *` (06:13 IST). GitHub cron often starts 5–30 minutes late. Avoid scheduling on the hour.
+- **GitHub disables crons** after 60 days of repo inactivity. The daily `state/history.json` commit keeps it active.
+
+## Known source behaviour (update as you learn)
+- **2026-12-09 (local probe):** 36/51 OK at first; after fixes, all news feeds are OK.
+  - Siasat feeds live at `/news/<section>/feed/`. `/hyderabad/feed/` returns HTML.
+  - ESA's working feed is `https://www.esa.int/rssfeed/TopNews`.
+  - **Stooq CSV now requires JavaScript, so it's unusable.** The markets fallback is the Yahoo v8 chart API plus gold-api.com, open.er-api.com and CoinGecko.
+  - **Reddit `.rss` returns 429 and then 404 for unauthenticated requests, even from home.** The social pulse automatically uses Hacker News instead. Fix this only with an approved Reddit API app.
+  - TheMealDB `filter.php?a=Indian` returns null. Search by dish name instead (done in `fetch_misc.recipes`).
+  - The NASA APOD `DEMO_KEY` often returns 503. Get a free key at api.nasa.gov.
+  - `TATAMOTORS.NS` was delisted after the demerger and replaced with `TATASTEEL.NS`.
+- **Still to check:** run the probe on GitHub Actions. Yahoo, trends24 and some Indian outlets may block datacenter IPs.
+
+## Checking the 2-page limit
+`msedge --headless=new --no-pdf-header-footer --print-to-pdf=ed.pdf file:///.../.tmp/out/site/index.html`, then count the pages.
+- 2026-12-09: the mobile CSS must be `@media screen and (...)`; otherwise it applies in print (A4 ≈ 718px) and the edition comes out as 4 pages.
+- A forced page break before page 2 left page 1 a third empty, so it was removed and the content now flows.
+- With every item at full AI length (worst case: 3 ideas plus a 10-item special), it's about 1,020 words and 2 pages. Column lists show a summary for the first item only.
+
+## Edge cases
+- One fetcher crashing → its section is hidden. The RSS fetcher crashing or 0 top stories → the run fails and sends a Telegram alert.
+- No Gemini key, or the limit is used up → the original headlines plus the first sentence of each feed summary. The footer notes "AI summaries unavailable". If a key IS set but nothing was written, a Telegram alert is sent.
+- A story covered on an earlier day is **skipped**, unless an outlet published on it after the last edition (`last_run` in history). Then it gets a "Developing" badge.
+- Platform spotlight rotates through `config/ai_platforms.yaml` without repeats until the list is exhausted.

@@ -1,0 +1,9 @@
+python-dotenv
+requests
+feedparser
+rapidfuzz
+pyyaml
+jinja2
+pillow
+yfinance
+google-genai

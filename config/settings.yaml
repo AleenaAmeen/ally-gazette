@@ -1,0 +1,75 @@
+# Ally Gazette - main settings. Safe to commit: NO personal data here.
+# Personal details (email, Telegram chat id) live only in .env / GitHub Secrets.
+
+title: "Ally Gazette"
+timezone: "Asia/Kolkata"
+city: { name: "Hyderabad", lat: 17.385, lon: 78.4867 }
+
+# Public URL of the GitHub Pages site (set after you create the repo), e.g.
+# https://<your-github-username>.github.io/ally-gazette
+# Can also be overridden by the SITE_URL env var / repo variable.
+site_url: ""
+
+gemini:
+  model: "gemini-2.5-flash"     # verify the current free-tier model in Google AI Studio
+  max_calls: 3                  # hard budget per edition (1 cluster check + 1 batched write + 1 retry)
+  temperature: 0.4
+
+# How far back to look for news (hours)
+lookback_hours: 30
+
+# Item budget per section (keeps the edition to ~2 pages / ~1,000 words)
+limits:
+  top_stories: 5
+  world: 3
+  india: 3
+  hyderabad: 3
+  tech: 4
+  space: 3
+  trends: 4
+  reddit: 3
+  x_trends: 6
+  github: 3
+  ideas: 2
+  platforms: 2
+
+# Clustering: titles with similarity >= this are the same story
+cluster_threshold: 62
+
+markets:
+  # name: [yahoo symbol, unit]. Fallbacks: Yahoo chart API, gold-api.com, open.er-api.com, CoinGecko
+  tickers:
+    "Nifty 50": ["^NSEI", "pts"]
+    "Sensex":   ["^BSESN", "pts"]
+    "S&P 500":  ["^GSPC", "pts"]
+    "Nasdaq":   ["^IXIC", "pts"]
+    "USD/INR":  ["USDINR=X", "₹"]
+    "Brent":    ["BZ=F", "$"]
+    "Bitcoin":  ["BTC-USD", "$"]
+  gold:   "GC=F"
+  silver: "SI=F"
+  nifty_movers:
+    - RELIANCE.NS
+    - TCS.NS
+    - HDFCBANK.NS
+    - INFY.NS
+    - ICICIBANK.NS
+    - HINDUNILVR.NS
+    - ITC.NS
+    - SBIN.NS
+    - BHARTIARTL.NS
+    - KOTAKBANK.NS
+    - LT.NS
+    - AXISBANK.NS
+    - BAJFINANCE.NS
+    - MARUTI.NS
+    - SUNPHARMA.NS
+    - TATASTEEL.NS
+    - TITAN.NS
+    - WIPRO.NS
+    - HCLTECH.NS
+    - ADANIENT.NS
+
+delivery:
+  telegram: true
+  email: true

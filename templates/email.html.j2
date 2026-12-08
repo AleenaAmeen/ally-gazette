@@ -1,0 +1,27 @@
+<!DOCTYPE html><html><body style="margin:0;background:#f4f2ec;font-family:Segoe UI,Arial,sans-serif;color:#191919">
+<table width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:16px">
+<table width="640" cellpadding="0" cellspacing="0" style="max-width:640px;background:#fff;border-radius:10px;overflow:hidden">
+<tr><td style="background:#14213d;color:#fff;padding:18px 22px">
+  <div style="font:700 30px Georgia,serif">Ally Gazette</div>
+  <div style="font-size:13px;opacity:.85">{{ e.date_long }} · {{ e.edition.name }}{% if e.weather %} · {{ e.weather.city }} {{ e.weather.temp }}°C {{ e.weather.desc }}{% endif %}</div>
+</td></tr>
+{% if e.markets.tiles %}<tr><td style="padding:10px 22px;font-size:13px;border-bottom:1px solid #eee">
+  {% for t in e.markets.tiles[:6] %}<span style="white-space:nowrap;margin-right:12px"><b>{{ t.name }}</b> {{ fmt_val(t) }}{% if t.change_pct is not none %} <span style="color:{{ '#0a7d28' if t.change_pct >= 0 else '#c62828' }}">{{ '▲' if t.change_pct >= 0 else '▼' }}{{ '%.2f'|format(t.change_pct|abs) }}%</span>{% endif %}</span> {% endfor %}
+</td></tr>{% endif %}
+<tr><td style="padding:14px 22px">
+  <div style="font-size:12px;letter-spacing:.08em;color:#14213d;font-weight:700">TOP STORIES</div>
+  {% for s in e.top %}<div style="padding:8px 0;border-bottom:1px solid #eee">
+    <a href="{{ s.link }}" style="color:#191919;text-decoration:none;font:700 17px Georgia,serif">{{ s.headline }}</a>
+    <div style="font-size:14px">{{ s.blurb }}</div>
+    {% if s.why %}<div style="font-size:13px;color:#555"><b style="color:#b8860b">Why it matters:</b> {{ s.why }}</div>{% endif %}
+    <div style="font-size:11px;color:#888">{{ s.n_outlets }} outlets · {{ s.outlets[:3]|join(', ') }}</div></div>{% endfor %}
+  {% for key, label in [('world','WORLD'),('india','INDIA'),('hyderabad','HYDERABAD & TELANGANA'),('tech','AI & TECH')] %}{% if e.sections[key] %}
+  <div style="font-size:12px;letter-spacing:.08em;color:#14213d;font-weight:700;margin-top:14px">{{ label }}</div>
+  {% for s in e.sections[key] %}<div style="font-size:14px;padding:3px 0">• <a href="{{ s.link }}" style="color:#191919">{{ s.headline }}</a></div>{% endfor %}
+  {% endif %}{% endfor %}
+</td></tr>
+<tr><td align="center" style="padding:6px 22px 22px">
+  <a href="{{ url }}" style="display:inline-block;background:#14213d;color:#fff;padding:11px 22px;border-radius:999px;text-decoration:none;font-weight:600">Read the full edition →</a>
+</td></tr></table>
+<div style="font-size:11px;color:#888;padding:10px">Ally Gazette · your automated daily briefing</div>
+</td></tr></table></body></html>

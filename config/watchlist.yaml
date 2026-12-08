@@ -1,0 +1,8 @@
+# Trend topics followed every day via Google News. Add/remove freely.
+topics:
+  - { label: "Gaming",   query: "GTA 6 OR \"PlayStation\" OR \"Nintendo Switch 2\"" }
+  - { label: "Gadgets",  query: "iPhone OR \"Galaxy S\" OR \"Pixel\" launch features" }
+  - { label: "Fashion",  query: "fashion trend OR \"fashion week\"" }
+  - { label: "Social",   query: "viral trend Instagram OR TikTok OR YouTube" }
+  - { label: "Movies",   query: "box office OR Tollywood OR Bollywood release" }
+  - { label: "Cricket",  query: "India cricket" }

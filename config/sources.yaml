@@ -1,0 +1,53 @@
+# RSS feeds by section. "outlet" is used to count how many distinct outlets cover a story.
+# Edit freely. Every feed is optional: if one fails, the edition still builds.
+
+world:
+  - { outlet: "BBC",         url: "https://feeds.bbci.co.uk/news/world/rss.xml" }
+  - { outlet: "Al Jazeera",  url: "https://www.aljazeera.com/xml/rss/all.xml" }
+  - { outlet: "DW",          url: "https://rss.dw.com/rdf/rss-en-world" }
+  - { outlet: "The Guardian", url: "https://www.theguardian.com/world/rss" }
+  - { outlet: "Google News", url: "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en" }
+
+india:
+  - { outlet: "BBC",            url: "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml" }
+  - { outlet: "The Hindu",      url: "https://www.thehindu.com/news/national/feeder/default.rss" }
+  - { outlet: "Indian Express", url: "https://indianexpress.com/section/india/feed/" }
+  - { outlet: "NDTV",           url: "https://feeds.feedburner.com/ndtvnews-india-news" }
+  - { outlet: "Siasat",         url: "https://www.siasat.com/news/india/feed/" }
+  - { outlet: "Google News",    url: "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-IN&gl=IN&ceid=IN:en" }
+
+hyderabad:
+  - { outlet: "Siasat",          url: "https://www.siasat.com/news/hyderabad/feed/" }
+  - { outlet: "The Hindu",       url: "https://www.thehindu.com/news/cities/Hyderabad/feeder/default.rss" }
+  - { outlet: "The Hindu",       url: "https://www.thehindu.com/news/national/telangana/feeder/default.rss" }
+  - { outlet: "Times of India",  url: "https://timesofindia.indiatimes.com/rssfeeds/-2128816011.cms" }
+  - { outlet: "Telangana Today", url: "https://telanganatoday.com/feed" }
+  - { outlet: "Google News",     url: "https://news.google.com/rss/search?q=Hyderabad+OR+Telangana+when:1d&hl=en-IN&gl=IN&ceid=IN:en" }
+
+tech:
+  - { outlet: "TechCrunch",      url: "https://techcrunch.com/category/artificial-intelligence/feed/" }
+  - { outlet: "The Verge",       url: "https://www.theverge.com/rss/index.xml" }
+  - { outlet: "Ars Technica",    url: "https://feeds.arstechnica.com/arstechnica/index" }
+  - { outlet: "MIT Tech Review", url: "https://www.technologyreview.com/feed/" }
+  - { outlet: "BBC",             url: "https://feeds.bbci.co.uk/news/technology/rss.xml" }
+
+business:
+  - { outlet: "BBC",           url: "https://feeds.bbci.co.uk/news/business/rss.xml" }
+  - { outlet: "Economic Times", url: "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms" }
+  - { outlet: "Google News",   url: "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-IN&gl=IN&ceid=IN:en" }
+
+space:
+  - { outlet: "NASA",       url: "https://www.nasa.gov/news-release/feed/" }
+  - { outlet: "Space.com",  url: "https://www.space.com/feeds/all" }
+  - { outlet: "SpaceNews",  url: "https://spacenews.com/feed/" }
+  - { outlet: "ESA",        url: "https://www.esa.int/rssfeed/TopNews" }
+  - { outlet: "Google News", url: "https://news.google.com/rss/search?q=ISRO+when:7d&hl=en-IN&gl=IN&ceid=IN:en" }
+
+# Not ranked; used for trends / tools / social sections
+product_hunt:
+  - { outlet: "Product Hunt", url: "https://www.producthunt.com/feed" }
+google_trends:
+  - { outlet: "Google Trends IN", url: "https://trends.google.com/trending/rss?geo=IN" }
+  - { outlet: "Google Trends US", url: "https://trends.google.com/trending/rss?geo=US" }
+
+reddit_subs: [worldnews, technology, ArtificialInteligence, LocalLLaMA, india, hyderabad, space, IndianStockMarket]

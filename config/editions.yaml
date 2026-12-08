@@ -1,0 +1,8 @@
+# Day-of-week specials. The special REPLACES the matching regular slot (keeps 2-page budget).
+mon: { name: "Market Monday",    special: "markets_week",  blurb: "The week ahead for markets" }
+tue: { name: "Space Tuesday",    special: "space_deep",    blurb: "Launches and the sky this week" }
+wed: { name: "Reddit Wednesday", special: "reddit_best",   blurb: "The internet's best threads" }
+thu: { name: "Dev Thursday",     special: "github_deep",   blurb: "Repos and open-source AI" }
+fri: { name: "Build Friday",     special: "build_recipe",  blurb: "Project ideas and a recipe" }
+sat: { name: "Weekend Saturday", special: "weekend",       blurb: "Recipes, culture and fun" }
+sun: { name: "Sunday Review",    special: "week_review",   blurb: "The week's 10 biggest stories" }

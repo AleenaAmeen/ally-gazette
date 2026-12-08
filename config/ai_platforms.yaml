@@ -1,0 +1,29 @@
+# Seed list for the Platform Spotlight. tier: popular | hidden. Gemini may also suggest new ones
+# from Product Hunt / Show HN. History prevents repeats until the list is exhausted.
+platforms:
+  - { name: "Higgsfield AI",  url: "https://higgsfield.ai",        tier: popular, use: "Cinematic AI video and image generation with camera-motion presets", free: "Free credits" }
+  - { name: "NotebookLM",     url: "https://notebooklm.google.com", tier: popular, use: "Upload docs and get summaries, Q&A and podcast-style audio overviews", free: "Free" }
+  - { name: "Perplexity",     url: "https://perplexity.ai",        tier: popular, use: "Answer engine with cited web sources", free: "Free tier" }
+  - { name: "Gamma",          url: "https://gamma.app",            tier: popular, use: "Generate slide decks and web pages from a prompt", free: "Free tier" }
+  - { name: "ElevenLabs",     url: "https://elevenlabs.io",        tier: popular, use: "Realistic text-to-speech and voice cloning", free: "Free tier" }
+  - { name: "Suno",           url: "https://suno.com",             tier: popular, use: "Generate full songs with vocals from a text prompt", free: "Free daily credits" }
+  - { name: "Cursor",         url: "https://cursor.com",           tier: popular, use: "AI-first code editor", free: "Free tier" }
+  - { name: "Runway",         url: "https://runwayml.com",         tier: popular, use: "AI video generation and editing", free: "Free credits" }
+  - { name: "Krea",           url: "https://krea.ai",              tier: popular, use: "Real-time AI image generation and upscaling", free: "Free tier" }
+  - { name: "Claude",         url: "https://claude.ai",            tier: popular, use: "Writing, analysis, coding and building small apps", free: "Free tier" }
+  - { name: "Napkin AI",      url: "https://napkin.ai",            tier: hidden,  use: "Turns text into diagrams and visuals instantly", free: "Free tier" }
+  - { name: "Recraft",        url: "https://recraft.ai",           tier: hidden,  use: "Vector graphics, icons and brand-consistent images", free: "Free tier" }
+  - { name: "Ideogram",       url: "https://ideogram.ai",          tier: hidden,  use: "Image generation that gets text in images right", free: "Free tier" }
+  - { name: "Udio",           url: "https://udio.com",             tier: hidden,  use: "High-fidelity AI music generation", free: "Free tier" }
+  - { name: "Pika",           url: "https://pika.art",             tier: hidden,  use: "Playful short AI video effects", free: "Free credits" }
+  - { name: "tldraw make-real", url: "https://makereal.tldraw.com", tier: hidden, use: "Sketch a UI and turn it into working HTML", free: "Bring your own key" }
+  - { name: "Excalidraw AI",  url: "https://excalidraw.com",       tier: hidden,  use: "Text-to-diagram on a whiteboard", free: "Free" }
+  - { name: "Elicit",         url: "https://elicit.com",           tier: hidden,  use: "Research assistant that reads and extracts from papers", free: "Free tier" }
+  - { name: "Consensus",      url: "https://consensus.app",        tier: hidden,  use: "Search engine answering questions from scientific papers", free: "Free tier" }
+  - { name: "Granola",        url: "https://granola.ai",           tier: hidden,  use: "AI meeting notes without a bot joining the call", free: "Free tier" }
+  - { name: "Phind",          url: "https://phind.com",            tier: hidden,  use: "Search engine tuned for developers", free: "Free" }
+  - { name: "Hugging Face Spaces", url: "https://huggingface.co/spaces", tier: hidden, use: "Try thousands of open-source AI demos in the browser", free: "Free" }
+  - { name: "Ollama",         url: "https://ollama.com",           tier: hidden,  use: "Run open AI models locally on your own PC", free: "Free, open source" }
+  - { name: "LM Studio",      url: "https://lmstudio.ai",          tier: hidden,  use: "Desktop app to download and chat with local models", free: "Free" }
+  - { name: "Remove.bg",      url: "https://remove.bg",            tier: hidden,  use: "One-click background removal", free: "Free previews" }
+  - { name: "Photoroom",      url: "https://photoroom.com",        tier: hidden,  use: "Product photos and backgrounds for sellers", free: "Free tier" }

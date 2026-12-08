@@ -1,0 +1,93 @@
+name: Ally Gazette daily edition
+
+on:
+  schedule:
+    - cron: "43 0 * * *"   # 00:43 UTC = 06:13 IST (off the top of the hour; GitHub cron can run late)
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "Force an edition day (mon..sun), blank = today"
+        required: false
+        default: ""
+      deliver:
+        description: "Send Telegram / email"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ally-gazette
+  cancel-in-progress: false
+
+jobs:
+  edition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      # Restore the published site so the archive keeps growing (first run: branch doesn't exist yet)
+      - name: Restore published site
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: gh-pages
+          path: .tmp/out/site
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Build and deliver edition
+        env:
+          TZ: Asia/Kolkata
+          SITE_URL: ${{ vars.SITE_URL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          NASA_API_KEY: ${{ secrets.NASA_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          rm -rf .tmp/out/site/.git
+          ARGS=""
+          if [ -n "${{ inputs.day }}" ]; then ARGS="$ARGS --day ${{ inputs.day }}"; fi
+          if [ "${{ inputs.deliver }}" = "false" ]; then ARGS="$ARGS --no-deliver"; fi
+          python tools/run_edition.py $ARGS
+
+      - name: Publish to GitHub Pages (gh-pages branch)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: .tmp/out/site
+          publish_branch: gh-pages
+          keep_files: true
+          user_name: "ally-gazette-bot"
+          user_email: "ally-gazette-bot@users.noreply.github.com"
+          commit_message: "Edition ${{ github.run_number }}"
+
+      - name: Save story memory (state/history.json)
+        run: |
+          git config user.name "ally-gazette-bot"
+          git config user.email "ally-gazette-bot@users.noreply.github.com"
+          git add state/history.json
+          git diff --cached --quiet || (git commit -m "state: edition $(date +%F)" && git push)
+
+      - name: Telegram alert on failure
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ -n "$TELEGRAM_BOT_TOKEN" ]; then
+            curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+              --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+              --data-urlencode "text=⚠️ Ally Gazette workflow failed: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" > /dev/null
+          fi
