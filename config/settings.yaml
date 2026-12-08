@@ -11,7 +11,11 @@ city: { name: "Hyderabad", lat: 17.385, lon: 78.4867 }
 site_url: "https://aleenaameen.github.io/ally-gazette"
 
 gemini:
-  model: "gemini-2.5-flash"     # verify the current free-tier model in Google AI Studio
+  model: "gemini-flash-latest"  # alias = current Flash model, survives retirements (verified 2026-12-09)
+  thinking: "low"               # low | medium | high; low keeps a run to ~1 min
+  fallback_models: ["gemini-flash-lite-latest"]  # used after a failed call (busy model); alias survives retirements
+  retry_wait_s: 15
+  timeout_s: 180
   max_calls: 3                  # hard budget per edition (1 cluster check + 1 batched write + 1 retry)
   temperature: 0.4
 

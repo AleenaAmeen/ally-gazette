@@ -72,6 +72,14 @@ Open `.tmp/out/site/index.html` to view it. On GitHub: Actions → "Ally Gazette
   - Reddit (429/404) and NASA `DEMO_KEY` (503) fail there too, as they do from home. The fallbacks cover them.
   - Actions bumped to `checkout@v5` and `setup-python@v6`, because Node 20 is deprecated on runners.
 
+## Gemini notes (2026-12-09)
+- **Key format:** new AI Studio keys don't start with `AIza` and are about 53 characters. That's fine.
+- **Model aliases:** `gemini-flash-latest` (primary) and `gemini-flash-lite-latest` (fallback) only exist on the **v1beta** API. The client pins `api_version="v1beta"`, because v1 returns 404 for them.
+- **`gemini-2.5-flash` is closed to new users** (404 "no longer available to new users"). Use the aliases.
+- **The newest Flash can return 503 "high demand".** After any failure, the next call waits `retry_wait_s` and moves to the fallback model, still within `max_calls: 3`.
+- **Speed:** `thinking: "low"` brings the batched write to about 30s, but calls can still take 1–2 minutes when the service is busy. `timeout_s: 180` caps each call.
+- **Setting the secret without printing it:** pipe the value from `.env` into `gh secret set GEMINI_API_KEY --repo AleenaAmeen/ally-gazette`.
+
 ## Checking the 2-page limit
 `msedge --headless=new --no-pdf-header-footer --print-to-pdf=ed.pdf file:///.../.tmp/out/site/index.html`, then count the pages.
 - 2026-12-09: the mobile CSS must be `@media screen and (...)`; otherwise it applies in print (A4 ≈ 718px) and the edition comes out as 4 pages.

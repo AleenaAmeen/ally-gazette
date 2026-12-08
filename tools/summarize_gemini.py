@@ -24,30 +24,50 @@ def available() -> bool:
     return bool(os.environ.get("GEMINI_API_KEY"))
 
 
+_failures = 0  # consecutive failures; each failure moves the next call to the next fallback model
+
+
+def _models() -> list[str]:
+    g = SETTINGS.get("gemini", {})
+    return [g.get("model", "gemini-flash-latest")] + list(g.get("fallback_models", ["gemini-flash-lite-latest"]))
+
+
 def _ask(prompt: str) -> dict | list | None:
-    global _calls
+    global _calls, _failures
+    import time
     g = SETTINGS.get("gemini", {})
     if not available():
         return None
     if _calls >= g.get("max_calls", 3):
         log.warning("gemini call budget (%s) exhausted", g.get("max_calls", 3))
         return None
+    models = _models()
+    model = models[min(_failures, len(models) - 1)]
+    if _failures:
+        time.sleep(g.get("retry_wait_s", 15))  # "high demand" 503s are usually brief
     _calls += 1
     try:
         from google import genai
         from google.genai import types
-        client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-        resp = client.models.generate_content(
-            model=g.get("model", "gemini-2.5-flash"),
-            contents=prompt,
-            config=types.GenerateContentConfig(response_mime_type="application/json",
-                                               temperature=g.get("temperature", 0.4)),
-        )
+        # v1beta: the API version where the "-latest" model aliases live (v1 returns 404 for them)
+        client = genai.Client(api_key=os.environ["GEMINI_API_KEY"],
+                              http_options=types.HttpOptions(api_version="v1beta",
+                                                             timeout=int(g.get("timeout_s", 180)) * 1000))
+        conf = dict(response_mime_type="application/json", temperature=g.get("temperature", 0.4))
+        if g.get("thinking") and "-2.5-" not in model:  # 2.5 models use a different thinking setting
+            conf["thinking_config"] = types.ThinkingConfig(thinking_level=g["thinking"])
+        t0 = time.time()
+        resp = client.models.generate_content(model=model, contents=prompt,
+                                              config=types.GenerateContentConfig(**conf))
+        log.info("gemini call %d (%s) took %.0fs", _calls, model, time.time() - t0)
         text = resp.text or ""
         text = re.sub(r"^```(?:json)?|```$", "", text.strip())
-        return json.loads(text)
+        result = json.loads(text)
+        _failures = 0
+        return result
     except Exception as e:  # noqa: BLE001
-        log.warning("gemini call %d failed: %s", _calls, e)
+        _failures += 1
+        log.warning("gemini call %d (%s) failed: %s", _calls, model, str(e)[:200])
         return None
 
 
