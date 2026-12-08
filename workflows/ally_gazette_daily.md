@@ -66,7 +66,11 @@ Open `.tmp/out/site/index.html` to view it. On GitHub: Actions → "Ally Gazette
   - TheMealDB `filter.php?a=Indian` returns null. Search by dish name instead (done in `fetch_misc.recipes`).
   - The NASA APOD `DEMO_KEY` often returns 503. Get a free key at api.nasa.gov.
   - `TATAMOTORS.NS` was delisted after the demerger and replaced with `TATASTEEL.NS`.
-- **Still to check:** run the probe on GitHub Actions. Yahoo, trends24 and some Indian outlets may block datacenter IPs.
+- **2026-12-09 (GitHub Actions probe):** 49/58 OK.
+  - yfinance, the Yahoo v8 chart API and trends24 all **work** from GitHub's servers.
+  - **Indian Express returns 403 to GitHub's servers** (it works from home). It was replaced by Hindustan Times, India Today and The Print, all OK from GitHub.
+  - Reddit (429/404) and NASA `DEMO_KEY` (503) fail there too, as they do from home. The fallbacks cover them.
+  - Actions bumped to `checkout@v5` and `setup-python@v6`, because Node 20 is deprecated on runners.
 
 ## Checking the 2-page limit
 `msedge --headless=new --no-pdf-header-footer --print-to-pdf=ed.pdf file:///.../.tmp/out/site/index.html`, then count the pages.
