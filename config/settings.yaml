@@ -8,7 +8,7 @@ city: { name: "Hyderabad", lat: 17.385, lon: 78.4867 }
 # Public URL of the GitHub Pages site (set after you create the repo), e.g.
 # https://<your-github-username>.github.io/ally-gazette
 # Can also be overridden by the SITE_URL env var / repo variable.
-site_url: ""
+site_url: "https://aleenaameen.github.io/ally-gazette"
 
 gemini:
   model: "gemini-2.5-flash"     # verify the current free-tier model in Google AI Studio

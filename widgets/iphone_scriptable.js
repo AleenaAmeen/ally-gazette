@@ -3,7 +3,7 @@
 // Home screen → long-press → + → Scriptable → Medium or Large → Edit widget → Script: Ally Gazette.
 // Tapping the widget opens today's full edition.
 
-const SITE = "https://YOUR-GITHUB-USERNAME.github.io/ally-gazette"; // ← set this to your Pages URL
+const SITE = "https://aleenaameen.github.io/ally-gazette"; // your GitHub Pages URL
 
 const NAVY = new Color("#14213d"), GOLD = new Color("#e0b84a");
 const UP = new Color("#3fbf5f"), DOWN = new Color("#f06262"), MUTED = new Color("#c9d3ea");

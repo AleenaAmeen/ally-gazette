@@ -6,7 +6,7 @@
 #   Register-ScheduledTask -TaskName "Ally Gazette" -Action $act -Trigger $trg -Settings $set
 # "StartWhenAvailable" shows the pop-up as soon as the PC wakes if 7:05 was missed.
 
-$SiteURL = "https://YOUR-GITHUB-USERNAME.github.io/ally-gazette"
+$SiteURL = "https://aleenaameen.github.io/ally-gazette"
 
 try {
     $lines = (Invoke-WebRequest -UseBasicParsing -Uri "$SiteURL/latest.txt" -TimeoutSec 20).Content -split "`n"
