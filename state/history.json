@@ -167,26 +167,112 @@
     "a25badb6b1": {
       "key": "isro advances cryogenic technology despite foreign restrictions",
       "date": "2026-12-09"
+    },
+    "213e5928b1": {
+      "key": "australian police arrest citizen accused spying china",
+      "date": "2026-12-09"
+    },
+    "eb4a72d693": {
+      "key": "telangana sets 24x7 helpline nipah outbreak",
+      "date": "2026-12-09"
+    },
+    "01a9fac28a": {
+      "key": "hunting elusive tiger without tranquilisation efforts madras high court tamil nadu forest department",
+      "date": "2026-12-09"
+    },
+    "0b3661f1c2": {
+      "key": "26 11 nia court declares hafiz saeed lakhvi others fugitives",
+      "date": "2026-12-09"
+    },
+    "3b7b31aec7": {
+      "key": "teen swallows keypad phone mother catches call boyfriend surgeons remove",
+      "date": "2026-12-09"
+    },
+    "0a5fbbaca3": {
+      "key": "pakistan killed dozens afghanistan barrick mine attack",
+      "date": "2026-12-09"
+    },
+    "f50a11d908": {
+      "key": "retail giant woolworths australia post hit suspected cyber attacks",
+      "date": "2026-12-09"
+    },
+    "1c0be91522": {
+      "key": "uk enforce under 16 social media ban 2027",
+      "date": "2026-12-09"
+    },
+    "883eb96c65": {
+      "key": "telangana global summit 135 companies took part raksha expo",
+      "date": "2026-12-09"
+    },
+    "0749117747": {
+      "key": "26 11 mastermind hafiz saeed zaki ur rehman lakhvi others declared absconders",
+      "date": "2026-12-09"
+    },
+    "f0e4fdc905": {
+      "key": "school van 17 children overturns palam flyover delhi",
+      "date": "2026-12-09"
+    },
+    "d39a756c9e": {
+      "key": "nims stanford university sign mou explore collaboration genetics research",
+      "date": "2026-12-09"
+    },
+    "5566ac5874": {
+      "key": "telangana signs mou nicdc integrate logistics data digitally",
+      "date": "2026-12-09"
+    },
+    "8e317c4840": {
+      "key": "telangana attracts proposals worth 75 lakh crore two days",
+      "date": "2026-12-09"
+    },
+    "4d136c61bd": {
+      "key": "quiver debuts newsreader uses ai organize articles topic",
+      "date": "2026-12-09"
+    },
+    "31154d815d": {
+      "key": "canva launches cora ai assistant layoffs slowing growth",
+      "date": "2026-12-09"
+    },
+    "a77297c910": {
+      "key": "canva ai agent design across entire platform",
+      "date": "2026-12-09"
+    },
+    "21a3431180": {
+      "key": "car prices tick ai data centers gobble chips needed automakers",
+      "date": "2026-12-09"
+    },
+    "386a9f9414": {
+      "key": "first images roman space telescope unveiled",
+      "date": "2026-12-09"
+    },
+    "4aec097719": {
+      "key": "mars habitable multiple times history life still there",
+      "date": "2026-12-09"
+    },
+    "95894a56b7": {
+      "key": "isro rocket scientist kerala cricket team analyst vijay srinivasan unique journey",
+      "date": "2026-12-09"
     }
   },
   "platforms": [
     "Higgsfield AI",
     "Napkin AI",
     "NotebookLM",
-    "Recraft"
+    "Recraft",
+    "Perplexity",
+    "Ideogram"
   ],
   "editions": [
     {
       "date": "2026-12-09",
       "edition": "Reddit Wednesday",
       "top": [
-        "Akhilesh Yadav visits Ram Temple amidst political debate and security.",
-        "NASA publishes first images from the Nancy Grace Roman telescope.",
-        "Microsoft warns AI models communicate using unknown languages.",
-        "Escaped tiger spotted in Vandalur returns safely to forest.",
-        "Diljit Dosanjh concert threat email originated in Pakistan, says CM."
+        "Australian police arrest citizen accused of spying for China",
+        "Telangana sets up 24x7 helpline on Nipah outbreak",
+        "Madras High Court restricts hunting of elusive tiger without tranquilisation",
+        "NIA court declares Hafiz Saeed, Lakhvi and five others fugitives",
+        "UP teen swallows keypad phone after mother interrupts call"
       ]
     }
   ],
-  "last_run": "2026-12-08T19:55:00.048109+00:00"
+  "last_run": "2026-12-08T19:58:10.101978+00:00"
 }
