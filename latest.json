@@ -1,0 +1,74 @@
+{
+  "title": "Ally Gazette",
+  "date": "2026-12-09",
+  "date_long": "Wednesday, 09 December 2026",
+  "edition": "Reddit Wednesday",
+  "url": "https://aleenaameen.github.io/ally-gazette/",
+  "generated": "09 Dec 2026, 01:18 IST",
+  "weather": {
+    "city": "Hyderabad",
+    "temp": 22,
+    "desc": "Mostly clear",
+    "max": 31,
+    "min": 20,
+    "rain": 0
+  },
+  "headlines": [
+    {
+      "title": "Protests and Vandalism Greet Akhilesh and Dimple on Ayodhya Visit",
+      "outlets": 5,
+      "link": "https://www.siasat.com/protests-greet-akhilesh-dimple-on-divine-dream-ayodhya-visit-3596414/"
+    },
+    {
+      "title": "Executive Charged With Diverting Billions in Nvidia Chips to China",
+      "outlets": 3,
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Far-Right Party Takes Power in German State for First Time",
+      "outlets": 3,
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Supreme Court Rules Child Born Out of Rape Entitled to Compensation",
+      "outlets": 3,
+      "link": "https://www.ndtv.com/india-news/child-born-out-of-rape-also-a-victim-entitled-to-compensation-supreme-court-12435997#publisher=newsstand"
+    },
+    {
+      "title": "UK Government Outlines Key Details on Under-16 Social Media Ban",
+      "outlets": 3,
+      "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss"
+    }
+  ],
+  "hyderabad": [
+    "Nipah virus in Telangana: Govt activates 24×7 control room",
+    "Telangana to host next global investment summit in June 2027, says Chief Minister Revanth Reddy",
+    "OroStar Labs proposes ₹2,000-crore investment in Telangana"
+  ],
+  "markets": {
+    "Nifty 50": {
+      "value": "25,921",
+      "change_pct": 0.87
+    },
+    "Sensex": {
+      "value": "84,478",
+      "change_pct": 0.81
+    },
+    "Gold ₹/10g": {
+      "value": "₹112,868",
+      "change_pct": -0.23
+    },
+    "USD/INR": {
+      "value": "₹92.53",
+      "change_pct": -0.48
+    },
+    "S&P 500": {
+      "value": "7,252",
+      "change_pct": 0.41
+    },
+    "Bitcoin": {
+      "value": "$47,604",
+      "change_pct": 0.42
+    }
+  }
+}
