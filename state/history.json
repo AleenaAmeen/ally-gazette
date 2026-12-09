@@ -251,6 +251,70 @@
     "95894a56b7": {
       "key": "isro rocket scientist kerala cricket team analyst vijay srinivasan unique journey",
       "date": "2026-12-09"
+    },
+    "084eac637b": {
+      "key": "another suspected nipah related death telangana jagtial district test results awaited",
+      "date": "2026-12-09"
+    },
+    "3053b3de9a": {
+      "key": "fresh nipah case 30 people test negative officials inform telangana health minister",
+      "date": "2026-12-09"
+    },
+    "31702fef1c": {
+      "key": "air india receives first airbus a350 1000 aircraft marks india debut",
+      "date": "2026-12-09"
+    },
+    "b1bbb273cb": {
+      "key": "telangana cm hold emergency meeting nipah virus",
+      "date": "2026-12-09"
+    },
+    "03bd8f5d29": {
+      "key": "tiktok first company fined under australia social media ban",
+      "date": "2026-12-09"
+    },
+    "3030bee40a": {
+      "key": "damage seen saudi arabia kingdom tower houthi attack",
+      "date": "2026-12-09"
+    },
+    "663fb62d09": {
+      "key": "sanctions iran oil trade whom do target",
+      "date": "2026-12-09"
+    },
+    "9dd2cf4aba": {
+      "key": "show big heart make supriya sule cm maharashtra ncp sp mp urges bjp",
+      "date": "2026-12-09"
+    },
+    "11255772cd": {
+      "key": "target only them delhi hc plea against cjp aisa funding",
+      "date": "2026-12-09"
+    },
+    "e33daddede": {
+      "key": "national herald case subramanian swamy withdraws plea delhi hc against sonia rahul",
+      "date": "2026-12-09"
+    },
+    "3e253a91c6": {
+      "key": "anthropic tries block claude ai being used crack security systems",
+      "date": "2026-12-09"
+    },
+    "c9beabbccc": {
+      "key": "microsoft calls ai laws warning agents slipping human control",
+      "date": "2026-12-09"
+    },
+    "f1933dffaf": {
+      "key": "hacking suspects face online curbs uk cyber crime action plan",
+      "date": "2026-12-09"
+    },
+    "e749570e22": {
+      "key": "spotify cutting percent global workforce",
+      "date": "2026-12-09"
+    },
+    "c149f0ebf8": {
+      "key": "strengthening india space sovereignty",
+      "date": "2026-12-09"
+    },
+    "95747449e1": {
+      "key": "cup tea helped kerala founder build company powering isro pslv indian army hal helicop",
+      "date": "2026-12-09"
     }
   },
   "platforms": [
@@ -259,20 +323,22 @@
     "NotebookLM",
     "Recraft",
     "Perplexity",
-    "Ideogram"
+    "Ideogram",
+    "Gamma",
+    "Udio"
   ],
   "editions": [
     {
       "date": "2026-12-09",
       "edition": "Reddit Wednesday",
       "top": [
-        "Australian police arrest citizen accused of spying for China",
-        "Telangana sets up 24x7 helpline on Nipah outbreak",
-        "Madras High Court restricts hunting of elusive tiger without tranquilisation",
-        "NIA court declares Hafiz Saeed, Lakhvi and five others fugitives",
-        "UP teen swallows keypad phone after mother interrupts call"
+        "Suspected Nipah-related death reported in Telangana's Jagtial district",
+        "No fresh Nipah case, 30 people test negative: Officials inform Telangana Health Minister",
+        "Air India receives its first Airbus A350-1000 aircraft",
+        "Telangana Chief Minister to hold emergency meeting on Nipah",
+        "TikTok first company to be fined under Australia's social media ban"
       ]
     }
   ],
-  "last_run": "2026-12-08T19:58:10.101978+00:00"
+  "last_run": "2026-12-09T11:59:31.287431+00:00"
 }
