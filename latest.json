@@ -1,74 +1,74 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-09",
-  "date_long": "Wednesday, 09 December 2026",
-  "edition": "Reddit Wednesday",
+  "date": "2026-12-10",
+  "date_long": "Thursday, 10 December 2026",
+  "edition": "Dev Thursday",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "09 Dec 2026, 17:28 IST",
+  "generated": "10 Dec 2026, 20:22 IST",
   "weather": {
     "city": "Hyderabad",
-    "temp": 29,
+    "temp": 26,
     "desc": "Mostly clear",
-    "max": 31,
-    "min": 20,
+    "max": 30,
+    "min": 19,
     "rain": 0
   },
   "headlines": [
     {
-      "title": "Suspected Nipah-related death reported in Telangana's Jagtial district",
-      "outlets": 8,
-      "link": "https://www.thehindu.com/news/national/telangana/another-suspected-nipah-related-death-reported-in-telanganas-jagtial-district-test-results-awaited/article71794560.ece"
-    },
-    {
-      "title": "No fresh Nipah case, 30 people test negative: Officials inform Telangana Health Minister",
+      "title": "West Bengal Assembly passes resolution changing State’s name to Paschimbanga",
       "outlets": 5,
-      "link": "https://www.thehindu.com/news/national/telangana/no-fresh-nipah-case-30-people-test-negative-officials-inform-telangana-health-ministe/article71794430.ece"
+      "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-assembly-passes-resolution-to-rename-state-as-paschimbanga/article71799318.ece"
     },
     {
-      "title": "Air India receives its first Airbus A350-1000 aircraft",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
       "outlets": 5,
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTHJucGJiM1NhWHMxamRWLWpHOFg1NTNidWlRcW94dHZHYjBEYnZsOS1fNTY1T0swUDV0Y25qeU9rUklVSXZndEU3NnFTd2U0YWVxMUFiTjVnVkRvb1ZNaTRYSkFpSUFaMUNkcWh4SHRZTjk2WERJSUZGNTl3ekxhYkE5X3BhaHhNMlNoN0NOM2pKRVNzLWdUYV9sNkxzOU9fTXdMZ0dobFkxaHNLOWxWQ3ItR01TY0xPaUVWemd1VdIBxgFBVV95cUxPV09rWmM5X0U1MjV3d1J3YmpqYjJCWjdMV1NYODdMLTJBUXNEcXgxQXp3eUpkcVpwVUlzSlI4NGdKaW1RSTlIS0plZnJ4TmpuYTJ4LU5ydnhMTGQwOVZCSFV0dC03RTRQZkZfaHduRGIyd1BNanYxdzVPTWJ3VVNFR3RQQldaWnVObVNNcWExNUtodko2WWVRYk1tVTd6T1BYd0s1ZlZVc0VVVlVHdkxiQUkzcG5fNjBOXzJhOFlmS25HMy1Denc?oc=5"
+      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Telangana Chief Minister to hold emergency meeting on Nipah",
-      "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/telangana/telangana-cm-to-hold-emergency-meeting-on-nipah-virus/article71794866.ece"
+      "title": "SC permits Uroos festival, but disallows flag-hoisting at ‘disputed spot’ on Thirupparankundram hill",
+      "outlets": 4,
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-allows-urs-bars-flag-hoisting/article71798859.ece"
     },
     {
-      "title": "TikTok first company to be fined under Australia's social media ban",
+      "title": "Israel live: Eisenkot faces confidence vote, Netanyahu ouster imminent",
       "outlets": 3,
-      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss"
+    },
+    {
+      "title": "Journalist NSA detention quashed; Allahabad High Court directs State to withdraw DM Medha Roopam’s detention powers",
+      "outlets": 3,
+      "link": "https://www.thehindu.com/news/national/uttar-pradesh/allahabad-hc-quashes-nsa-detention-of-journalist-satyam-verma-directs-state-to-withdraw-gb-nagar-dm-medha-roopams-nsa-detention-powers/article71799758.ece"
     }
   ],
   "hyderabad": [
-    "Telangana sets up 24x7 helpline on Nipah outbreak",
-    "OroStar Labs proposes ₹2,000-crore investment in Telangana",
-    "Nipah Virus | Telangana Health Dept issues precautions to be taken"
+    "Telangana CM to hold emergency meeting on Nipah virus",
+    "Toshiba’s Rs 737 cr investment to create over 300 jobs in Telangana",
+    "Nipah situation in Telangana under control: NJORT"
   ],
   "markets": {
     "Nifty 50": {
-      "value": "25,963",
-      "change_pct": 0.11
+      "value": "25,719",
+      "change_pct": -0.94
     },
     "Sensex": {
-      "value": "84,493",
-      "change_pct": 0.1
+      "value": "83,968",
+      "change_pct": -0.64
     },
     "Gold ₹/10g": {
-      "value": "₹112,968",
-      "change_pct": -0.21
+      "value": "₹112,954",
+      "change_pct": -0.14
     },
     "USD/INR": {
-      "value": "₹92.48",
-      "change_pct": -0.27
+      "value": "₹92.66",
+      "change_pct": 0.12
     },
     "S&P 500": {
-      "value": "7,257",
-      "change_pct": 0.48
+      "value": "7,236",
+      "change_pct": -0.3
     },
     "Bitcoin": {
-      "value": "$48,599",
-      "change_pct": 2.75
+      "value": "$48,176",
+      "change_pct": -4.45
     }
   }
 }
