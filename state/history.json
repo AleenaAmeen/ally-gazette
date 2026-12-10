@@ -266,7 +266,7 @@
     },
     "b1bbb273cb": {
       "key": "telangana cm hold emergency meeting nipah virus",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     "03bd8f5d29": {
       "key": "tiktok first company fined under australia social media ban",
@@ -315,6 +315,86 @@
     "95747449e1": {
       "key": "cup tea helped kerala founder build company powering isro pslv indian army hal helicop",
       "date": "2026-12-09"
+    },
+    "4cb2708edf": {
+      "key": "west bengal assembly passes resolution changing state name paschimbanga",
+      "date": "2026-12-10"
+    },
+    "3a4e798848": {
+      "key": "nvidia cuts jensen huang pay warns potential fines alleged china spy scandal",
+      "date": "2026-12-10"
+    },
+    "32b33a2d9f": {
+      "key": "sc permits uroos festival disallows flag hoisting disputed spot thirupparankundram hill",
+      "date": "2026-12-10"
+    },
+    "9cc9dfbe6d": {
+      "key": "israel eisenkot faces confidence vote netanyahu ouster imminent",
+      "date": "2026-12-10"
+    },
+    "f1b23aa4f1": {
+      "key": "journalist nsa detention quashed allahabad high court directs state withdraw dm medha roopam detention powers",
+      "date": "2026-12-10"
+    },
+    "8d3a670a40": {
+      "key": "colombian president helicopter targeted drone attack killed woman",
+      "date": "2026-12-10"
+    },
+    "d30ef82949": {
+      "key": "putin boasts russia position ukraine nuclear arsenal end conference",
+      "date": "2026-12-10"
+    },
+    "54ad6c99e1": {
+      "key": "germany far right afd now state government next",
+      "date": "2026-12-10"
+    },
+    "e20ffaba90": {
+      "key": "sc seeks bengal govt reply plea alleging denial welfare schemes deleted voters",
+      "date": "2026-12-10"
+    },
+    "15b6d39e20": {
+      "key": "khan sir injured road accident bihar probe underway",
+      "date": "2026-12-10"
+    },
+    "6d86548e0d": {
+      "key": "udf ldf join hands reject ratification constitution 132 amendment bill 2026 keralam assembly",
+      "date": "2026-12-10"
+    },
+    "533ba49a94": {
+      "key": "toshiba rs 737 cr investment create 300 jobs telangana",
+      "date": "2026-12-10"
+    },
+    "389c331875": {
+      "key": "nipah situation telangana under control njort",
+      "date": "2026-12-10"
+    },
+    "7a11c5cf21": {
+      "key": "now ask gemini home remember things forget",
+      "date": "2026-12-10"
+    },
+    "b09388eeaa": {
+      "key": "wore google trendy ai glasses",
+      "date": "2026-12-10"
+    },
+    "8a1251cb2f": {
+      "key": "xiaomi 18 boasts best 18 pro camera",
+      "date": "2026-12-10"
+    },
+    "39605a1274": {
+      "key": "hargreaves lansdown customers struggle access checking service cyber attack",
+      "date": "2026-12-10"
+    },
+    "e5e3b3702e": {
+      "key": "isro progress matter national pride karnataka hc upholds 81 acre land acquisition",
+      "date": "2026-12-10"
+    },
+    "fc0ab4dd69": {
+      "key": "15 legal battle karnataka high court clears land acquisition isro gaganyaan mission related projects devanahalli near bengaluru",
+      "date": "2026-12-10"
+    },
+    "f7aea81871": {
+      "key": "orbiters european japanese bepicolombo mission separate mercury",
+      "date": "2026-12-10"
     }
   },
   "platforms": [
@@ -325,7 +405,9 @@
     "Perplexity",
     "Ideogram",
     "Gamma",
-    "Udio"
+    "Udio",
+    "ElevenLabs",
+    "Pika"
   ],
   "editions": [
     {
@@ -338,7 +420,18 @@
         "Telangana Chief Minister to hold emergency meeting on Nipah",
         "TikTok first company to be fined under Australia's social media ban"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "edition": "Dev Thursday",
+      "top": [
+        "West Bengal Assembly passes resolution changing State’s name to Paschimbanga",
+        "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+        "SC permits Uroos festival, but disallows flag-hoisting at ‘disputed spot’ on Thirupparankundram hill",
+        "Israel live: Eisenkot faces confidence vote, Netanyahu ouster imminent",
+        "Journalist NSA detention quashed; Allahabad High Court directs State to withdraw DM Medha Roopam’s detention powers"
+      ]
     }
   ],
-  "last_run": "2026-12-09T11:59:31.287431+00:00"
+  "last_run": "2026-12-10T14:52:42.170611+00:00"
 }
