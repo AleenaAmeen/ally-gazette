@@ -395,6 +395,90 @@
     "f7aea81871": {
       "key": "orbiters european japanese bepicolombo mission separate mercury",
       "date": "2026-12-10"
+    },
+    "3ada738115": {
+      "key": "32 teams 617 players compete all india police t20 cricket tournament hyderabad",
+      "date": "2026-12-11"
+    },
+    "47f359764e": {
+      "key": "sohrabuddin case sc grills cbi witnesses turning hostile",
+      "date": "2026-12-11"
+    },
+    "93be69e1ae": {
+      "key": "crore women get two instalments 10 000 each yogi adityanath ahead polls",
+      "date": "2026-12-11"
+    },
+    "0f75dd40a7": {
+      "key": "canada quietly building first ever foreign spy service carney",
+      "date": "2026-12-11"
+    },
+    "ec9881cf99": {
+      "key": "tata motors raise commercial vehicle prices january 2027",
+      "date": "2026-12-11"
+    },
+    "39a13d94a0": {
+      "key": "trump congratulates israeli pm eisenkot netanyahu vows fight",
+      "date": "2026-12-11"
+    },
+    "f045bd0dee": {
+      "key": "punch internet famous monkey dies aged one japanese zoo",
+      "date": "2026-12-11"
+    },
+    "ce9691e256": {
+      "key": "senate races pass funding bill ahead government shutdown deadline politics",
+      "date": "2026-12-11"
+    },
+    "d47cce9bdb": {
+      "key": "twisha sharma death case sc grants bail giribala singh",
+      "date": "2026-12-11"
+    },
+    "6bc89efd76": {
+      "key": "national tribal food festival udhagamandalam december 12 13",
+      "date": "2026-12-11"
+    },
+    "03bff79489": {
+      "key": "class 10 student made do squats hyderabad school arriving late dies cardiac arrest",
+      "date": "2026-12-11"
+    },
+    "7539b58298": {
+      "key": "ghial expands hyderabad airport domestic cargo capacity lakh metric tonnes",
+      "date": "2026-12-11"
+    },
+    "09cc4c0f1c": {
+      "key": "telangana nipah samples bats sent tests cases only jagtial karimnagar",
+      "date": "2026-12-11"
+    },
+    "c39a880c6a": {
+      "key": "guf invest 700 crore hyderabad research university hospital",
+      "date": "2026-12-11"
+    },
+    "809b033633": {
+      "key": "alexa photo frame great gift now nearly 50 percent off",
+      "date": "2026-12-11"
+    },
+    "8119ebd19b": {
+      "key": "marvel wolverine ps5 half off next several hours",
+      "date": "2026-12-11"
+    },
+    "f021c1f42b": {
+      "key": "nintendo game cartridges joined vibe coding party thanks epilogue",
+      "date": "2026-12-11"
+    },
+    "6d99a9d01d": {
+      "key": "minimalist phones starting figure",
+      "date": "2026-12-11"
+    },
+    "331397c58d": {
+      "key": "nasa voyager probe phones home interstellar space weeks silence",
+      "date": "2026-12-11"
+    },
+    "4cbe3b98d2": {
+      "key": "next gen holographic 3d star projector took me journey far reaches universe my full review",
+      "date": "2026-12-11"
+    },
+    "e3c3fe31aa": {
+      "key": "europa clipper probe looks back earth way jupiter system space photo dec 11 2026",
+      "date": "2026-12-11"
     }
   },
   "platforms": [
@@ -407,7 +491,9 @@
     "Gamma",
     "Udio",
     "ElevenLabs",
-    "Pika"
+    "Pika",
+    "Suno",
+    "tldraw make-real"
   ],
   "editions": [
     {
@@ -431,7 +517,18 @@
         "Israel live: Eisenkot faces confidence vote, Netanyahu ouster imminent",
         "Journalist NSA detention quashed; Allahabad High Court directs State to withdraw DM Medha Roopam’s detention powers"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "edition": "Build Friday",
+      "top": [
+        "32 teams, 617 players to compete in All India Police T20 Cricket Tournament in Hyderabad",
+        "Sohrabuddin case: SC grills CBI over witnesses turning hostile",
+        "Over 3 crore women in UP to get two instalments of ₹10,000 each, says Yogi Adityanath ahead of polls",
+        "Canada has been quietly building its first ever foreign spy service, Carney says",
+        "Tata Motors to raise commercial vehicle prices by up to 2% from January 1, 2027"
+      ]
     }
   ],
-  "last_run": "2026-12-10T14:52:42.170611+00:00"
+  "last_run": "2026-12-11T15:46:52.084941+00:00"
 }
