@@ -1,74 +1,74 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-10",
-  "date_long": "Thursday, 10 December 2026",
-  "edition": "Dev Thursday",
+  "date": "2026-12-11",
+  "date_long": "Friday, 11 December 2026",
+  "edition": "Build Friday",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "10 Dec 2026, 20:22 IST",
+  "generated": "11 Dec 2026, 21:16 IST",
   "weather": {
     "city": "Hyderabad",
-    "temp": 26,
-    "desc": "Mostly clear",
-    "max": 30,
-    "min": 19,
+    "temp": 25,
+    "desc": "Clear",
+    "max": 31,
+    "min": 20,
     "rain": 0
   },
   "headlines": [
     {
-      "title": "West Bengal Assembly passes resolution changing State’s name to Paschimbanga",
-      "outlets": 5,
-      "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-assembly-passes-resolution-to-rename-state-as-paschimbanga/article71799318.ece"
-    },
-    {
-      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-      "outlets": 5,
-      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "SC permits Uroos festival, but disallows flag-hoisting at ‘disputed spot’ on Thirupparankundram hill",
-      "outlets": 4,
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-allows-urs-bars-flag-hoisting/article71798859.ece"
-    },
-    {
-      "title": "Israel live: Eisenkot faces confidence vote, Netanyahu ouster imminent",
+      "title": "32 teams, 617 players to compete in All India Police T20 Cricket Tournament in Hyderabad",
       "outlets": 3,
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government?traffic_source=rss"
+      "link": "https://www.thehindu.com/news/national/telangana/32-teams-617-players-to-compete-in-all-india-police-t20-cricket-tournament-in-hyderabad/article71803669.ece"
     },
     {
-      "title": "Journalist NSA detention quashed; Allahabad High Court directs State to withdraw DM Medha Roopam’s detention powers",
+      "title": "Sohrabuddin case: SC grills CBI over witnesses turning hostile",
       "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/uttar-pradesh/allahabad-hc-quashes-nsa-detention-of-journalist-satyam-verma-directs-state-to-withdraw-gb-nagar-dm-medha-roopams-nsa-detention-powers/article71799758.ece"
+      "link": "https://www.siasat.com/sohrabuddin-case-sc-grills-cbi-over-witnesses-turning-hostile-3598637/"
+    },
+    {
+      "title": "Over 3 crore women in UP to get two instalments of ₹10,000 each, says Yogi Adityanath ahead of polls",
+      "outlets": 3,
+      "link": "https://www.hindustantimes.com/india-news/more-than-3-crore-female-voters-in-up-to-get-rs-10-000-assistance-says-cm-yogi-adityanath-101796973263655.html"
+    },
+    {
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "outlets": 3,
+      "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Tata Motors to raise commercial vehicle prices by up to 2% from January 1, 2027",
+      "outlets": 3,
+      "link": "https://www.hindustantimes.com/india-news/tata-motors-to-raise-commercial-vehicle-prices-by-up-to-2-from-january-1-2027-101796983365065.html"
     }
   ],
   "hyderabad": [
-    "Telangana CM to hold emergency meeting on Nipah virus",
-    "Toshiba’s Rs 737 cr investment to create over 300 jobs in Telangana",
-    "Nipah situation in Telangana under control: NJORT"
+    "GHIAL expands Hyderabad airport domestic cargo capacity to 1 lakh metric tonnes",
+    "Telangana Nipah | Samples from bats sent for tests; cases only in Jagtial, Karimnagar",
+    "GUF to invest ₹2,700 crore in Hyderabad research university and hospital"
   ],
   "markets": {
     "Nifty 50": {
-      "value": "25,719",
-      "change_pct": -0.94
+      "value": "25,922",
+      "change_pct": 0.79
     },
     "Sensex": {
-      "value": "83,968",
-      "change_pct": -0.64
+      "value": "84,624",
+      "change_pct": 0.93
     },
     "Gold ₹/10g": {
-      "value": "₹112,954",
-      "change_pct": -0.14
+      "value": "₹110,665",
+      "change_pct": -0.66
     },
     "USD/INR": {
-      "value": "₹92.66",
-      "change_pct": 0.12
+      "value": "₹92.32",
+      "change_pct": -0.19
     },
     "S&P 500": {
-      "value": "7,236",
-      "change_pct": -0.3
+      "value": "7,075",
+      "change_pct": 0.4
     },
     "Bitcoin": {
-      "value": "$48,176",
-      "change_pct": -4.45
+      "value": "$46,332",
+      "change_pct": -1.16
     }
   }
 }
