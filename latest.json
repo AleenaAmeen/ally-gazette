@@ -1,49 +1,49 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-11",
-  "date_long": "Friday, 11 December 2026",
-  "edition": "Build Friday",
+  "date": "2026-12-12",
+  "date_long": "Saturday, 12 December 2026",
+  "edition": "Weekend Saturday",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "11 Dec 2026, 21:16 IST",
+  "generated": "12 Dec 2026, 20:36 IST",
   "weather": {
     "city": "Hyderabad",
     "temp": 25,
     "desc": "Clear",
     "max": 31,
-    "min": 20,
+    "min": 19,
     "rain": 0
   },
   "headlines": [
     {
-      "title": "32 teams, 617 players to compete in All India Police T20 Cricket Tournament in Hyderabad",
-      "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/telangana/32-teams-617-players-to-compete-in-all-india-police-t20-cricket-tournament-in-hyderabad/article71803669.ece"
+      "title": "TMC Leader Abhishek Banerjee Alleges Convoy Attack in Kolkata",
+      "outlets": 5,
+      "link": "https://theprint.in/india/tmcs-abhishek-alleges-attack-on-his-convoy-in-kolkatas-joka/3124611/"
     },
     {
-      "title": "Sohrabuddin case: SC grills CBI over witnesses turning hostile",
-      "outlets": 3,
-      "link": "https://www.siasat.com/sohrabuddin-case-sc-grills-cbi-over-witnesses-turning-hostile-3598637/"
+      "title": "President Murmu Approves Delimitation Bills for Women's Quota Law",
+      "outlets": 5,
+      "link": "https://www.thehindu.com/news/national/president-murmu-gives-assent-to-delimitation-bills/article71807725.ece"
     },
     {
-      "title": "Over 3 crore women in UP to get two instalments of ₹10,000 each, says Yogi Adityanath ahead of polls",
-      "outlets": 3,
-      "link": "https://www.hindustantimes.com/india-news/more-than-3-crore-female-voters-in-up-to-get-rs-10-000-assistance-says-cm-yogi-adityanath-101796973263655.html"
+      "title": "Admit Cards Released for UP and Telangana Recruitment Exams",
+      "outlets": 4,
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWkh0b2VvWTc4cTBJMktmUlVCTERCWHFqaUEyN0hmeFlfMjZpRHRNMTN6VEh0V1FLcnhNWjFSRDJlbTNfczNXSG1kMzdBWlZ0VHNGN2s4SUJuUm1JaEd6NUQwUGZ5WWwybHc0RnN1bVUtTy1WcnkyYUcwR3pfVld4ZG9BMjNhZV9kVURpNU9sWUk5SE5LaVFPU0F3NWhoSjNRQlZQSkxqYWdZV3F0eGZWUmVuUmZmUTZWcTlvZ2pDVEswN2410gHLAUFVX3lxTE1QZWNHTkhsTzNxeV9KaHF5WktSMjhnVHpXekc2d18tWWN3LUFLZzdQX3dRZER6cUhOVzcyaEIxQ1BkNDJkMG1seUZlbExVQnV0MHBoTEdabFZ2YmZNaUFCWFhOeE9yYkxldEkxZ2JveU9aOWdORm5RWkpWQVVkMVpRckxwUmVHb180bXpoUEN0aWdxdF9mMVZuOFNqTXdrejFvU20wQi04dHg1UjZpV293OXc5WGFIaDkwd1h2emNUak1sLU9CcG01MEJN?oc=5"
     },
     {
-      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "outlets": 3,
-      "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+      "title": "India and Canada Move to Rebuild Bilateral Trade Relations",
+      "outlets": 5,
+      "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Tata Motors to raise commercial vehicle prices by up to 2% from January 1, 2027",
+      "title": "Exiled Catalan Leader Carles Puigdemont Returns to Spain",
       "outlets": 3,
-      "link": "https://www.hindustantimes.com/india-news/tata-motors-to-raise-commercial-vehicle-prices-by-up-to-2-from-january-1-2027-101796983365065.html"
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain?traffic_source=rss"
     }
   ],
   "hyderabad": [
-    "GHIAL expands Hyderabad airport domestic cargo capacity to 1 lakh metric tonnes",
-    "Telangana Nipah | Samples from bats sent for tests; cases only in Jagtial, Karimnagar",
-    "GUF to invest ₹2,700 crore in Hyderabad research university and hospital"
+    "Telangana Reshuffles Eight IAS Officers Across Key Departments",
+    "Hyderabad Student Dies Following School Punishment; Officials Booked",
+    "BRS Criticises Telangana Investment Policy Over Regional Disparity"
   ],
   "markets": {
     "Nifty 50": {
@@ -51,24 +51,24 @@
       "change_pct": 0.79
     },
     "Sensex": {
-      "value": "84,624",
-      "change_pct": 0.93
+      "value": "84,605",
+      "change_pct": 0.91
     },
     "Gold ₹/10g": {
-      "value": "₹110,665",
-      "change_pct": -0.66
+      "value": "₹111,632",
+      "change_pct": 0.21
     },
     "USD/INR": {
-      "value": "₹92.32",
-      "change_pct": -0.19
+      "value": "₹92.42",
+      "change_pct": -0.35
     },
     "S&P 500": {
-      "value": "7,075",
-      "change_pct": 0.4
+      "value": "7,066",
+      "change_pct": 0.28
     },
     "Bitcoin": {
-      "value": "$46,332",
-      "change_pct": -1.16
+      "value": "$48,066",
+      "change_pct": 2.42
     }
   }
 }

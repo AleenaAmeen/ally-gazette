@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ally Gazette · Saturday, 12 December 2026</title>
+<meta name="description" content="Ally Gazette: Weekend Saturday · TMC Leader Abhishek Banerjee Alleges Convoy Attack in Kolkata">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ally Gazette">
+<meta name="theme-color" content="#14213d">
+<link rel="apple-touch-icon" href="../icon.png">
+<link rel="icon" href="../icon.png">
+<style>
+:root{
+  color-scheme: light;
+  --paper:#fbfaf7; --surface:#ffffff; --ink:#191919; --ink-2:#555; --ink-3:#8a8a8a; --rule:#e3e0d8;
+  --accent:#14213d; --accent-2:#b8860b; --good:#0a7d28; --bad:#c62828; --series-1:#257de0; --spark:#9a9a9a;
+  --chip:#efece4;
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])){
+    color-scheme: dark;
+    --paper:#121212; --surface:#191919; --ink:#efefef; --ink-2:#b8b8b8; --ink-3:#8c8c8c; --rule:#2e2e2e;
+    --accent:#9db4e8; --accent-2:#e0b84a; --good:#3fbf5f; --bad:#f06262; --series-1:#338ced; --spark:#777; --chip:#262626;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --paper:#121212; --surface:#191919; --ink:#efefef; --ink-2:#b8b8b8; --ink-3:#8c8c8c; --rule:#2e2e2e;
+  --accent:#9db4e8; --accent-2:#e0b84a; --good:#3fbf5f; --bad:#f06262; --series-1:#338ced; --spark:#777; --chip:#262626;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none} a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:18px 20px 40px}
+.serif{font-family:Georgia,"Times New Roman",serif}
+header.mast{text-align:center;border-bottom:3px double var(--ink);padding-bottom:8px}
+.mast-top{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-2);text-transform:uppercase;letter-spacing:.06em}
+.mast h1{font:700 54px/1 Georgia,"Times New Roman",serif;margin:6px 0 2px;letter-spacing:-.01em}
+.mast .tag{font-size:13px;color:var(--ink-2);font-style:italic}
+.edition-badge{display:inline-block;background:var(--accent);color:var(--paper);padding:2px 10px;border-radius:999px;font-size:12px;font-style:normal;letter-spacing:.04em;margin-left:6px}
+.ticker{display:grid;grid-template-columns:repeat(8,1fr);gap:0;border-bottom:1px solid var(--rule);margin:0 0 14px}
+.tile{padding:8px 8px 6px;border-right:1px solid var(--rule)} .tile:last-child{border-right:0}
+.tile .lbl{font-size:11px;color:var(--ink-2);white-space:nowrap}
+.tile .val{font-weight:650;font-size:15px;font-variant-numeric:tabular-nums}
+.tile .d{font-size:11.5px;font-variant-numeric:tabular-nums}
+.up{color:var(--good)} .down{color:var(--bad)}
+.tile svg{display:block;margin-top:2px;width:100%;max-width:110px;height:22px}
+.ticker>*,.lead>*,.cols3>*,.cols2>*{min-width:0}
+.story h3,ul.brief li{overflow-wrap:anywhere}
+html,body{overflow-x:hidden}
+h2.sec{font:700 13px/1 -apple-system,"Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:.09em;color:var(--accent);
+  border-top:2px solid var(--ink);padding-top:6px;margin:16px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+h2.sec small{font-weight:400;letter-spacing:0;text-transform:none;color:var(--ink-3);font-size:11.5px}
+.lead{display:grid;grid-template-columns:1.35fr 1fr;gap:22px}
+.story{padding:0 0 9px;margin:0 0 9px;border-bottom:1px solid var(--rule)} .story:last-child{border-bottom:0}
+.story h3{font:700 19px/1.2 Georgia,serif;margin:0 0 3px}
+.lead .story.first h3{font-size:25px}
+.story p{margin:2px 0;color:var(--ink)} .why{color:var(--ink-2);font-size:13.5px} .why b{color:var(--accent-2)}
+.meta{font-size:11.5px;color:var(--ink-3);margin-top:3px}
+.badge{display:inline-block;background:var(--chip);border-radius:4px;padding:0 6px;font-size:11px;color:var(--ink-2);margin-right:4px}
+.badge.dev{background:var(--accent-2);color:#fff}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+ul.brief{list-style:none;margin:0;padding:0} ul.brief li{padding:5px 0;border-bottom:1px dotted var(--rule);font-size:14px}
+ul.brief li:last-child{border-bottom:0}
+ul.brief b{font-weight:650}
+.small{font-size:12.5px;color:var(--ink-2)}
+.chart{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:8px 10px;position:relative}
+.chart .tt{position:absolute;pointer-events:none;background:var(--ink);color:var(--paper);font-size:11.5px;padding:2px 6px;border-radius:4px;display:none;white-space:nowrap}
+.movers{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:13px;margin-top:8px;font-variant-numeric:tabular-nums}
+.movers div span{float:right}
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:9px 11px;margin-bottom:8px}
+.card h4{margin:0 0 3px;font-size:14.5px}
+.pill{display:inline-block;font-size:11px;border:1px solid var(--rule);border-radius:999px;padding:0 7px;margin:0 3px 3px 0;color:var(--ink-2)}
+.xtags span{display:inline-block;background:var(--chip);border-radius:999px;padding:2px 9px;margin:0 4px 5px 0;font-size:12.5px}
+.recipe{display:grid;grid-template-columns:96px 1fr;gap:10px} .recipe img{width:96px;height:96px;object-fit:cover;border-radius:6px}
+footer{margin-top:22px;border-top:3px double var(--ink);padding-top:8px;font-size:12px;color:var(--ink-3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.toggle{cursor:pointer;background:none;border:1px solid var(--rule);color:var(--ink-2);border-radius:999px;padding:1px 9px;font-size:12px}
+@media screen and (max-width:820px){
+  .ticker{grid-template-columns:repeat(4,1fr)} .tile:nth-child(4n){border-right:0} .tile{border-bottom:1px solid var(--rule)}
+  .lead,.cols3,.cols2{grid-template-columns:1fr;gap:4px} .mast h1{font-size:40px} .mast-top span.hide-m{display:none}
+  .wrap{padding:12px 12px 30px} .lead .story.first h3{font-size:22px} .tile{padding:6px 5px} .tile .val{font-size:13.5px}
+  h2.sec small{display:none}
+}
+@media print{
+  @page{size:A4;margin:8mm 9mm}
+  :root,:root[data-theme="dark"]{color-scheme:light;--paper:#fff;--surface:#fff;--ink:#111;--ink-2:#444;--ink-3:#777;--rule:#ddd;--accent:#14213d;--accent-2:#9a6f00;--good:#0a7d28;--bad:#c62828;--series-1:#257de0;--spark:#999;--chip:#eee}
+  body{background:#fff;font-size:9.6px;line-height:1.32} .wrap{max-width:none;padding:0}
+  .mast h1{font-size:34px;margin:2px 0} .mast .tag{font-size:10px} .mast-top{font-size:8.5px}
+  .tile{padding:4px 5px} .tile .val{font-size:11px} .tile .lbl,.tile .d{font-size:8.5px} .tile svg{height:14px}
+  h2.sec{font-size:9.5px;margin:8px 0 4px;padding-top:4px} h2.sec small{font-size:8.5px}
+  .story{padding:0 0 4px;margin:0 0 4px} .story h3{font-size:12.5px} .lead .story.first h3{font-size:15.5px}
+  .why,.small,.meta,.movers{font-size:8.5px} ul.brief li{font-size:9.4px;padding:2px 0}
+  .lead,.cols3,.cols2{gap:14px} .card{padding:4px 7px;margin-bottom:4px} .card h4{font-size:10px}
+  .chart svg{max-height:90px} .recipe{grid-template-columns:60px 1fr} .recipe img{width:60px;height:60px}
+  .xtags span{font-size:8.5px;padding:1px 6px;margin-bottom:2px} .pill,.badge{font-size:8px}
+  .toggle{display:none} .special ul.brief{columns:2;column-gap:14px} .chart .tt{display:none} footer{font-size:8px;margin-top:8px}
+  a{text-decoration:none} article,.card,li{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="mast-top">
+    <span>Saturday, 12 December 2026</span>
+    <span class="hide-m">Hyderabad · 25°C Clear · H 31° L 19°</span>
+    <span>3 min read <button class="toggle" onclick="flip()" aria-label="Toggle dark mode">◐</button></span>
+  </div>
+  <h1>Ally Gazette</h1>
+  <div class="tag">Your world, briefly.<span class="edition-badge">Weekend Saturday</span></div>
+</header>
+
+
+<section class="ticker" aria-label="Markets">
+
+  <div class="tile">
+    <div class="lbl">Nifty 50</div>
+    <div class="val">25,922</div>
+    <div class="d up">▲ 0.79%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,10.8 10.4,19.0 18.7,3.0 27.1,10.6 35.5,17.2 43.8,17.8 52.2,16.3 60.5,9.8 68.9,9.3 77.3,8.5 85.6,15.7 94.0,9.7" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="9.7" r="2.6" fill="var(--good)"/></svg>
+  </div>
+
+  <div class="tile">
+    <div class="lbl">Sensex</div>
+    <div class="val">84,605</div>
+    <div class="d up">▲ 0.91%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,9.6 10.4,19.0 18.7,3.0 27.1,8.1 35.5,16.2 43.8,18.7 52.2,14.6 60.5,8.2 68.9,8.8 77.3,7.8 85.6,14.2 94.0,7.0" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="7.0" r="2.6" fill="var(--good)"/></svg>
+  </div>
+
+  <div class="tile">
+    <div class="lbl">S&amp;P 500</div>
+    <div class="val">7,066</div>
+    <div class="d up">▲ 0.28%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,12.9 10.4,7.8 18.7,5.7 27.1,3.1 35.5,3.2 43.8,3.0 52.2,7.8 60.5,11.2 68.9,9.6 77.3,9.6 85.6,19.0 94.0,18.1" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="18.1" r="2.6" fill="var(--good)"/></svg>
+  </div>
+
+  <div class="tile">
+    <div class="lbl">Nasdaq</div>
+    <div class="val">23,588</div>
+    <div class="d up">▲ 1.09%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,16.3 10.4,10.3 18.7,6.5 27.1,3.0 35.5,4.2 43.8,3.3 52.2,9.7 60.5,13.6 68.9,11.4 77.3,11.0 85.6,19.0 94.0,16.2" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="16.2" r="2.6" fill="var(--good)"/></svg>
+  </div>
+
+  <div class="tile">
+    <div class="lbl">Gold ₹/10g</div>
+    <div class="val">₹111,632</div>
+    <div class="d up">▲ 0.21%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,19.0 10.4,13.4 18.7,10.5 27.1,14.6 35.5,10.8 43.8,4.0 52.2,5.1 60.5,3.1 68.9,3.0 77.3,3.2 85.6,6.8 94.0,6.3" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="6.3" r="2.6" fill="var(--good)"/></svg>
+  </div>
+
+  <div class="tile">
+    <div class="lbl">USD/INR</div>
+    <div class="val">₹92.42</div>
+    <div class="d down">▼ 0.35%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,14.7 10.4,3.0 18.7,18.6 27.1,13.0 35.5,3.0 43.8,19.0 52.2,3.3 60.5,8.7 68.9,12.7 77.3,13.6 85.6,8.2 94.0,15.3" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="15.3" r="2.6" fill="var(--bad)"/></svg>
+  </div>
+
+  <div class="tile">
+    <div class="lbl">Brent</div>
+    <div class="val">$84.77</div>
+    <div class="d down">▼ 6.00%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,4.5 10.4,3.3 18.7,3.0 27.1,4.3 35.5,3.5 43.8,7.0 52.2,8.9 60.5,11.5 68.9,10.2 77.3,11.8 85.6,11.1 94.0,19.0" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="19.0" r="2.6" fill="var(--bad)"/></svg>
+  </div>
+
+  <div class="tile">
+    <div class="lbl">Bitcoin</div>
+    <div class="val">$48,066</div>
+    <div class="d up">▲ 2.42%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,3.0 10.4,3.7 18.7,9.6 27.1,16.7 35.5,19.0 43.8,15.7 52.2,14.8 60.5,14.9 68.9,11.9 77.3,15.3 85.6,15.2 94.0,14.1" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="14.1" r="2.6" fill="var(--good)"/></svg>
+  </div>
+
+</section>
+
+
+<h2 class="sec">Top stories <small>ranked by how many outlets are covering them</small></h2>
+<section class="lead">
+  <div>
+  
+    <article class="story first">
+      <h3><a href="https://theprint.in/india/tmcs-abhishek-alleges-attack-on-his-convoy-in-kolkatas-joka/3124611/">TMC Leader Abhishek Banerjee Alleges Convoy Attack in Kolkata</a></h3>
+      <p>Abhishek Banerjee claimed BJP workers attacked his convoy in Kolkata with stones and eggs while en route to a police appearance.</p>
+      <p class="why"><b>Why it matters:</b> Escalates political tensions between Trinamool and BJP ahead of key elections.</p>
+      <div class="meta"><span class="badge">5 outlets</span>Hindustan Times, India Today, NDTV, The Hindu</div>
+    </article>
+  
+    <article class="story ">
+      <h3><a href="https://www.thehindu.com/news/national/president-murmu-gives-assent-to-delimitation-bills/article71807725.ece">President Murmu Approves Delimitation Bills for Women&#39;s Quota Law</a></h3>
+      <p>President Murmu granted assent to bills setting up fresh delimitation to operationalise women&#39;s reservation and expand legislative seats across India.</p>
+      <p class="why"><b>Why it matters:</b> Formally clears the legal path to implement women&#39;s quota in legislatures.</p>
+      <div class="meta"><span class="badge">5 outlets</span>Hindustan Times, India Today, NDTV, Siasat</div>
+    </article>
+  
+  </div>
+  <div>
+  
+    <article class="story">
+      <h3><a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxPWkh0b2VvWTc4cTBJMktmUlVCTERCWHFqaUEyN0hmeFlfMjZpRHRNMTN6VEh0V1FLcnhNWjFSRDJlbTNfczNXSG1kMzdBWlZ0VHNGN2s4SUJuUm1JaEd6NUQwUGZ5WWwybHc0RnN1bVUtTy1WcnkyYUcwR3pfVld4ZG9BMjNhZV9kVURpNU9sWUk5SE5LaVFPU0F3NWhoSjNRQlZQSkxqYWdZV3F0eGZWUmVuUmZmUTZWcTlvZ2pDVEswN2410gHLAUFVX3lxTE1QZWNHTkhsTzNxeV9KaHF5WktSMjhnVHpXekc2d18tWWN3LUFLZzdQX3dRZER6cUhOVzcyaEIxQ1BkNDJkMG1seUZlbExVQnV0MHBoTEdabFZ2YmZNaUFCWFhOeE9yYkxldEkxZ2JveU9aOWdORm5RWkpWQVVkMVpRckxwUmVHb180bXpoUEN0aWdxdF9mMVZuOFNqTXdrejFvU20wQi04dHg1UjZpV293OXc5WGFIaDkwd1h2emNUak1sLU9CcG01MEJN?oc=5">Admit Cards Released for UP and Telangana Recruitment Exams</a></h3>
+      <p>Hall tickets have been released online for UP PGT candidates and Telangana Police Constable examinees.</p>
+      
+      <div class="meta"><span class="badge">4 outlets</span>Adda247, Education Times, Jagran Josh</div>
+    </article>
+  
+    <article class="story">
+      <h3><a href="https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&amp;at_campaign=rss">India and Canada Move to Rebuild Bilateral Trade Relations</a></h3>
+      <p>Prime Minister Modi visited Canada, focusing on trade pacts alongside Canadian leadership following prolonged diplomatic strains.</p>
+      <p class="why"><b>Why it matters:</b> Signals a pragmatic thaw in strained diplomatic ties through economic alignment.</p>
+      <div class="meta"><span class="badge">5 outlets</span>BBC, Hindustan Times, India Today</div>
+    </article>
+  
+    <article class="story">
+      <h3><a href="https://www.aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain?traffic_source=rss">Exiled Catalan Leader Carles Puigdemont Returns to Spain</a></h3>
+      <p>Former Catalan separatist leader Carles Puigdemont returned to Spain following nine years of self-imposed exile in Belgium.</p>
+      <p class="why"><b>Why it matters:</b> Revives regional sovereignty debates and legal challenges within Spanish politics.</p>
+      <div class="meta"><span class="badge">3 outlets</span>Al Jazeera, DW, The Guardian</div>
+    </article>
+  
+  </div>
+</section>
+
+<section class="cols3">
+
+  
+  <div>
+    <h2 class="sec">🌍 World &amp; conflicts</h2>
+    <ul class="brief">
+    
+      <li><b><a href="https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss">Explosions Hit Prva Iskra Munitions Factory Near Belgrade</a></b> — Multiple heavy blasts struck an explosives facility in an industrial zone near the Serbian capital of Belgrade.
+        <div class="meta"><span class="badge">2 outlets</span>Al Jazeera, The Guardian</div></li>
+    
+      <li><b><a href="https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&amp;at_campaign=rss">Fatal Shooting at Milwaukee Mosque Investigated as Targeted Attack</a></b>
+        <div class="meta"><span class="badge">2 outlets</span>BBC, The Hindu</div></li>
+    
+      <li><b><a href="https://www.theguardian.com/us-news/2026/dec/12/naomi-whitehead-oldest-person">American Woman Aged 116 Becomes World’s Oldest Person</a></b>
+        <div class="meta"><span class="badge">2 outlets</span>NDTV, The Guardian</div></li>
+    
+    </ul>
+  </div>
+  
+
+  
+  <div>
+    <h2 class="sec">🇮🇳 India</h2>
+    <ul class="brief">
+    
+      <li><b><a href="https://www.siasat.com/instagram-blocks-wlf-post-with-priyanka-gandhi-organisers-may-sue-3599238/">Instagram Blocks Wayanad Literature Festival Promotional Post</a></b> — Organisers of the Wayanad Literature Festival consider legal action after Instagram withheld a promotional post featuring Priyanka Gandhi.
+        <div class="meta"><span class="badge">3 outlets</span>Hindustan Times, Siasat</div></li>
+    
+      <li><b><a href="https://www.thehindu.com/news/national/karnataka/four-bengaluru-dental-college-students-killed-one-injured-as-car-collides-with-ksrtc-bus-near-in-tumkuru/article71806985.ece">Four Dental Students Killed in Tumkuru Highway Crash</a></b>
+        <div class="meta"><span class="badge">3 outlets</span>Siasat, The Hindu</div></li>
+    
+      <li><b><a href="https://news.google.com/rss/articles/CBMickFVX3lxTFBuU05fY0N0c0NNTlp4Qm51akktLUZ6TFRiZ1k1SUR1MjZKRUZnMURoOW1YLTlOS0Jxckx0a2NMcFRESEQzUGk1WFdQQlNxVGNaN0dnVTdaMTQ4NXAwTDZ1Zm9FT0RUVzNlTklwTHFTX0NFUdIBeEFVX3lxTE1IUVMwazNHYnNNX0M1RklQUFVNRExNMmthcEZJcnBLaWw5NWlfa0Z0N3BRNGFlMHNobTlSLTdEa2YzbEVBS3MyaC1sbzNCMV92bmVNMkJ6WmxZM2ZHWXIxdlRKdDZqcVFfd1RFcDZvRVQzNldrclZtVw?oc=5">Trinamool Shares Footage Following Abhishek Banerjee Convoy Attack</a></b>
+        <div class="meta"><span class="badge">2 outlets</span>India Today, The Hindu</div></li>
+    
+    </ul>
+  </div>
+  
+
+  
+  <div>
+    <h2 class="sec">🏙️ Hyderabad &amp; Telangana</h2>
+    <ul class="brief">
+    
+      <li><b><a href="https://www.thehindu.com/news/national/telangana/government-effects-reshuffle-of-ias-officers/article71807618.ece">Telangana Reshuffles Eight IAS Officers Across Key Departments</a></b> — The Telangana government issued transfer orders for eight senior bureaucrats, including former GHMC Commissioner Ilambarithi K.
+        <div class="meta"><span class="badge">4 outlets</span>Hyderabad Mail, Siasat</div></li>
+    
+      <li><b><a href="https://www.thehindu.com/news/cities/Hyderabad/class-x-student-dies-after-punishment-at-hyderabad-school-dean-and-management-booked/article71805615.ece">Hyderabad Student Dies Following School Punishment; Officials Booked</a></b>
+        <div class="meta"><span class="badge">3 outlets</span>Siasat, The Hindu</div></li>
+    
+      <li><b><a href="https://telanganatoday.com/vinod-kumar-flags-regional-imbalance-in-telanganas-investment-policy">BRS Criticises Telangana Investment Policy Over Regional Disparity</a></b>
+        <div class="meta"><span class="badge">3 outlets</span>Deccan Chronicle, Hyderabad Mail</div></li>
+    
+    </ul>
+  </div>
+  
+
+</section>
+
+<div class="page2">
+<section class="cols2">
+  <div>
+    <h2 class="sec">🤖 AI & tech</h2>
+    <ul class="brief">
+    
+      <li><b><a href="https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart">SpaceX-Tesla Merger Talks Collapse Amid Operational Scrutiny</a></b> — Reports examine why the anticipated corporate combination between Elon Musk’s SpaceX and electric automaker Tesla fell through.<div class="meta">The Verge</div></li>
+    
+      <li><b><a href="https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review">Teenage Engineering Introduces KO-Amp 35 Audio Device</a></b><div class="meta">The Verge</div></li>
+    
+      <li><b><a href="https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer">Fortnite Resurgence Highlights Ongoing Battle Royale Meta Shifts</a></b><div class="meta">The Verge</div></li>
+    
+      <li><b><a href="https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/">Commercial Providers Offer Turnkey National Space Programs</a></b><div class="meta">Ars Technica</div></li>
+    
+    </ul>
+    <h2 class="sec">🚀 Space</h2>
+    <ul class="brief">
+    
+      <li><b><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT2pVcUQ1dzBoazUyaEh3OTRaN0J5MXctWUgwSC1RT3dVcjlPb3RmTW95eHNOLXYzczlDTFVlbkp6cFRmXzFZUWFTRkE5Umt6dUpscC00LS1raVN5Vks1Ym1EdWVJQ2JDVWlDam9VZ0NYeWU3N2w5b2pIOWxDcVpiZ2pmUXFVMFQ5TmROWEdCaXJwV29kWWgyVlVPVXNHV190RTJHMlNqNWFPc2JydFpOclNZQmZOd21MZDA5YkM5ZFXSAcYBQVVfeXFMTlVNUjFEN0QzTXFGSmtMbUprdEJlTG9uOTFOUngtLUpMSzFlS1l1SmhyWk95b2phMGRNOVJHRWJGcjdabER4eTBaNUhzOTNBeHQwUlMxcjN6eE5odUxKMFpXS0R3bWFseEx3eURZdEdiRlVKRmF1S0NDWE16b3dvY0lGeTcwbWk3LWl6bkVWcXpnX0N2REN3TW9DT2d1ZThGVFZTQS14SGpOUlpKWkZKUlozTDQ4UXEwOFd3WHZ3dzYyZ0pJdFVB?oc=5">ISRO Invites Academic Institutes for START 2027 Program</a></b> — ISRO opened applications for universities and colleges to host its Space Science and Technology Awareness Training program.</li>
+    
+      <li><b><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQlVQeVZ2RlZTRTRRZ0hjdlRfNGZWdlcxa2R2cmRZWWtxODR4eTJpOUhzS1dCelN4U2tWdHM0U1hManJLajBTXzUyNE4yYVVCa25sRzB3TGpCZmFNQXJsTGt2c21IWkdTdUxyR2x0Qkh0OVRDYW1BX1h0TVc1YUtjWWF4eXZRT0hLZE9DQ0lucVY5eTQ5YTBnTjZ2Rmp2UnhiWFFWaG5VeloyR2ZJT3hFMkhGM29aOHlOZGFwbW43bGJFd9IB0gFBVV95cUxORzlLX096Y25la3pfYXdqRHdYTDdvQWZJLTZnVENaVUhuYTNvX3hjWWdiOTBBVkxUbU1TamU5eUU5STRsYmU2T1pCN0ZfbTJLdmEtamlPVWNOVzVFQS05Zm40d3JGY3Zab2JHWklVMUpIeWZ4NDlJd0c2SEU1SnN2aTRtektPREUxZDlUOE1YV1ZFdHkzWkJvMjViT2czeFFWVk9NM3BLNF9NeS1SYU9NbVFBcHlXNTUtNGtDM1FzWl96WEtsb3A4cFBQLWtfSnE0WFE?oc=5">High Court Validates ISRO&#39;s 81-Acre Karnataka Land Acquisition</a></b></li>
+    
+      <li><b><a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUkFrd3JYQkhRTXlJZ3BpcjI2Y2JhZlZoTjNWRlpPei1CWjE4M2ZNZktUdXp4TkxqWHB0X0xNN3A1a1k2RS1nMXNJVDN1NzMzSGNSTmdUU1JwN1h3LTV0eVhBS3owYVpVQXBZU25sNDlLZThsM1ZTZF9ad0prX0ZWbFpzSUlWcDRvUTZNUmN5Y2VCaHJHQVJtOEdObHNqM1FIWmVGeFFfTWE4ZlNncjhjYWhCdk9UZGlKbHRkZ2dXMUxUWnRobUt6Q2lLZjZnOXJwNzZBOTYzaF9mOTFBTjZ0bjZ5dGNSdTJq0gHuAUFVX3lxTE5KWWdPZ3VXMnZqU3pzS3ZDTEtxbWg4R3l0ckRYWkEzZ0JONkRJTDhRM192ZEZZX2tDSEI1WWtBVkI5Z3ByNnJnX2U4ejl2UE9VZkFtSmlibzhjakNrc3Q1N09JbHJEWnRicHFRcjVQZF9fcFc4SHNtcWpxUjhYNU9KYUJyQ3l4ZGJnSXBOa3hER1QyN3Q0aUFuTmlkbUxVQ1gxNmtuMkJhN0tmSmtMRlZzeW9zN1cybFY3ekdaNXJRcU1NRTdZeFlFQkRiTGNGMlYxNVlqa2pucTR5NE5jcjk5RldEc0xZTGgxYmtYZmc?oc=5">Private Aerospace Firms Vital for India&#39;s Space Economy: ISRO</a></b></li>
+    
+    
+      <li>🛰️ <b>Next launch:</b> Electron | BlackSky Gen-3 6 — Rocket Lab, <span data-net="2026-12-13T12:15:00Z">2026-12-13</span> · Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand</li>
+    
+    </ul>
+    
+  </div>
+  <div>
+    <h2 class="sec">📈 Markets & gold <small>2026-12-11</small></h2>
+    <p style="margin:0 0 8px">Nifty rose 0.79% to 25,921.80 and Sensex gained 0.91%, while gold edged up 0.21% to ₹1,11,631.64 per 10g; Brent crude plunged 6.0% to $84.77.</p>
+    <div class="chart" id="goldchart"><div class="small">Gold, ₹ per 10 g · international spot equivalent (excl. duty & GST)</div><svg viewBox="0 0 520 150" width="100%" role="img" aria-label="Gold price, last 30 sessions, from ₹115,851 to ₹111,632 per 10 g"><line x1="58" x2="512" y1="108.0" y2="108.0" stroke="var(--rule)" stroke-width="1"/><text x="52" y="112.0" text-anchor="end" font-size="10.5" fill="var(--ink-3)">₹106.9k</text><line x1="58" x2="512" y1="68.0" y2="68.0" stroke="var(--rule)" stroke-width="1"/><text x="52" y="72.0" text-anchor="end" font-size="10.5" fill="var(--ink-3)">₹113.9k</text><line x1="58" x2="512" y1="28.0" y2="28.0" stroke="var(--rule)" stroke-width="1"/><text x="52" y="32.0" text-anchor="end" font-size="10.5" fill="var(--ink-3)">₹120.8k</text><line id="gx" x1="0" x2="0" y1="8" y2="128" stroke="var(--ink-3)" stroke-width="1" style="display:none"/><path d="M58.0,56.5 L73.7,44.4 L89.3,49.4 L105.0,26.7 L120.6,19.8 L136.3,26.4 L151.9,19.6 L167.6,34.0 L183.2,28.0 L198.9,49.6 L214.6,47.0 L230.2,51.4 L245.9,51.4 L261.5,76.0 L277.2,85.9 L292.8,116.4 L308.5,97.1 L324.1,110.9 L339.8,116.1 L355.4,100.6 L371.1,92.5 L386.8,103.9 L402.4,93.3 L418.1,74.4 L433.7,77.5 L449.4,72.1 L465.0,71.7 L480.7,72.2 L496.3,82.1 L512.0,80.8" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="512.0" cy="80.8" r="4" fill="var(--series-1)" stroke="var(--surface)" stroke-width="2"/><text x="508.0" y="71.8" text-anchor="end" font-size="11" font-weight="600" fill="var(--ink)">₹111,632</text><text x="58" y="144" font-size="10.5" fill="var(--ink-3)">2026-10-30</text><text x="512" y="144" text-anchor="end" font-size="10.5" fill="var(--ink-3)">2026-12-11</text><circle id="gdot" r="4.5" fill="var(--series-1)" stroke="var(--surface)" stroke-width="2" style="display:none"/><circle cx="58.0" cy="56.5" r="0" data-v="115851" data-d="2026-10-30"/><circle cx="73.7" cy="44.4" r="0" data-v="117952" data-d="2026-11-02"/><circle cx="89.3" cy="49.4" r="0" data-v="117084" data-d="2026-11-03"/><circle cx="105.0" cy="26.7" r="0" data-v="121024" data-d="2026-11-04"/><circle cx="120.6" cy="19.8" r="0" data-v="122227" data-d="2026-11-05"/><circle cx="136.3" cy="26.4" r="0" data-v="121080" data-d="2026-11-06"/><circle cx="151.9" cy="19.6" r="0" data-v="122257" data-d="2026-11-09"/><circle cx="167.6" cy="34.0" r="0" data-v="119752" data-d="2026-11-10"/><circle cx="183.2" cy="28.0" r="0" data-v="120805" data-d="2026-11-11"/><circle cx="198.9" cy="49.6" r="0" data-v="117044" data-d="2026-11-12"/><circle cx="214.6" cy="47.0" r="0" data-v="117493" data-d="2026-11-13"/><circle cx="230.2" cy="51.4" r="0" data-v="116739" data-d="2026-11-16"/><circle cx="245.9" cy="51.4" r="0" data-v="116737" data-d="2026-11-17"/><circle cx="261.5" cy="76.0" r="0" data-v="112455" data-d="2026-11-18"/><circle cx="277.2" cy="85.9" r="0" data-v="110749" data-d="2026-11-19"/><circle cx="292.8" cy="116.4" r="0" data-v="105445" data-d="2026-11-20"/><circle cx="308.5" cy="97.1" r="0" data-v="108794" data-d="2026-11-23"/><circle cx="324.1" cy="110.9" r="0" data-v="106404" data-d="2026-11-24"/><circle cx="339.8" cy="116.1" r="0" data-v="105501" data-d="2026-11-25"/><circle cx="355.4" cy="100.6" r="0" data-v="108181" data-d="2026-11-27"/><circle cx="371.1" cy="92.5" r="0" data-v="109594" data-d="2026-11-30"/><circle cx="386.8" cy="103.9" r="0" data-v="107617" data-d="2026-12-01"/><circle cx="402.4" cy="93.3" r="0" data-v="109456" data-d="2026-12-02"/><circle cx="418.1" cy="74.4" r="0" data-v="112734" data-d="2026-12-03"/><circle cx="433.7" cy="77.5" r="0" data-v="112209" data-d="2026-12-04"/><circle cx="449.4" cy="72.1" r="0" data-v="113133" data-d="2026-12-07"/><circle cx="465.0" cy="71.7" r="0" data-v="113201" data-d="2026-12-08"/><circle cx="480.7" cy="72.2" r="0" data-v="113115" data-d="2026-12-09"/><circle cx="496.3" cy="82.1" r="0" data-v="111395" data-d="2026-12-10"/><circle cx="512.0" cy="80.8" r="0" data-v="111632" data-d="2026-12-11"/></svg><div class="tt"></div></div>
+    
+    <div class="movers">
+      <div><div class="small"><b>Nifty gainers</b></div><div>AXISBANK <span class="up">▲ 3.05%</span></div><div>BAJFINANCE <span class="up">▲ 2.11%</span></div><div>KOTAKBANK <span class="up">▲ 2.06%</span></div></div>
+      <div><div class="small"><b>Nifty losers</b></div><div>INFY <span class="down">▼ 1.95%</span></div><div>ADANIENT <span class="down">▼ 1.48%</span></div><div>HCLTECH <span class="down">▼ 1.31%</span></div></div>
+    </div>
+    
+    
+  </div>
+</section>
+
+
+<h2 class="sec">⭐ Weekend Saturday special <small>Recipes, culture and fun</small></h2>
+<div class="card special"><h4>Weekend culture</h4><ul class="brief"><li>Grand Theft Auto 6 gameplay shifts and hundred-dollar edition pricing dominate active video game community debates.</li><li>Nitesh Tiwari&#x27;s Ramayana extends its domestic box-office run, while Salman Khan&#x27;s Maatrubhumi sees single-day ticket sales slide.</li><li>Fleece outerwear displaces traditional sweatshirts as winter layering gains traction across regional Indian fashion markets.</li><li>Nonsense terms like pordland, vorpfield, and sicnorpia spark a wave of absurd viral humour across Instagram feeds.</li></ul></div>
+
+
+<section class="cols2">
+  <div>
+    <h2 class="sec">🔥 Trends & culture</h2>
+    <ul class="brief">
+    <li><span class="pill">Gaming</span> <a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQWXdndUFpN0MxZnB1QnVLZEd4SGw3ZGZGcG1aRGxycGNIdnc2bmVhQjJBd1NTOVozTnEycGNacHg5QVNYNlI3cUdYLXJtNXJnNVdPTVV0NFdZaUQzSHBQRXZyZW1jQmREck1kQm9jNW5JcnRBN25aOXo0b2dhR19pcHlmbVFxV2hEOVhxYmdxSVRVNHQwcTl1LTZHRlQ?oc=5">GTA 6 Is Nothing Like GTA 5 – and I Love It for That</a></li><li><span class="pill">Gadgets</span> <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE85V3AzZXI5T000cWtNbnNLVEJHeEdZTUNTek1zMzFDWHB3MW5XWVhubW4xcm1zMVB6OW95aV9VaE00SUNEaFc3TldLdG5LbnVrSG9ON056OUItdlBVaHJuVTRhbmpmLWN3M2tuNkZFUGljYUpmbXJLNjZLLTk?oc=5">iPhone Ultra specs revealed in new leak</a></li>
+    </ul>
+    <div class="small" style="margin-top:6px"><b>Rising on Google (India):</b> levante (200+), villarreal - rayo vallecano (1000+), gta 6 losing metacritic record (1000+), covid-19 (1000+)</div>
+    <div class="small"><b>Most-read on Wikipedia:</b> <a href="https://en.wikipedia.org/wiki/The_Game_Awards_2026">The Game Awards 2026</a>, <a href="https://en.wikipedia.org/wiki/Don_McLean">Don McLean</a>, <a href="https://en.wikipedia.org/wiki/Gadi_Eisenkot">Gadi Eisenkot</a></div>
+  </div>
+  <div>
+    <h2 class="sec">💬 Social pulse</h2>
+    <div class="small"><b>Trending on X · India</b></div><div class="xtags"><a href="https://x.com/search?q=%23ShastrarthKa_ShankhnadPart21"><span>#ShastrarthKa_ShankhnadPart21</span></a><a href="https://x.com/search?q=%23SukhPalBhullarCongressRally"><span>#SukhPalBhullarCongressRally</span></a><a href="https://x.com/search?q=%23ShopeexWilliamEst"><span>#ShopeexWilliamEst</span></a><a href="https://x.com/search?q=WESTIE%20SHOPEE%20WILLIAMEST"><span>WESTIE SHOPEE WILLIAMEST</span></a><a href="https://x.com/search?q=%23Suriya49"><span>#Suriya49</span></a><a href="https://x.com/search?q=LOOK%20HERE"><span>LOOK HERE</span></a></div>
+    <ul class="brief">
+    
+    <li><span class="pill">HN 1581▲</span> <a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.3 Astra</a></li><li><span class="pill">HN 787▲</span> <a href="https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/">Stop the STOP CSAM Act</a></li><li><span class="pill">HN 605▲</span> <a href="https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/">MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead</a></li>
+    <li><span class="pill">★ 9,521</span> <a href="https://github.com/tiann/iDroid"><b>tiann/iDroid</b></a> — Open an app. You&#39;re in iOS.</li><li><span class="pill">★ 6,414</span> <a href="https://github.com/HKUDS/Game-Anything"><b>HKUDS/Game-Anything</b></a> — Game-Anything: Play Games. Learn Anything</li><li><span class="pill">★ 5,528</span> <a href="https://github.com/51bodila/all-uncensored-ai"><b>51bodila/all-uncensored-ai</b></a> — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, p</li>
+    
+    </ul>
+  </div>
+</section>
+
+<section class="cols2">
+  
+  <div>
+    <h2 class="sec">💡 Build with AI <small>project ideas</small></h2>
+    
+    <div class="card"><h4>Local LLM Deployer <span class="pill">Easy</span></h4>
+      <div>Configure and test offline uncensored language models locally based on your machine&#39;s hardware capabilities.</div><div class="small"><b>Tools:</b> Ollama, all-uncensored-ai, Python · <b>Start:</b> Install Ollama and run automated device benchmarking scripts.</div></div>
+    
+    <div class="card"><h4>Smart Wall Dashboard <span class="pill">Medium</span></h4>
+      <div>Repurpose an old tablet into an always-on ambient dashboard showing market tickers, news, and calendar feeds.</div><div class="small"><b>Tools:</b> iPad, WebGPU, Home Assistant · <b>Start:</b> Set up a lightweight local dashboard web app.</div></div>
+    
+  </div>
+  
+  <div>
+    <h2 class="sec">🧰 Platform spotlight</h2>
+    
+    <div class="card"><h4><a href="https://cursor.com">Cursor</a> <span class="pill">Popular</span><span class="pill">Free tier</span></h4>
+      <div>AI-first code editor</div><div class="small"><b>Try:</b> Use inline agent prompts to refactor existing codebases while keeping context within your editor.</div></div>
+    
+    <div class="card"><h4><a href="https://excalidraw.com">Excalidraw AI</a> <span class="pill">Hidden gem</span><span class="pill">Free</span></h4>
+      <div>Text-to-diagram on a whiteboard</div><div class="small"><b>Try:</b> Turn plain text descriptions into editable system architecture diagrams directly on your whiteboard canvas.</div></div>
+    
+    
+    <h2 class="sec">🍳 Recipe of the day</h2>
+    <div class="card recipe"><img src="https://www.themealdb.com/images/media/meals/xxpqsy1511452222.jpg/medium" alt="Matar Paneer">
+      <div><h4><a href="https://www.bbcgoodfood.com/recipes/matar-paneer">Matar Paneer</a></h4>
+      <div class="small">India · Vegetarian · 12 ingredients</div>
+      <div class="small">1 tbls Sunflower Oil, 225g Paneer, 2 Ginger, 1 tsp Cumin, 1 tsp Turmeric, 1 tsp Coriander, 1 Green Chilli, 4 large Tomato…</div></div></div>
+    
+  </div>
+</section>
+</div>
+
+<footer>
+  <span>Ally Gazette · generated 12 Dec 2026, 20:36 IST</span>
+  <span>Summaries link to original reporting. <a href="../archive.html">Archive</a></span>
+</footer>
+</div>
+<script>
+function flip(){const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=dark?'light':'dark';try{localStorage.setItem('ag-theme',r.dataset.theme)}catch(e){}}
+try{const t=localStorage.getItem('ag-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
+document.querySelectorAll('[data-net]').forEach(el=>{const d=new Date(el.dataset.net);const h=(d-Date.now())/36e5;
+  el.textContent=d.toLocaleString('en-IN',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+(h>0?` (in ${h<48?Math.round(h)+'h':Math.round(h/24)+'d'})`:'')});
+const gc=document.getElementById('goldchart');
+if(gc){const tt=gc.querySelector('.tt');const svg=gc.querySelector('svg');const pts=[...svg.querySelectorAll('[data-v]')];const dot=svg.querySelector('#gdot');const cross=svg.querySelector('#gx');
+  svg.addEventListener('mousemove',ev=>{const b=svg.getBoundingClientRect();const x=(ev.clientX-b.left)*svg.viewBox.baseVal.width/b.width;
+    let best=pts[0];for(const p of pts){if(Math.abs(+p.getAttribute('cx')-x)<Math.abs(+best.getAttribute('cx')-x))best=p}
+    dot.setAttribute('cx',best.getAttribute('cx'));dot.setAttribute('cy',best.getAttribute('cy'));dot.style.display='';cross.setAttribute('x1',best.getAttribute('cx'));cross.setAttribute('x2',best.getAttribute('cx'));cross.style.display='';
+    tt.textContent=best.dataset.d+' · ₹'+(+best.dataset.v).toLocaleString('en-IN');tt.style.display='block';
+    const gb=gc.getBoundingClientRect();tt.style.left=Math.min(ev.clientX-gb.left+10,gb.width-140)+'px';tt.style.top=(ev.clientY-gb.top-28)+'px'});
+  svg.addEventListener('mouseleave',()=>{tt.style.display='none';dot.style.display='none';cross.style.display='none'});}
+</script>
+</body>
+</html>
