@@ -1,49 +1,49 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-12",
-  "date_long": "Saturday, 12 December 2026",
-  "edition": "Weekend Saturday",
+  "date": "2026-12-13",
+  "date_long": "Sunday, 13 December 2026",
+  "edition": "Sunday Review",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "12 Dec 2026, 20:36 IST",
+  "generated": "13 Dec 2026, 19:22 IST",
   "weather": {
     "city": "Hyderabad",
-    "temp": 25,
+    "temp": 27,
     "desc": "Clear",
-    "max": 31,
+    "max": 32,
     "min": 19,
     "rain": 0
   },
   "headlines": [
     {
-      "title": "TMC Leader Abhishek Banerjee Alleges Convoy Attack in Kolkata",
+      "title": "Actor Prakash Raj booked in Telangana over alleged hate speech",
+      "outlets": 8,
+      "link": "https://www.hindustantimes.com/india-news/prakash-raj-booked-in-telangana-over-alleged-hate-speech-against-pm-modi-amit-shah-bjp-leaders-101797164677313.html"
+    },
+    {
+      "title": "BJP reconstitutes National Executive, inducting Raghav Chadha and JP Nadda",
       "outlets": 5,
-      "link": "https://theprint.in/india/tmcs-abhishek-alleges-attack-on-his-convoy-in-kolkatas-joka/3124611/"
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX3JzWDY4aTJfdFBtVWE5VS0xX2MxRlNNYTN3dG5SWWdMUzZsN0VRV3I0b0wtMk4wSV9tUmtsdDE5NEJybWdXMTdhQmFaZE1YejBXTmV5NkYybUNNMUpzbjNDZXdzOGNzZTdzaEI4YXRFc2x1WHpxSlc1V0JyVEVIUVZqaUlMVHdHNGJFclZOWFZ4eFpxbF9RcVVFY1FoZF9HZmRnTHA5MlLSAa8BQVVfeXFMT052VGZSLUVyNHhUVktxNFB0dE5RWkNna0NmNms4anJ1TmhKanQ2YTBUZGVUd0lFQW9FZFM3NFFSUlhXZnRQT093dWhrMFB2cXdjTThoNG1wWlB4blJJR1cwcEtNMkVOdkp1YjdDODIyUlBkNFV2WlRlbDdqU3h2V1E2VEl2YVNJWnZrM3RwSXdxQ09QOFFUTjlLM1l0T295bS1kSTAxemhxZVM4TUVEcw?oc=5"
     },
     {
-      "title": "President Murmu Approves Delimitation Bills for Women's Quota Law",
-      "outlets": 5,
-      "link": "https://www.thehindu.com/news/national/president-murmu-gives-assent-to-delimitation-bills/article71807725.ece"
-    },
-    {
-      "title": "Admit Cards Released for UP and Telangana Recruitment Exams",
-      "outlets": 4,
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWkh0b2VvWTc4cTBJMktmUlVCTERCWHFqaUEyN0hmeFlfMjZpRHRNMTN6VEh0V1FLcnhNWjFSRDJlbTNfczNXSG1kMzdBWlZ0VHNGN2s4SUJuUm1JaEd6NUQwUGZ5WWwybHc0RnN1bVUtTy1WcnkyYUcwR3pfVld4ZG9BMjNhZV9kVURpNU9sWUk5SE5LaVFPU0F3NWhoSjNRQlZQSkxqYWdZV3F0eGZWUmVuUmZmUTZWcTlvZ2pDVEswN2410gHLAUFVX3lxTE1QZWNHTkhsTzNxeV9KaHF5WktSMjhnVHpXekc2d18tWWN3LUFLZzdQX3dRZER6cUhOVzcyaEIxQ1BkNDJkMG1seUZlbExVQnV0MHBoTEdabFZ2YmZNaUFCWFhOeE9yYkxldEkxZ2JveU9aOWdORm5RWkpWQVVkMVpRckxwUmVHb180bXpoUEN0aWdxdF9mMVZuOFNqTXdrejFvU20wQi04dHg1UjZpV293OXc5WGFIaDkwd1h2emNUak1sLU9CcG01MEJN?oc=5"
-    },
-    {
-      "title": "India and Canada Move to Rebuild Bilateral Trade Relations",
-      "outlets": 5,
-      "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Exiled Catalan Leader Carles Puigdemont Returns to Spain",
+      "title": "Telangana Lok Adalat resolves record 1.95 lakh cases",
       "outlets": 3,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain?traffic_source=rss"
+      "link": "https://www.thehindu.com/news/national/telangana/telangana-lok-adalat-settles-195-lakh-cases/article71810449.ece"
+    },
+    {
+      "title": "Deadly blast at Serbian explosives factory leaves 13 dead",
+      "outlets": 3,
+      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "AAP protests Gujarat gurdwara demolition amid rising tensions",
+      "outlets": 3,
+      "link": "https://www.siasat.com/aap-workers-protest-against-gurudwara-demolition-in-gujarat-3600133/"
     }
   ],
   "hyderabad": [
-    "Telangana Reshuffles Eight IAS Officers Across Key Departments",
-    "Hyderabad Student Dies Following School Punishment; Officials Booked",
-    "BRS Criticises Telangana Investment Policy Over Regional Disparity"
+    "Kothagudem police file FIR against Prakash Raj",
+    "Telangana confirms seventh case of Nipah virus",
+    "Saina Nehwal appointed BJP National Executive special invitee"
   ],
   "markets": {
     "Nifty 50": {
@@ -67,8 +67,8 @@
       "change_pct": 0.28
     },
     "Bitcoin": {
-      "value": "$48,066",
-      "change_pct": 2.42
+      "value": "$47,952",
+      "change_pct": 0.74
     }
   }
 }
