@@ -563,6 +563,90 @@
     "0dd628eee6": {
       "key": "bt mindrush private players put india map global space business isro chairman somnath",
       "date": "2026-12-12"
+    },
+    "fe289f3505": {
+      "key": "actor prakash raj booked telangana alleged hate speech against pm modi amit shah",
+      "date": "2026-12-13"
+    },
+    "810dad6379": {
+      "key": "bjp reconstitutes national executive committee brings nadda raghav chadha",
+      "date": "2026-12-13"
+    },
+    "66e2f08c22": {
+      "key": "telangana lok adalat settles 95 lakh cases",
+      "date": "2026-12-13"
+    },
+    "670b535699": {
+      "key": "catastrophe moment blast rips through serbia explosives factory",
+      "date": "2026-12-13"
+    },
+    "3a35b77469": {
+      "key": "aap workers protest against gurudwara demolition gujarat",
+      "date": "2026-12-13"
+    },
+    "39f3494c8d": {
+      "key": "republicans win last two house seats midterms following louisiana runoffs",
+      "date": "2026-12-13"
+    },
+    "246406334c": {
+      "key": "vance tells ceos era globalism",
+      "date": "2026-12-13"
+    },
+    "4ae47fe91a": {
+      "key": "senate passes funding bill avert government shutdown",
+      "date": "2026-12-13"
+    },
+    "3183055f8f": {
+      "key": "teesta setalvad dropped ucc meet panel mumbai police pressure claims police deny",
+      "date": "2026-12-13"
+    },
+    "6557292f85": {
+      "key": "modi carney announce india canada trade deal era ties",
+      "date": "2026-12-13"
+    },
+    "a57d139d13": {
+      "key": "sanjay jha named jd chief nitish kumar hands party reins patna meeting",
+      "date": "2026-12-13"
+    },
+    "072ecc04fb": {
+      "key": "fir against actor prakash raj assaulting bjp worker",
+      "date": "2026-12-13"
+    },
+    "dd5746d85f": {
+      "key": "telangana seventh nipah case",
+      "date": "2026-12-13"
+    },
+    "4a2b85b14c": {
+      "key": "badminton star saina nehwal named special invitee bjp national executive telangana",
+      "date": "2026-12-13"
+    },
+    "3645196675": {
+      "key": "dune avengers fight soul blockbuster movies",
+      "date": "2026-12-13"
+    },
+    "a464f1a228": {
+      "key": "el ni os trigger disease outbreaks surveillance get ahead",
+      "date": "2026-12-13"
+    },
+    "3b6fcd85ab": {
+      "key": "google paused work data labeling startup mercor",
+      "date": "2026-12-13"
+    },
+    "326f7f00ef": {
+      "key": "researchers derailed ai cyberattacks games",
+      "date": "2026-12-13"
+    },
+    "3e0554c26f": {
+      "key": "isro announces free online training students want learn space science",
+      "date": "2026-12-13"
+    },
+    "2dc3c2392d": {
+      "key": "30 school students odisha visit isro",
+      "date": "2026-12-13"
+    },
+    "7848261c63": {
+      "key": "mars attacks 30 tim burton box office bomb actually blast",
+      "date": "2026-12-13"
     }
   },
   "platforms": [
@@ -579,7 +663,9 @@
     "Suno",
     "tldraw make-real",
     "Cursor",
-    "Excalidraw AI"
+    "Excalidraw AI",
+    "Runway",
+    "Elicit"
   ],
   "editions": [
     {
@@ -625,7 +711,18 @@
         "India and Canada Move to Rebuild Bilateral Trade Relations",
         "Exiled Catalan Leader Carles Puigdemont Returns to Spain"
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "edition": "Sunday Review",
+      "top": [
+        "Actor Prakash Raj booked in Telangana over alleged hate speech",
+        "BJP reconstitutes National Executive, inducting Raghav Chadha and JP Nadda",
+        "Telangana Lok Adalat resolves record 1.95 lakh cases",
+        "Deadly blast at Serbian explosives factory leaves 13 dead",
+        "AAP protests Gujarat gurdwara demolition amid rising tensions"
+      ]
     }
   ],
-  "last_run": "2026-12-12T15:06:52.835683+00:00"
+  "last_run": "2026-12-13T13:54:32.613286+00:00"
 }
