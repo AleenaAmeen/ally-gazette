@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ally Gazette · Monday, 14 December 2026</title>
+<meta name="description" content="Ally Gazette: Market Monday · India&#39;s biggest airline cancels more than 200 flights after Microsoft outage">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ally Gazette">
+<meta name="theme-color" content="#14213d">
+<link rel="apple-touch-icon" href="../icon.png">
+<link rel="icon" href="../icon.png">
+<style>
+:root{
+  color-scheme: light;
+  --paper:#fbfaf7; --surface:#ffffff; --ink:#191919; --ink-2:#555; --ink-3:#8a8a8a; --rule:#e3e0d8;
+  --accent:#14213d; --accent-2:#b8860b; --good:#0a7d28; --bad:#c62828; --series-1:#257de0; --spark:#9a9a9a;
+  --chip:#efece4;
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])){
+    color-scheme: dark;
+    --paper:#121212; --surface:#191919; --ink:#efefef; --ink-2:#b8b8b8; --ink-3:#8c8c8c; --rule:#2e2e2e;
+    --accent:#9db4e8; --accent-2:#e0b84a; --good:#3fbf5f; --bad:#f06262; --series-1:#338ced; --spark:#777; --chip:#262626;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --paper:#121212; --surface:#191919; --ink:#efefef; --ink-2:#b8b8b8; --ink-3:#8c8c8c; --rule:#2e2e2e;
+  --accent:#9db4e8; --accent-2:#e0b84a; --good:#3fbf5f; --bad:#f06262; --series-1:#338ced; --spark:#777; --chip:#262626;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none} a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:18px 20px 40px}
+.serif{font-family:Georgia,"Times New Roman",serif}
+header.mast{text-align:center;border-bottom:3px double var(--ink);padding-bottom:8px}
+.mast-top{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-2);text-transform:uppercase;letter-spacing:.06em}
+.mast h1{font:700 54px/1 Georgia,"Times New Roman",serif;margin:6px 0 2px;letter-spacing:-.01em}
+.mast .tag{font-size:13px;color:var(--ink-2);font-style:italic}
+.edition-badge{display:inline-block;background:var(--accent);color:var(--paper);padding:2px 10px;border-radius:999px;font-size:12px;font-style:normal;letter-spacing:.04em;margin-left:6px}
+.ticker{display:grid;grid-template-columns:repeat(8,1fr);gap:0;border-bottom:1px solid var(--rule);margin:0 0 14px}
+.tile{padding:8px 8px 6px;border-right:1px solid var(--rule)} .tile:last-child{border-right:0}
+.tile .lbl{font-size:11px;color:var(--ink-2);white-space:nowrap}
+.tile .val{font-weight:650;font-size:15px;font-variant-numeric:tabular-nums}
+.tile .d{font-size:11.5px;font-variant-numeric:tabular-nums}
+.up{color:var(--good)} .down{color:var(--bad)}
+.tile svg{display:block;margin-top:2px;width:100%;max-width:110px;height:22px}
+.ticker>*,.lead>*,.cols3>*,.cols2>*{min-width:0}
+.story h3,ul.brief li{overflow-wrap:anywhere}
+html,body{overflow-x:hidden}
+h2.sec{font:700 13px/1 -apple-system,"Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:.09em;color:var(--accent);
+  border-top:2px solid var(--ink);padding-top:6px;margin:16px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+h2.sec small{font-weight:400;letter-spacing:0;text-transform:none;color:var(--ink-3);font-size:11.5px}
+.lead{display:grid;grid-template-columns:1.35fr 1fr;gap:22px}
+.story{padding:0 0 9px;margin:0 0 9px;border-bottom:1px solid var(--rule)} .story:last-child{border-bottom:0}
+.story h3{font:700 19px/1.2 Georgia,serif;margin:0 0 3px}
+.lead .story.first h3{font-size:25px}
+.story p{margin:2px 0;color:var(--ink)} .why{color:var(--ink-2);font-size:13.5px} .why b{color:var(--accent-2)}
+.meta{font-size:11.5px;color:var(--ink-3);margin-top:3px}
+.badge{display:inline-block;background:var(--chip);border-radius:4px;padding:0 6px;font-size:11px;color:var(--ink-2);margin-right:4px}
+.badge.dev{background:var(--accent-2);color:#fff}
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+ul.brief{list-style:none;margin:0;padding:0} ul.brief li{padding:5px 0;border-bottom:1px dotted var(--rule);font-size:14px}
+ul.brief li:last-child{border-bottom:0}
+ul.brief b{font-weight:650}
+.small{font-size:12.5px;color:var(--ink-2)}
+.chart{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:8px 10px;position:relative}
+.chart .tt{position:absolute;pointer-events:none;background:var(--ink);color:var(--paper);font-size:11.5px;padding:2px 6px;border-radius:4px;display:none;white-space:nowrap}
+.movers{display:grid;grid-template-columns:1fr 1fr;gap:10px;font-size:13px;margin-top:8px;font-variant-numeric:tabular-nums}
+.movers div span{float:right}
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:9px 11px;margin-bottom:8px}
+.card h4{margin:0 0 3px;font-size:14.5px}
+.pill{display:inline-block;font-size:11px;border:1px solid var(--rule);border-radius:999px;padding:0 7px;margin:0 3px 3px 0;color:var(--ink-2)}
+.xtags span{display:inline-block;background:var(--chip);border-radius:999px;padding:2px 9px;margin:0 4px 5px 0;font-size:12.5px}
+.recipe{display:grid;grid-template-columns:96px 1fr;gap:10px} .recipe img{width:96px;height:96px;object-fit:cover;border-radius:6px}
+footer{margin-top:22px;border-top:3px double var(--ink);padding-top:8px;font-size:12px;color:var(--ink-3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.toggle{cursor:pointer;background:none;border:1px solid var(--rule);color:var(--ink-2);border-radius:999px;padding:1px 9px;font-size:12px}
+@media screen and (max-width:820px){
+  .ticker{grid-template-columns:repeat(4,1fr)} .tile:nth-child(4n){border-right:0} .tile{border-bottom:1px solid var(--rule)}
+  .lead,.cols3,.cols2{grid-template-columns:1fr;gap:4px} .mast h1{font-size:40px} .mast-top span.hide-m{display:none}
+  .wrap{padding:12px 12px 30px} .lead .story.first h3{font-size:22px} .tile{padding:6px 5px} .tile .val{font-size:13.5px}
+  h2.sec small{display:none}
+}
+@media print{
+  @page{size:A4;margin:8mm 9mm}
+  :root,:root[data-theme="dark"]{color-scheme:light;--paper:#fff;--surface:#fff;--ink:#111;--ink-2:#444;--ink-3:#777;--rule:#ddd;--accent:#14213d;--accent-2:#9a6f00;--good:#0a7d28;--bad:#c62828;--series-1:#257de0;--spark:#999;--chip:#eee}
+  body{background:#fff;font-size:9.6px;line-height:1.32} .wrap{max-width:none;padding:0}
+  .mast h1{font-size:34px;margin:2px 0} .mast .tag{font-size:10px} .mast-top{font-size:8.5px}
+  .tile{padding:4px 5px} .tile .val{font-size:11px} .tile .lbl,.tile .d{font-size:8.5px} .tile svg{height:14px}
+  h2.sec{font-size:9.5px;margin:8px 0 4px;padding-top:4px} h2.sec small{font-size:8.5px}
+  .story{padding:0 0 4px;margin:0 0 4px} .story h3{font-size:12.5px} .lead .story.first h3{font-size:15.5px}
+  .why,.small,.meta,.movers{font-size:8.5px} ul.brief li{font-size:9.4px;padding:2px 0}
+  .lead,.cols3,.cols2{gap:14px} .card{padding:4px 7px;margin-bottom:4px} .card h4{font-size:10px}
+  .chart svg{max-height:90px} .recipe{grid-template-columns:60px 1fr} .recipe img{width:60px;height:60px}
+  .xtags span{font-size:8.5px;padding:1px 6px;margin-bottom:2px} .pill,.badge{font-size:8px}
+  .toggle{display:none} .special ul.brief{columns:2;column-gap:14px} .chart .tt{display:none} footer{font-size:8px;margin-top:8px}
+  a{text-decoration:none} article,.card,li{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="mast">
+  <div class="mast-top">
+    <span>Monday, 14 December 2026</span>
+    <span class="hide-m">Hyderabad · 26°C Overcast · H 31° L 20°</span>
+    <span>3 min read <button class="toggle" onclick="flip()" aria-label="Toggle dark mode">◐</button></span>
+  </div>
+  <h1>Ally Gazette</h1>
+  <div class="tag">Your world, briefly.<span class="edition-badge">Market Monday</span></div>
+</header>
+
+
+<section class="ticker" aria-label="Markets">
+
+  <div class="tile">
+    <div class="lbl">Nifty 50</div>
+    <div class="val">25,932</div>
+    <div class="d up">▲ 0.04%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,19.0 10.4,3.0 18.7,10.6 27.1,17.2 35.5,17.8 43.8,16.3 52.2,9.8 60.5,9.3 68.9,8.5 77.3,15.7 85.6,9.7 94.0,9.5" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="9.5" r="2.6" fill="var(--good)"/></svg>
+  </div>
+
+  <div class="tile">
+    <div class="lbl">Sensex</div>
+    <div class="val">84,350</div>
+    <div class="d down">▼ 0.30%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,19.0 10.4,3.0 18.7,8.1 27.1,16.2 35.5,18.7 43.8,14.6 52.2,8.2 60.5,8.8 68.9,7.8 77.3,14.2 85.6,7.0 94.0,9.4" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="9.4" r="2.6" fill="var(--bad)"/></svg>
+  </div>
+
+  <div class="tile">
+    <div class="lbl">S&amp;P 500</div>
+    <div class="val">7,122</div>
+    <div class="d up">▲ 0.79%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,7.8 10.4,5.7 18.7,3.1 27.1,3.2 35.5,3.0 43.8,7.8 52.2,11.2 60.5,9.6 68.9,9.6 77.3,19.0 85.6,18.1 94.0,15.6" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="15.6" r="2.6" fill="var(--good)"/></svg>
+  </div>
+
+  <div class="tile">
+    <div class="lbl">Nasdaq</div>
+    <div class="val">23,894</div>
+    <div class="d up">▲ 1.30%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,10.3 10.4,6.5 18.7,3.0 27.1,4.2 35.5,3.3 43.8,9.7 52.2,13.6 60.5,11.4 68.9,11.0 77.3,19.0 85.6,16.2 94.0,12.9" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="12.9" r="2.6" fill="var(--good)"/></svg>
+  </div>
+
+  <div class="tile">
+    <div class="lbl">Gold ₹/10g</div>
+    <div class="val">₹110,055</div>
+    <div class="d down">▼ 1.41%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,17.4 10.4,13.3 18.7,19.0 27.1,13.7 35.5,4.3 43.8,5.8 52.2,3.2 60.5,3.0 68.9,3.2 77.3,8.2 85.6,7.5 94.0,12.0" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="12.0" r="2.6" fill="var(--bad)"/></svg>
+  </div>
+
+  <div class="tile">
+    <div class="lbl">USD/INR</div>
+    <div class="val">₹92.17</div>
+    <div class="d down">▼ 0.62%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,13.5 10.4,3.0 18.7,17.1 27.1,12.1 35.5,3.0 43.8,17.4 52.2,3.3 60.5,8.1 68.9,11.7 77.3,12.6 85.6,7.7 94.0,19.0" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="19.0" r="2.6" fill="var(--bad)"/></svg>
+  </div>
+
+  <div class="tile">
+    <div class="lbl">Brent</div>
+    <div class="val">$85.68</div>
+    <div class="d up">▲ 1.07%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,3.3 10.4,3.0 18.7,4.3 27.1,3.5 35.5,7.0 43.8,8.9 52.2,11.5 60.5,10.2 68.9,11.8 77.3,11.1 85.6,19.0 94.0,17.7" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="17.7" r="2.6" fill="var(--good)"/></svg>
+  </div>
+
+  <div class="tile">
+    <div class="lbl">Bitcoin</div>
+    <div class="val">$46,694</div>
+    <div class="d down">▼ 1.87%</div>
+    <svg viewBox="0 0 96 22" preserveAspectRatio="none" aria-hidden="true"><polyline points="2.0,3.0 10.4,15.2 18.7,19.0 27.1,13.4 35.5,11.8 43.8,12.0 52.2,6.8 60.5,12.7 68.9,12.6 77.3,11.5 85.6,11.5 94.0,13.0" fill="none" stroke="var(--spark)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="94.0" cy="13.0" r="2.6" fill="var(--bad)"/></svg>
+  </div>
+
+</section>
+
+
+<h2 class="sec">Top stories <small>ranked by how many outlets are covering them</small></h2>
+<section class="lead">
+  <div>
+  
+    <article class="story first">
+      <h3><a href="https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&amp;at_campaign=rss">India&#39;s biggest airline cancels more than 200 flights after Microsoft outage</a></h3>
+      <p>IndiGo said its systems had been restored and operations were returning to normal.</p>
+      
+      <div class="meta"><span class="badge">5 outlets</span>BBC, Hindustan Times, Reuters, Telangana Today</div>
+    </article>
+  
+    <article class="story ">
+      <h3><a href="https://www.hindustantimes.com/india-news/rajasthan-uniform-civil-code-bill-passed-by-state-assembly-amid-walkout-by-opposition-101797240761045.html">Rajasthan Uniform Civil Code Bill passed by state assembly amid walkout by Opposition</a></h3>
+      <p>The Congress boycotted the debate on the Bill after the Speaker turned down its demand for a separate discussion on the law and order situation in the state.</p>
+      
+      <div class="meta"><span class="badge">4 outlets</span>Hindustan Times, India Today, The Indian Express, The Times of India</div>
+    </article>
+  
+  </div>
+  <div>
+  
+    <article class="story">
+      <h3><a href="https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-live-updates-asansol-chinakuri-coal-workers-trapped-death-toll-rescue-efforts-december-14-2026/article71813436.ece">Bengal mine explosion LIVE | Another 10-14 hours needed for rescue teams to reach affected area, says CM Adhikari</a></h3>
+      <p>Asansol coal mine blast LIVE updates: Rescue teams are working to install temporary ventilation stoppings on both sides of the roadway to secure access and speed up the…</p>
+      
+      <div class="meta"><span class="badge">3 outlets</span>Hindustan Times, Siasat, The Hindu</div>
+    </article>
+  
+    <article class="story">
+      <h3><a href="https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss">Israel&#39;s new cabinet approves inquiry into 7 October 2023 attack</a></h3>
+      <p>Decision means leadership of former PM Benjamin Netanyahu will come under intense scrutiny Israel’s new government has approved a national inquiry into the Hamas-led attacks of 7 October…</p>
+      
+      <div class="meta"><span class="badge">3 outlets</span>Al Jazeera, BBC, The Guardian</div>
+    </article>
+  
+    <article class="story">
+      <h3><a href="https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss">LIVE: Trump hosts world leaders near Miami for G20 summit</a></h3>
+      <p>The US president is preparing to welcome some of the world&#39;s most powerful leaders at his Florida golf resort.</p>
+      
+      <div class="meta"><span class="badge">3 outlets</span>Al Jazeera, Reuters, Telangana Today</div>
+    </article>
+  
+  </div>
+</section>
+
+<section class="cols3">
+
+  
+  <div>
+    <h2 class="sec">🌍 World &amp; conflicts</h2>
+    <ul class="brief">
+    
+      <li><b><a href="https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss">China earthquake kills 61 as rescuers search for survivors in freezing weather</a></b> — Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least…
+        <div class="meta"><span class="badge">3 outlets</span>Al Jazeera, BBC</div></li>
+    
+      <li><b><a href="https://www.theguardian.com/us-news/2026/dec/14/oklahoma-police-force-resigns-howe">Entire Oklahoma police force resigns after outrage over 70-year-old woman’s arrest</a></b>
+        <div class="meta"><span class="badge">2 outlets</span>The Guardian, The Times of India</div></li>
+    
+      <li><b><a href="https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&amp;at_campaign=rss">Journey drummer Deen Castronovo dies aged 62</a></b>
+        <div class="meta"><span class="badge">2 outlets</span>BBC, The Guardian</div></li>
+    
+    </ul>
+  </div>
+  
+
+  
+  <div>
+    <h2 class="sec">🇮🇳 India</h2>
+    <ul class="brief">
+    
+      <li><b><a href="https://www.siasat.com/bengal-mine-blast-51-still-trapped-as-rescue-operation-continues-3600538/">Bengal coal mine blast: Two dead, 51 trapped miners face toxic gas</a></b> — Eight workers from Jharkhand’s Jharia coalfield are feared trapped after an explosion at West Bengal’s Chinakuri coal mine, leaving families anxiously awaiting news.
+        <div class="meta"><span class="badge">3 outlets</span>Hindustan Times, NDTV</div></li>
+    
+      <li><b><a href="https://www.indiatoday.in/india/video/india-us-bilateral-talks-amid-ongoing-trade-deal-at-g20-summit-ytvd-3061183-2026-12-14?utm_source=rss">India US bilateral talks at G20 summit focus on trade deal nearing completion</a></b>
+        <div class="meta"><span class="badge">2 outlets</span>Bloomberg, India Today</div></li>
+    
+      <li><b><a href="https://www.thehindu.com/news/national/india-us-trade-deal-will-not-be-signed-during-modi-trump-g20-meet-commerce-secretary/article71814048.ece">India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary</a></b>
+        <div class="meta"><span class="badge">2 outlets</span>Siasat, The Hindu</div></li>
+    
+    </ul>
+  </div>
+  
+
+  
+  <div>
+    <h2 class="sec">🏙️ Hyderabad &amp; Telangana</h2>
+    <ul class="brief">
+    
+      <li><b><a href="https://telanganatoday.com/telangana-seeks-rs-30-000-crore-drought-aid">Telangana seeks Rs 30,000 crore drought assistance in Union Budget 2027-28</a></b> — Telangana has sought Rs 30,000 crore in drought assistance and a higher borrowing limit in the 2027-28 Union Budget.
+        <div class="meta"><span class="badge">4 outlets</span>Deccan Chronicle, NewsMeter</div></li>
+    
+      <li><b><a href="https://timesofindia.indiatimes.com/city/hyderabad/midwest-energy-commences-production-at-indias-first-commercial-scale-rare-earth-magnet-facility-in-hyderabad/articleshow/136729126.cms">Midwest Energy commences production at India’s first commercial scale rare earth magnet facility in Hyderabad</a></b>
+        <div class="meta"><span class="badge">3 outlets</span>Business Standard, BusinessLine</div></li>
+    
+      <li><b><a href="https://timesofindia.indiatimes.com/city/hyderabad/olectra-greentech-rolls-out-its-5000th-electric-bus-in-hyderabad/articleshow/136731785.cms">Olectra Greentech rolls out its 5,000th electric bus in Hyderabad</a></b>
+        <div class="meta"><span class="badge">3 outlets</span>Telangana Today, The Times of India</div></li>
+    
+    </ul>
+  </div>
+  
+
+</section>
+
+<div class="page2">
+<section class="cols2">
+  <div>
+    <h2 class="sec">🤖 AI & tech</h2>
+    <ul class="brief">
+    
+      <li><b><a href="https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/">The Download: AI clones of doctors and not-quite-breakthroughs</a></b> — This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology.<div class="meta">MIT Tech Review</div></li>
+    
+      <li><b><a href="https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss">Meta resolves outage after Instagram, Facebook and WhatsApp go down</a></b><div class="meta">BBC</div></li>
+    
+      <li><b><a href="https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/">AI vultures devour remains of bankrupt companies and feast on employee data</a></b><div class="meta">Ars Technica</div></li>
+    
+      <li><b><a href="https://www.theverge.com/entertainment/1048609/best-games-2026">The best games of 2026</a></b><div class="meta">The Verge</div></li>
+    
+    </ul>
+    <h2 class="sec">🚀 Space</h2>
+    <ul class="brief">
+    
+      <li><b><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxQUDZvRGhyWkoxVmpITi1mSENYV0VJbmlBQkZtXzZjMUYyaXVxRkU4a21rbThJN0RsSXd4UlYyX3lmcVoxTEphb2xSR2dlSGFCXzhoa2hjYzkzekNxYlU4cThMdkpoNWN2VFpaaUx1Xy1scGRhcXotdkFKbG9XdHBLRW9GeVhhQ0HSAYwBQVVfeXFMUElfQmpudzdRSHhiX0daMlRyMC1XMm1OT1ZVR0locXhMczVzeHJGZ2FhTS1TWkgwbHp5dnVEMzZRb2dEM1hNaVFFQ0dYNFNuQU5xMGhqTlRhMXFHTXlqS2ZENlZJeHdZRkZfbFJWVkU3NlMwTHBNeERVREpsdGJYQWFxOG9TY1lzSDQ2M1o?oc=5">30 school students of Odisha to visit to ISRO</a></b></li>
+    
+      <li><b><a href="https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMzVEenpZckRMT3laRmhTQWVjU3BjeVk4cVZMSUlzTWlXYlZDWlhjWHZ2Z0xDRGVfTGpFbDFXWHJ6Wk9BQWFkeC1nMDBCaGtIWFppcjlIeTBLbGttdmlOWFBZekxFd09ILUxtelFnM3lwYVJuYWJRX0VmSnJJc1ZsT01BRlFWaVFGbTNlSFNOUWJvOHkwS3U2STJnZVlrNmlvdnlhbFlCdjhFQThzMjJESFpSZ1F2RDJXRU1KMHdQdG1wWXNVYmQwMmNuSWJGX044QjFxTHZOOXBaeDlsTFVFanVXbFNhV0luaTRXUV9R0gH0AUFVX3lxTFBURGJYZFg2OGdLMEYxelJzV242U0VvZjNnWFkwOUVNT0VJZGc2b2lNWnBzSXRkTDRFV09mbEhmTVZOTzNzN0ppRll6YTRYMXhEZWcxaXJWVVNGUTgycEUwaHFydVZBemVhdElPTG5aV2JnU3ZCZkVwX3ZIMGxkMl8xMktJZGtnTnlPMjVXRGxNaEs4NlhwYks5UVBJX0lUd1lYVEhHbFBoakZWal9zbnRSN3A0aGdqcWh5T1NBZ2NhOVpBOHhMWE40YmZPc0p2MktEWDUwWnN6ZktkMUx1U0d1b1VWM2c2QzV2bm5zZlQ1dUlBczQ?oc=5">ISRO opens free online space training for 2027: How schools, students can apply</a></b></li>
+    
+      <li><b><a href="https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVUJTZTVTS0t0dUVPSFBQbTRPbHl0WGtzX0FMRnVyLVFZQXotMldCZk1uVDlmZFczVWFkekZCVHJBRC1SSnhkMDYyeF9FalVoSV9sbm5HcGRkQUhnamNMYW5acTZQM3hCaXF1MWthTnRSNEpYZFhGQm5yd2RVOW5USzBKVkRxenBTVFBxQzEyZ2RHX1Iya01KRVpsWGFidWVvOGJLRC1VdnFjWmp3bENwS2lMWnZCYTZPMl85aW44LTB3dWE1MV9QMTJFUGJVVGZXT3RXVlpvekJfaWo5dGR3eUk2NTQ0WDU00gHuAUFVX3lxTFBDdUd1UlFXOFNXVjBTaHB0ZUhUS1R6ZVJIMXlsU3hxNTJ5SUhrOUpVeDRnX1hjdzk0NHp0OWNfdVZSbDlPem13dS1EemVncU43SXo0bHB6QnNRbjFWaXlKLWpyM3g3anFUc1ltS2Z0UnlVMFFfby1kaVVSNTg4UGl5cnpfTTA0ZGtCcUpXeUpaZlB5eWp4U0kxRmxvWGRlY09OSjFmMzRxanExN0V0clBuMHp2aFMxTUh4ZG9sY3lpYjV4ckU0dTVUMXN0TFZLYXpkUnRFZDVpWlhaLTZmQUNxWDloSWdlal9rQjFDT2c?oc=5">Forget about Nasa: Former Isro chief calls for youngsters to join Indian space agency</a></b></li>
+    
+    
+      <li>🛰️ <b>Next launch:</b> Falcon 9 Block 5 | USSF-321 — SpaceX, <span data-net="2026-12-14T02:10:58Z">2026-12-14</span> · Vandenberg SFB, CA, USA</li>
+    
+    </ul>
+    
+  </div>
+  <div>
+    <h2 class="sec">📈 Markets & gold <small>2026-12-14</small></h2>
+    <p style="margin:0 0 8px">Nifty 50 ▲0.04% · S&amp;P 500 ▲0.79% · Gold ₹/10g ▼1.41%</p>
+    <div class="chart" id="goldchart"><div class="small">Gold, ₹ per 10 g · international spot equivalent (excl. duty & GST)</div><svg viewBox="0 0 520 150" width="100%" role="img" aria-label="Gold price, last 30 sessions, from ₹117,633 to ₹110,055 per 10 g"><line x1="58" x2="512" y1="108.0" y2="108.0" stroke="var(--rule)" stroke-width="1"/><text x="52" y="112.0" text-anchor="end" font-size="10.5" fill="var(--ink-3)">₹106.9k</text><line x1="58" x2="512" y1="68.0" y2="68.0" stroke="var(--rule)" stroke-width="1"/><text x="52" y="72.0" text-anchor="end" font-size="10.5" fill="var(--ink-3)">₹113.7k</text><line x1="58" x2="512" y1="28.0" y2="28.0" stroke="var(--rule)" stroke-width="1"/><text x="52" y="32.0" text-anchor="end" font-size="10.5" fill="var(--ink-3)">₹120.5k</text><line id="gx" x1="0" x2="0" y1="8" y2="128" stroke="var(--ink-3)" stroke-width="1" style="display:none"/><path d="M58.0,44.8 L73.7,49.9 L89.3,26.8 L105.0,19.8 L120.6,26.5 L136.3,19.6 L151.9,34.3 L167.6,39.4 L183.2,59.5 L198.9,59.3 L214.6,50.1 L230.2,50.1 L245.9,75.2 L261.5,85.2 L277.2,116.4 L292.8,96.7 L308.5,110.8 L324.1,116.1 L339.8,100.3 L355.4,92.0 L371.1,103.6 L386.8,92.8 L402.4,73.6 L418.1,76.7 L433.7,71.2 L449.4,70.8 L465.0,71.3 L480.7,81.4 L496.3,80.1 L512.0,89.3" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="512.0" cy="89.3" r="4" fill="var(--series-1)" stroke="var(--surface)" stroke-width="2"/><text x="508.0" y="80.3" text-anchor="end" font-size="11" font-weight="600" fill="var(--ink)">₹110,055</text><text x="58" y="144" font-size="10.5" fill="var(--ink-3)">2026-11-02</text><text x="512" y="144" text-anchor="end" font-size="10.5" fill="var(--ink-3)">2026-12-14</text><circle id="gdot" r="4.5" fill="var(--series-1)" stroke="var(--surface)" stroke-width="2" style="display:none"/><circle cx="58.0" cy="44.8" r="0" data-v="117633" data-d="2026-11-02"/><circle cx="73.7" cy="49.9" r="0" data-v="116767" data-d="2026-11-03"/><circle cx="89.3" cy="26.8" r="0" data-v="120697" data-d="2026-11-04"/><circle cx="105.0" cy="19.8" r="0" data-v="121897" data-d="2026-11-05"/><circle cx="120.6" cy="26.5" r="0" data-v="120753" data-d="2026-11-06"/><circle cx="136.3" cy="19.6" r="0" data-v="121926" data-d="2026-11-09"/><circle cx="151.9" cy="34.3" r="0" data-v="119428" data-d="2026-11-10"/><circle cx="167.6" cy="39.4" r="0" data-v="118548" data-d="2026-11-11"/><circle cx="183.2" cy="59.5" r="0" data-v="115134" data-d="2026-11-12"/><circle cx="198.9" cy="59.3" r="0" data-v="115164" data-d="2026-11-13"/><circle cx="214.6" cy="50.1" r="0" data-v="116739" data-d="2026-11-16"/><circle cx="230.2" cy="50.1" r="0" data-v="116737" data-d="2026-11-17"/><circle cx="245.9" cy="75.2" r="0" data-v="112455" data-d="2026-11-18"/><circle cx="261.5" cy="85.2" r="0" data-v="110749" data-d="2026-11-19"/><circle cx="277.2" cy="116.4" r="0" data-v="105445" data-d="2026-11-20"/><circle cx="292.8" cy="96.7" r="0" data-v="108794" data-d="2026-11-23"/><circle cx="308.5" cy="110.8" r="0" data-v="106404" data-d="2026-11-24"/><circle cx="324.1" cy="116.1" r="0" data-v="105501" data-d="2026-11-25"/><circle cx="339.8" cy="100.3" r="0" data-v="108181" data-d="2026-11-27"/><circle cx="355.4" cy="92.0" r="0" data-v="109594" data-d="2026-11-30"/><circle cx="371.1" cy="103.6" r="0" data-v="107617" data-d="2026-12-01"/><circle cx="386.8" cy="92.8" r="0" data-v="109456" data-d="2026-12-02"/><circle cx="402.4" cy="73.6" r="0" data-v="112734" data-d="2026-12-03"/><circle cx="418.1" cy="76.7" r="0" data-v="112209" data-d="2026-12-04"/><circle cx="433.7" cy="71.2" r="0" data-v="113133" data-d="2026-12-07"/><circle cx="449.4" cy="70.8" r="0" data-v="113201" data-d="2026-12-08"/><circle cx="465.0" cy="71.3" r="0" data-v="113115" data-d="2026-12-09"/><circle cx="480.7" cy="81.4" r="0" data-v="111395" data-d="2026-12-10"/><circle cx="496.3" cy="80.1" r="0" data-v="111632" data-d="2026-12-11"/><circle cx="512.0" cy="89.3" r="0" data-v="110055" data-d="2026-12-14"/></svg><div class="tt"></div></div>
+    
+    <div class="movers">
+      <div><div class="small"><b>Nifty gainers</b></div><div>SUNPHARMA <span class="up">▲ 3.32%</span></div><div>HDFCBANK <span class="up">▲ 0.85%</span></div><div>BAJFINANCE <span class="up">▲ 0.68%</span></div></div>
+      <div><div class="small"><b>Nifty losers</b></div><div>ITC <span class="down">▼ 1.60%</span></div><div>INFY <span class="down">▼ 1.23%</span></div><div>SBIN <span class="down">▼ 1.22%</span></div></div>
+    </div>
+    
+    
+  </div>
+</section>
+
+
+
+<section class="cols2">
+  <div>
+    <h2 class="sec">🔥 Trends & culture</h2>
+    <ul class="brief">
+    <li><span class="pill">Gaming</span> <a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTE51dTdjbi1XZ0pBZWNidWdMWkVJcnF1eVZKVDU3NnNtSnVwanJDMG9qUmczT3BUT3VXa056b3I2alhjX3h4Z2VHWXJ2b29MU1hIZEt3TjRROUROMk0?oc=5">&#39;GTA 6&#39; finally gets a true price drop on PS5 — save $10 now at Woot</a></li><li><span class="pill">Gadgets</span> <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUgtbm9rWXZuRTVjWWNMb3ZRNVBSWUNabmZvckFyLXg5WUtMeU15X2RXblY1NUZrVnRyc1kwUmF5M21BT0pieE1YYWh4NlI5MnRHVzBnZzZORzExSDcyRkp3amtMemJNRHJFc0hiRmxsYVJjYl9pV2Ywd29ITTZ3MXl4MlA5QktoSVZNVTNTd2hxNEtrVU9VU2lJNzE4dFJZR2NHaUdZM2c5ei1kVS0yRklKWGhoeklOSHBoRXRyWGFBRXViLUE?oc=5">Apple Plans Its Biggest Product Frenzy Ever for the iPhone’s 20th Birthday</a></li><li><span class="pill">Fashion</span> <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNblN6QndSMmVHX1p4MjQtU1BYWGtZU2dDMGJXa3BEcVJfWWVtWlpzR1MwbFZPUmtVVVRCQTIxa0lIR0lmcmk0TWhjQm1xQnJqdzNKZUExOGpBMEtaRTdBMXJaWUFqT2xYc2ZhemppT3NoWWNnVFFtaVN4SlFZR0lBelFHSkxhSW02emtRQVkwM0xSWFpRMkN3cXBZMGd1YUpMWjNGaldEU3pXU01CbklFQUlQSU43bFllVmZWU9IBvAFBVV95cUxNblN6QndSMmVHX1p4MjQtU1BYWGtZU2dDMGJXa3BEcVJfWWVtWlpzR1MwbFZPUmtVVVRCQTIxa0lIR0lmcmk0TWhjQm1xQnJqdzNKZUExOGpBMEtaRTdBMXJaWUFqT2xYc2ZhemppT3NoWWNnVFFtaVN4SlFZR0lBelFHSkxhSW02emtRQVkwM0xSWFpRMkN3cXBZMGd1YUpMWjNGaldEU3pXU01CbklFQUlQSU43bFllVmZWUw?oc=5">East India leads fashion trend adoption, with 65% open to new styles against 56% nationally: Report</a></li><li><span class="pill">Social</span> <a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdnNIcnA5Y1o0cUxuYndvemh0NmE1eGxMVVBkQV9RTlFxcUV3MkRRNjFDVXRBbkFtV2R4TTlsQjJNX3FjME1YR2hnTThPZEk2SXk2em5pWTRqQW5GUnRVTVVVUElpQTdyOUdtUmF3TXpsbTBZRzlCamVTNkZTSU1YTkpxaXJYVnFKQkVOLTl0YnNmandCUW82WUdIOUl4N19aWmdTQW02ZzRrM0R0UlpEMU91ZVg4YkpVU2VweDg4aG4tX3Nva244a3hwTWJheFF3SEJWM0xIX3JZQ3VKN1JXeG9R?oc=5">DW News. . Germany’s Foreign Minister Johann Wadephul has found an unexpected audience on TikTok, with almost 200,000 followers and millions of likes. His formula? The videos mix political messaging, internet humour and viral trends. But is this just entertainment – or a new way of doing politics? #dwgermanpolitics</a></li>
+    </ul>
+    <div class="small" style="margin-top:6px"><b>Rising on Google (India):</b> abu dhabi knight riders vs dubai capitals match scorecard (200+), fabrizio romano (200+), सिकंदर रज़ा (200+)</div>
+    <div class="small"><b>Most-read on Wikipedia:</b> <a href="https://en.wikipedia.org/wiki/Lee_Majors">Lee Majors</a>, <a href="https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey">Killing of JonBenét Ramsey</a>, <a href="https://en.wikipedia.org/wiki/UFC_335">UFC 335</a></div>
+  </div>
+  <div>
+    <h2 class="sec">💬 Social pulse</h2>
+    <div class="small"><b>Trending on X · India</b></div><div class="xtags"><a href="https://x.com/search?q=%23%C3%A0%C2%A4%C2%AD%C3%A0%C2%A5%C2%8D%C3%A0%C2%A4%C2%B0%C3%A0%C2%A4%C2%AE%C3%A0%C2%A4%C2%B5%C3%A0%C2%A4%C2%BE%C3%A0%C2%A4%C2%A6%C3%A0%C2%A5%C2%80_%C3%A0%C2%A4%C2%AA%C3%A0%C2%A4%C2%BE%C3%A0%C2%A4%C2%B0%C3%A0%C2%A5%C2%8D%C3%A0%C2%A4%C2%9F%C3%A0%C2%A5%C2%80"><span>#à¤­à¥à¤°à¤®à¤µà¤¾à¤¦à¥_à¤ªà¤¾à¤°à¥à¤à¥</span></a><a href="https://x.com/search?q=%23KingTrailer"><span>#KingTrailer</span></a><a href="https://x.com/search?q=%23Monster"><span>#Monster</span></a><a href="https://x.com/search?q=DIVA%20UDITI%20BACK%20IN%20BB20"><span>DIVA UDITI BACK IN BB20</span></a><a href="https://x.com/search?q=Pranpatra"><span>Pranpatra</span></a><a href="https://x.com/search?q=%23FreeEyeCampDay3"><span>#FreeEyeCampDay3</span></a></div>
+    <ul class="brief">
+    
+    <li><span class="pill">HN 779▲</span> <a href="https://tadhglewis.dev/github-sponsors-not-paid/">GitHub Sponsors is still not paying thousands of dollars to open source devs</a></li><li><span class="pill">HN 631▲</span> <a href="https://gravitylinux.org/blog/m4-release/">Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</a></li><li><span class="pill">HN 627▲</span> <a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek-v4.1-Flash-1214</a></li>
+    <li><span class="pill">★ 12,607</span> <a href="https://github.com/tiann/iDroid"><b>tiann/iDroid</b></a> — Open an app. You&#39;re in iOS.</li><li><span class="pill">★ 6,563</span> <a href="https://github.com/51bodila/all-uncensored-ai"><b>51bodila/all-uncensored-ai</b></a> — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, p</li><li><span class="pill">★ 4,550</span> <a href="https://github.com/RitOnchain/awesome-claude-trading"><b>RitOnchain/awesome-claude-trading</b></a> — Curated list of awesome Claude trading resources.</li>
+    
+    </ul>
+  </div>
+</section>
+
+<section class="cols2">
+  
+  <div>
+    <h2 class="sec">🧰 Platform spotlight</h2>
+    
+    <div class="card"><h4><a href="https://krea.ai">Krea</a> <span class="pill">Popular</span><span class="pill">Free tier</span></h4>
+      <div>Real-time AI image generation and upscaling</div></div>
+    
+    <div class="card"><h4><a href="https://consensus.app">Consensus</a> <span class="pill">Hidden gem</span><span class="pill">Free tier</span></h4>
+      <div>Search engine answering questions from scientific papers</div></div>
+    
+    
+  </div>
+</section>
+</div>
+
+<footer>
+  <span>Ally Gazette · generated 14 Dec 2026, 20:23 IST · AI summaries unavailable today: headlines shown as published</span>
+  <span>Summaries link to original reporting. <a href="../archive.html">Archive</a></span>
+</footer>
+</div>
+<script>
+function flip(){const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=dark?'light':'dark';try{localStorage.setItem('ag-theme',r.dataset.theme)}catch(e){}}
+try{const t=localStorage.getItem('ag-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
+document.querySelectorAll('[data-net]').forEach(el=>{const d=new Date(el.dataset.net);const h=(d-Date.now())/36e5;
+  el.textContent=d.toLocaleString('en-IN',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+(h>0?` (in ${h<48?Math.round(h)+'h':Math.round(h/24)+'d'})`:'')});
+const gc=document.getElementById('goldchart');
+if(gc){const tt=gc.querySelector('.tt');const svg=gc.querySelector('svg');const pts=[...svg.querySelectorAll('[data-v]')];const dot=svg.querySelector('#gdot');const cross=svg.querySelector('#gx');
+  svg.addEventListener('mousemove',ev=>{const b=svg.getBoundingClientRect();const x=(ev.clientX-b.left)*svg.viewBox.baseVal.width/b.width;
+    let best=pts[0];for(const p of pts){if(Math.abs(+p.getAttribute('cx')-x)<Math.abs(+best.getAttribute('cx')-x))best=p}
+    dot.setAttribute('cx',best.getAttribute('cx'));dot.setAttribute('cy',best.getAttribute('cy'));dot.style.display='';cross.setAttribute('x1',best.getAttribute('cx'));cross.setAttribute('x2',best.getAttribute('cx'));cross.style.display='';
+    tt.textContent=best.dataset.d+' · ₹'+(+best.dataset.v).toLocaleString('en-IN');tt.style.display='block';
+    const gb=gc.getBoundingClientRect();tt.style.left=Math.min(ev.clientX-gb.left+10,gb.width-140)+'px';tt.style.top=(ev.clientY-gb.top-28)+'px'});
+  svg.addEventListener('mouseleave',()=>{tt.style.display='none';dot.style.display='none';cross.style.display='none'});}
+</script>
+</body>
+</html>

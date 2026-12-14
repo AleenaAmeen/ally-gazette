@@ -1,74 +1,74 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-13",
-  "date_long": "Sunday, 13 December 2026",
-  "edition": "Sunday Review",
+  "date": "2026-12-14",
+  "date_long": "Monday, 14 December 2026",
+  "edition": "Market Monday",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "13 Dec 2026, 19:22 IST",
+  "generated": "14 Dec 2026, 20:23 IST",
   "weather": {
     "city": "Hyderabad",
-    "temp": 27,
-    "desc": "Clear",
-    "max": 32,
-    "min": 19,
+    "temp": 26,
+    "desc": "Overcast",
+    "max": 31,
+    "min": 20,
     "rain": 0
   },
   "headlines": [
     {
-      "title": "Actor Prakash Raj booked in Telangana over alleged hate speech",
-      "outlets": 8,
-      "link": "https://www.hindustantimes.com/india-news/prakash-raj-booked-in-telangana-over-alleged-hate-speech-against-pm-modi-amit-shah-bjp-leaders-101797164677313.html"
-    },
-    {
-      "title": "BJP reconstitutes National Executive, inducting Raghav Chadha and JP Nadda",
+      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
       "outlets": 5,
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX3JzWDY4aTJfdFBtVWE5VS0xX2MxRlNNYTN3dG5SWWdMUzZsN0VRV3I0b0wtMk4wSV9tUmtsdDE5NEJybWdXMTdhQmFaZE1YejBXTmV5NkYybUNNMUpzbjNDZXdzOGNzZTdzaEI4YXRFc2x1WHpxSlc1V0JyVEVIUVZqaUlMVHdHNGJFclZOWFZ4eFpxbF9RcVVFY1FoZF9HZmRnTHA5MlLSAa8BQVVfeXFMT052VGZSLUVyNHhUVktxNFB0dE5RWkNna0NmNms4anJ1TmhKanQ2YTBUZGVUd0lFQW9FZFM3NFFSUlhXZnRQT093dWhrMFB2cXdjTThoNG1wWlB4blJJR1cwcEtNMkVOdkp1YjdDODIyUlBkNFV2WlRlbDdqU3h2V1E2VEl2YVNJWnZrM3RwSXdxQ09QOFFUTjlLM1l0T295bS1kSTAxemhxZVM4TUVEcw?oc=5"
+      "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Telangana Lok Adalat resolves record 1.95 lakh cases",
-      "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/telangana/telangana-lok-adalat-settles-195-lakh-cases/article71810449.ece"
+      "title": "Rajasthan Uniform Civil Code Bill passed by state assembly amid walkout by Opposition",
+      "outlets": 4,
+      "link": "https://www.hindustantimes.com/india-news/rajasthan-uniform-civil-code-bill-passed-by-state-assembly-amid-walkout-by-opposition-101797240761045.html"
     },
     {
-      "title": "Deadly blast at Serbian explosives factory leaves 13 dead",
+      "title": "Bengal mine explosion LIVE | Another 10-14 hours needed for rescue teams to reach affected area, says CM Adhikari",
       "outlets": 3,
-      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-live-updates-asansol-chinakuri-coal-workers-trapped-death-toll-rescue-efforts-december-14-2026/article71813436.ece"
     },
     {
-      "title": "AAP protests Gujarat gurdwara demolition amid rising tensions",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
       "outlets": 3,
-      "link": "https://www.siasat.com/aap-workers-protest-against-gurudwara-demolition-in-gujarat-3600133/"
+      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "LIVE: Trump hosts world leaders near Miami for G20 summit",
+      "outlets": 3,
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss"
     }
   ],
   "hyderabad": [
-    "Kothagudem police file FIR against Prakash Raj",
-    "Telangana confirms seventh case of Nipah virus",
-    "Saina Nehwal appointed BJP National Executive special invitee"
+    "Telangana seeks Rs 30,000 crore drought assistance in Union Budget 2027-28",
+    "Midwest Energy commences production at India’s first commercial scale rare earth magnet facility in Hyderabad",
+    "Olectra Greentech rolls out its 5,000th electric bus in Hyderabad"
   ],
   "markets": {
     "Nifty 50": {
-      "value": "25,922",
-      "change_pct": 0.79
+      "value": "25,932",
+      "change_pct": 0.04
     },
     "Sensex": {
-      "value": "84,605",
-      "change_pct": 0.91
+      "value": "84,350",
+      "change_pct": -0.3
     },
     "Gold ₹/10g": {
-      "value": "₹111,632",
-      "change_pct": 0.21
+      "value": "₹110,055",
+      "change_pct": -1.41
     },
     "USD/INR": {
-      "value": "₹92.42",
-      "change_pct": -0.35
+      "value": "₹92.17",
+      "change_pct": -0.62
     },
     "S&P 500": {
-      "value": "7,066",
-      "change_pct": 0.28
+      "value": "7,122",
+      "change_pct": 0.79
     },
     "Bitcoin": {
-      "value": "$47,952",
-      "change_pct": 0.74
+      "value": "$46,694",
+      "change_pct": -1.87
     }
   }
 }
