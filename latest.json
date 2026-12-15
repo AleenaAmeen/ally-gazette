@@ -1,49 +1,49 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-14",
-  "date_long": "Monday, 14 December 2026",
-  "edition": "Market Monday",
+  "date": "2026-12-16",
+  "date_long": "Wednesday, 16 December 2026",
+  "edition": "Reddit Wednesday",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "14 Dec 2026, 20:23 IST",
+  "generated": "16 Dec 2026, 01:22 IST",
   "weather": {
     "city": "Hyderabad",
-    "temp": 26,
-    "desc": "Overcast",
-    "max": 31,
+    "temp": 22,
+    "desc": "Clear",
+    "max": 29,
     "min": 20,
     "rain": 0
   },
   "headlines": [
     {
-      "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "title": "Tribal Protesters Storm Chhattisgarh Assembly Demanding Reservation and Land Rights",
       "outlets": 5,
-      "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.thehindu.com/news/national/chhattisgarh/tribal-protesters-storm-chhattisgarh-assembly-premises-updates/article71817923.ece"
     },
     {
-      "title": "Rajasthan Uniform Civil Code Bill passed by state assembly amid walkout by Opposition",
+      "title": "Four Bodies Recovered Following Asansol Coal Mine Blast",
       "outlets": 4,
-      "link": "https://www.hindustantimes.com/india-news/rajasthan-uniform-civil-code-bill-passed-by-state-assembly-amid-walkout-by-opposition-101797240761045.html"
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5"
     },
     {
-      "title": "Bengal mine explosion LIVE | Another 10-14 hours needed for rescue teams to reach affected area, says CM Adhikari",
-      "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-live-updates-asansol-chinakuri-coal-workers-trapped-death-toll-rescue-efforts-december-14-2026/article71813436.ece"
+      "title": "Gunshots Fired Outside Balaji Telefilms Office in Mumbai",
+      "outlets": 4,
+      "link": "https://www.thehindu.com/news/cities/mumbai/firing-outside-ekta-kapoors-balaji-telefilms-office-in-mumbai-no-injuries-reported/article71819753.ece"
     },
     {
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "title": "Supreme Court Directs Confidential Submission of Air India Crash Report",
       "outlets": 3,
-      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "LIVE: Trump hosts world leaders near Miami for G20 summit",
+      "title": "Russia and Ukraine Launch Largest Prisoner Exchange of the War",
       "outlets": 3,
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss"
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "hyderabad": [
-    "Telangana seeks Rs 30,000 crore drought assistance in Union Budget 2027-28",
-    "Midwest Energy commences production at India’s first commercial scale rare earth magnet facility in Hyderabad",
-    "Olectra Greentech rolls out its 5,000th electric bus in Hyderabad"
+    "High Court Grants Interim Bail to Konatham Dileep",
+    "Hyderabad Police Rescue Nine in Anti-Trafficking Operation",
+    "India Inaugurates First Large-Scale Rare Earth Magnet Facility in Hyderabad"
   ],
   "markets": {
     "Nifty 50": {
@@ -51,24 +51,24 @@
       "change_pct": 0.04
     },
     "Sensex": {
-      "value": "84,350",
-      "change_pct": -0.3
+      "value": "84,603",
+      "change_pct": -0.0
     },
     "Gold ₹/10g": {
-      "value": "₹110,055",
-      "change_pct": -1.41
+      "value": "₹110,514",
+      "change_pct": 0.85
     },
     "USD/INR": {
-      "value": "₹92.17",
-      "change_pct": -0.62
+      "value": "₹91.98",
+      "change_pct": -0.43
     },
     "S&P 500": {
-      "value": "7,122",
-      "change_pct": 0.79
+      "value": "6,944",
+      "change_pct": -0.59
     },
     "Bitcoin": {
-      "value": "$46,694",
-      "change_pct": -1.87
+      "value": "$45,451",
+      "change_pct": -0.54
     }
   }
 }
