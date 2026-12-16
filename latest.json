@@ -4,10 +4,10 @@
   "date_long": "Wednesday, 16 December 2026",
   "edition": "Reddit Wednesday",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "16 Dec 2026, 01:22 IST",
+  "generated": "16 Dec 2026, 17:27 IST",
   "weather": {
     "city": "Hyderabad",
-    "temp": 22,
+    "temp": 28,
     "desc": "Clear",
     "max": 29,
     "min": 20,
@@ -15,60 +15,60 @@
   },
   "headlines": [
     {
-      "title": "Tribal Protesters Storm Chhattisgarh Assembly Demanding Reservation and Land Rights",
+      "title": "India coal mine blast death toll rises to 18",
+      "outlets": 6,
+      "link": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss"
+    },
+    {
+      "title": "Modi arrives in Brussels as India and EU eye trade deal",
+      "outlets": 6,
+      "link": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss"
+    },
+    {
+      "title": "Punjab Congress leader Kamal Kishore Sharma shot dead in Chandigarh",
       "outlets": 5,
-      "link": "https://www.thehindu.com/news/national/chhattisgarh/tribal-protesters-storm-chhattisgarh-assembly-premises-updates/article71817923.ece"
+      "link": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-shot-dead-in-chandigarh/article71822445.ece"
     },
     {
-      "title": "Four Bodies Recovered Following Asansol Coal Mine Blast",
+      "title": "Supreme Court lists 2020 Delhi riots bail pleas for 2027",
+      "outlets": 5,
+      "link": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-8-2027/article71821921.ece"
+    },
+    {
+      "title": "Supreme Court questions politicians' security cover as status symbol",
       "outlets": 4,
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXVBZnVaRXBhNzFlWHlhc01GQy15LVdRX2tEdDhEZERBM0w2Vm5ENlFNNTY4OHlTWlFEWXhXOTcwSm93WlRNZWhnUVIxTU1hT2hzUXNfSkR2WEhuZzUzYTEteWJTaVVUZmNrRlNqU2sxdURqcjUwOFRYdkFBWDhGanVOSE1oWkxwMVJBYXlBdWRHMTFvaFRENkxQUDNWRmQ4XzAyeG85YlhSZW9rOVB1SA?oc=5"
-    },
-    {
-      "title": "Gunshots Fired Outside Balaji Telefilms Office in Mumbai",
-      "outlets": 4,
-      "link": "https://www.thehindu.com/news/cities/mumbai/firing-outside-ekta-kapoors-balaji-telefilms-office-in-mumbai-no-injuries-reported/article71819753.ece"
-    },
-    {
-      "title": "Supreme Court Directs Confidential Submission of Air India Crash Report",
-      "outlets": 3,
-      "link": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Russia and Ukraine Launch Largest Prisoner Exchange of the War",
-      "outlets": 3,
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.thehindu.com/news/national/security-cover-has-become-status-symbol-someday-court-needs-to-lay-down-guidelines-sc/article71821662.ece"
     }
   ],
   "hyderabad": [
-    "High Court Grants Interim Bail to Konatham Dileep",
-    "Hyderabad Police Rescue Nine in Anti-Trafficking Operation",
-    "India Inaugurates First Large-Scale Rare Earth Magnet Facility in Hyderabad"
+    "Sunrisers Hyderabad ropes in Luminous as title sponsor for IPL 2027",
+    "After operating Hyderabad Metro's 69-km Phase I for nearly nine years, L&T exits as Telangana govt completes takeover, assumes Rs 13,600 crore debt and pays company Rs 2,000 crore as a one-time settlement",
+    "Uncapped and Rs 15.25 crore richer, B Yeswanth heads to Sunrisers Hyderabad"
   ],
   "markets": {
     "Nifty 50": {
-      "value": "25,932",
-      "change_pct": 0.04
+      "value": "25,667",
+      "change_pct": -1.02
     },
     "Sensex": {
-      "value": "84,603",
-      "change_pct": -0.0
+      "value": "83,537",
+      "change_pct": -1.26
     },
     "Gold ₹/10g": {
-      "value": "₹110,514",
-      "change_pct": 0.85
+      "value": "₹108,929",
+      "change_pct": -1.68
     },
     "USD/INR": {
-      "value": "₹91.98",
-      "change_pct": -0.43
+      "value": "₹92.08",
+      "change_pct": -0.11
     },
     "S&P 500": {
-      "value": "6,944",
-      "change_pct": -0.59
+      "value": "6,985",
+      "change_pct": -1.15
     },
     "Bitcoin": {
-      "value": "$45,451",
-      "change_pct": -0.54
+      "value": "$43,942",
+      "change_pct": -0.66
     }
   }
 }
