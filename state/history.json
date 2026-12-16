@@ -327,6 +327,82 @@
     "54a534ded6": {
       "key": "avengers doomsday battleworld",
       "date": "2026-12-16"
+    },
+    "8c7d36ae6f": {
+      "key": "india coal mine blast death toll rises 18",
+      "date": "2026-12-16"
+    },
+    "382f1d086b": {
+      "key": "modi brussels agenda eu india set sign trade deal",
+      "date": "2026-12-16"
+    },
+    "c2fe6905c7": {
+      "key": "punjab congress leader shot dead chandigarh",
+      "date": "2026-12-16"
+    },
+    "1a3ddac5e2": {
+      "key": "2020 delhi riots sc hear bail pleas umar khalid sharjeel imam january 11 2027",
+      "date": "2026-12-16"
+    },
+    "65a3720f76": {
+      "key": "security cover become status symbol someday court needs lay down guidelines sc",
+      "date": "2026-12-16"
+    },
+    "dea327075d": {
+      "key": "venezuela pardons 000 people detained political protests",
+      "date": "2026-12-16"
+    },
+    "253dc38e73": {
+      "key": "trump closes g20 summit saying putin wants deal zelensky does",
+      "date": "2026-12-16"
+    },
+    "86dfd4c256": {
+      "key": "uk accuses russia cyberattack energy rise",
+      "date": "2026-12-16"
+    },
+    "4f53474086": {
+      "key": "ex facie contradiction information cjp leader saurav das place birth passport office delhi hc",
+      "date": "2026-12-16"
+    },
+    "335d4d9920": {
+      "key": "moves sc against hc order quashing journalist nsa detention",
+      "date": "2026-12-16"
+    },
+    "97586f4a2e": {
+      "key": "sunrisers hyderabad ropes luminous title sponsor ipl 2027",
+      "date": "2026-12-16"
+    },
+    "d3ecb5558e": {
+      "key": "operating hyderabad metro 69 km phase nearly nine years exits telangana govt completes takeover assumes rs 13 600 crore debt pays company rs 000 crore one time settlement",
+      "date": "2026-12-16"
+    },
+    "dac23b6690": {
+      "key": "uncapped rs 15 25 crore richer yeswanth heads sunrisers hyderabad",
+      "date": "2026-12-16"
+    },
+    "47a999fcb0": {
+      "key": "introducing ai work",
+      "date": "2026-12-16"
+    },
+    "d71bb1b469": {
+      "key": "australian retail giant woolworths hacked websites down until next",
+      "date": "2026-12-16"
+    },
+    "a81b97b683": {
+      "key": "deepfake among 100 ai terms developed bsl users",
+      "date": "2026-12-16"
+    },
+    "91bc5faefc": {
+      "key": "key questions commerce secretary lutnick face nvidia scandal",
+      "date": "2026-12-16"
+    },
+    "c0e5640855": {
+      "key": "isro tests two stage parachute system gaganyaan",
+      "date": "2026-12-16"
+    },
+    "1ee945e3e8": {
+      "key": "isro satellite spots system building indian ocean twin cyclones",
+      "date": "2026-12-16"
     }
   },
   "platforms": [
@@ -349,7 +425,9 @@
     "Krea",
     "Consensus",
     "Claude",
-    "Granola"
+    "Granola",
+    "Higgsfield AI",
+    "Phind"
   ],
   "editions": [
     {
@@ -422,13 +500,13 @@
       "date": "2026-12-16",
       "edition": "Reddit Wednesday",
       "top": [
-        "Tribal Protesters Storm Chhattisgarh Assembly Demanding Reservation and Land Rights",
-        "Four Bodies Recovered Following Asansol Coal Mine Blast",
-        "Gunshots Fired Outside Balaji Telefilms Office in Mumbai",
-        "Supreme Court Directs Confidential Submission of Air India Crash Report",
-        "Russia and Ukraine Launch Largest Prisoner Exchange of the War"
+        "India coal mine blast death toll rises to 18",
+        "Modi arrives in Brussels as India and EU eye trade deal",
+        "Punjab Congress leader Kamal Kishore Sharma shot dead in Chandigarh",
+        "Supreme Court lists 2020 Delhi riots bail pleas for 2027",
+        "Supreme Court questions politicians' security cover as status symbol"
       ]
     }
   ],
-  "last_run": "2026-12-15T19:54:22.336742+00:00"
+  "last_run": "2026-12-16T11:57:32.486124+00:00"
 }
