@@ -1,49 +1,49 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-19",
-  "date_long": "Saturday, 19 December 2026",
-  "edition": "Weekend Saturday",
+  "date": "2026-12-20",
+  "date_long": "Sunday, 20 December 2026",
+  "edition": "Sunday Review",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "19 Dec 2026, 11:14 IST",
+  "generated": "20 Dec 2026, 11:08 IST",
   "weather": {
     "city": "Hyderabad",
-    "temp": 27,
+    "temp": 26,
     "desc": "Overcast",
     "max": 29,
-    "min": 21,
+    "min": 19,
     "rain": 0
   },
   "headlines": [
     {
-      "title": "West Bengal Mine Explosion: 34 Bodies Recovered, Search Continues",
+      "title": "Asansol Coal Mine Blast Toll Hits 42 Amid Continued Rescue Operations",
+      "outlets": 6,
+      "link": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece"
+    },
+    {
+      "title": "Telangana Reports Zero Fresh Nipah Cases for Seventh Straight Day",
       "outlets": 4,
-      "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece"
+      "link": "https://www.thehindu.com/news/national/telangana/no-fresh-nipah-cases-reported-in-telangana-for-seventh-consecutive-day/article71835748.ece"
     },
     {
-      "title": "Three Killed in Suspected Gang Rivalry Shootout in Bihar",
-      "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/bihar/uncle-nephew-among-three-shot-dead-in-bihars-vaishali/article71833936.ece"
+      "title": "Four Arrested Following Gang Rape Incident in Tamil Nadu's Tirunelveli",
+      "outlets": 4,
+      "link": "https://www.hindustantimes.com/india-news/woman-gang-raped-at-home-in-tamil-nadu-tirunelveli-all-four-accused-arrested-dmk-calls-vijay-dummy-cm-101797738693911.html"
     },
     {
-      "title": "BJP National Executive to Table Trade and Women's Quota Resolutions",
-      "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/resolutions-on-trade-deals-womens-reservation-to-be-tabled-at-bjp-national-executive-meet/article71831589.ece"
+      "title": "Bank of Maharashtra Hit by ₹92 Crore Cyber Heist",
+      "outlets": 4,
+      "link": "https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece"
     },
     {
-      "title": "Luigi Mangione Sentenced to Over 35 Years for Healthcare CEO Murder",
-      "outlets": 3,
-      "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Canada Commits $250 Billion in India Investments Under Trade Pact",
-      "outlets": 3,
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbG9SX1lYVE56T0lFU3U2VWRUSWJfLUVsVXBGUThCTTNLVGtuS294S0FQQU4yNEZ0clhFVkZxRXdqbkVKdEVYckI4U3FzSGpicms5WnlJbW9xM1k1bTgwRll0Qi1NWlpXM0t3a29HWUxYUGVzMVg3cl9MSjBJeUk3aHhHNnZ2bnpHaHBFV3l6SHJORVVYUjhFalYtRGF1MEpaT3E5MFZQSGdCVFlqZUE?oc=5"
+      "title": "Israeli Police Injured as Anti-Government Demonstrations Turn Violent",
+      "outlets": 4,
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "hyderabad": [
-    "Manjeera Water Supply to Hyderabad Halted as Reservoir Levels Drop",
-    "HYDERABAD - 19-12-2026",
-    "Telugu States House 34 of India's 129 Billionaire MLAs"
+    "WHO Assesses Telangana Nipah Virus Public Health Risk as Low",
+    "High Court Clears Path for Khairatabad Assembly By-Election",
+    "Hyderabad City Briefing: December 20 Updates"
   ],
   "markets": {
     "Nifty 50": {
@@ -67,8 +67,8 @@
       "change_pct": 1.46
     },
     "Bitcoin": {
-      "value": "$46,925",
-      "change_pct": 4.81
+      "value": "$46,360",
+      "change_pct": 1.44
     }
   }
 }
