@@ -238,7 +238,7 @@
     },
     "2b09f293fb": {
       "key": "asansol coal mine blast rescue",
-      "date": "2026-12-18"
+      "date": "2026-12-20"
     },
     "03b037660d": {
       "key": "trump nothing hide congress overrides epstein files veto",
@@ -399,11 +399,89 @@
     "bea1bccae5": {
       "key": "isro 2026 milestones navic restored gaganyaan moves closer launch",
       "date": "2026-12-19"
+    },
+    "1fd40f1b8b": {
+      "key": "fresh nipah cases reported telangana seventh consecutive",
+      "date": "2026-12-20"
+    },
+    "b8d0843baa": {
+      "key": "woman gang raped home tamil nadu tirunelveli all four accused arrested",
+      "date": "2026-12-20"
+    },
+    "75c6e6765e": {
+      "key": "cybercriminals siphon off 92 cr bank maharashtra bcci state scheme accounts hit",
+      "date": "2026-12-20"
+    },
+    "268b475ed4": {
+      "key": "police officers injured israel anti government protests turn violent",
+      "date": "2026-12-20"
+    },
+    "9548bbf780": {
+      "key": "australia home affairs department hit wave cyber attacks",
+      "date": "2026-12-20"
+    },
+    "1cdad324bc": {
+      "key": "sydney host william environmental earthshot prize 2027",
+      "date": "2026-12-20"
+    },
+    "e8b74ed2cb": {
+      "key": "cuban president warns hell earth if invades",
+      "date": "2026-12-20"
+    },
+    "bcbed6e3be": {
+      "key": "west bengal mine explosion one body recovered 35 42 bodies brought surface so far",
+      "date": "2026-12-20"
+    },
+    "efe2ebc7a6": {
+      "key": "bengal mine blast 35 bodies recovered teams reach bottommost point",
+      "date": "2026-12-20"
+    },
+    "7ad40f9a13": {
+      "key": "bsf rejects pakistan claim killing civilian intruder armed weapon drugs",
+      "date": "2026-12-20"
+    },
+    "e71f69e74b": {
+      "key": "nipah cases deaths telangana rates public health risk low",
+      "date": "2026-12-20"
+    },
+    "efa97ea998": {
+      "key": "telangana hc gives green signal khairatabad assembly election",
+      "date": "2026-12-20"
+    },
+    "3c77d33494": {
+      "key": "hyderabad 20 12 2026",
+      "date": "2026-12-20"
+    },
+    "6145ade05f": {
+      "key": "asked ai bot make my phone calls here happened",
+      "date": "2026-12-20"
+    },
+    "c66a485940": {
+      "key": "stunning exam results sparked suspicions ai cheating then found dead",
+      "date": "2026-12-20"
+    },
+    "cb2adbcb03": {
+      "key": "review dune part iii sci fi trilogy ages",
+      "date": "2026-12-20"
+    },
+    "2f2a3a929d": {
+      "key": "faa whistleblower ai rollout leaving air traffic controllers confused frustrated",
+      "date": "2026-12-20"
+    },
+    "4bbc8a2932": {
+      "key": "spacex fuels starship super heavy booster ahead 1st ever florida launch",
+      "date": "2026-12-20"
+    },
+    "122860e0e1": {
+      "key": "gslv f18 nvs 03 mission",
+      "date": "2026-12-20"
+    },
+    "3e2ee74d1e": {
+      "key": "metop sg b1 launch ariane",
+      "date": "2026-12-20"
     }
   },
   "platforms": [
-    "Perplexity",
-    "Ideogram",
     "Gamma",
     "Udio",
     "ElevenLabs",
@@ -425,7 +503,9 @@
     "Higgsfield AI",
     "Ollama",
     "Higgsfield AI",
-    "Napkin AI"
+    "Napkin AI",
+    "NotebookLM",
+    "Recraft"
   ],
   "editions": [
     {
@@ -537,7 +617,18 @@
         "Luigi Mangione Sentenced to Over 35 Years for Healthcare CEO Murder",
         "Canada Commits $250 Billion in India Investments Under Trade Pact"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "edition": "Sunday Review",
+      "top": [
+        "Asansol Coal Mine Blast Toll Hits 42 Amid Continued Rescue Operations",
+        "Telangana Reports Zero Fresh Nipah Cases for Seventh Straight Day",
+        "Four Arrested Following Gang Rape Incident in Tamil Nadu's Tirunelveli",
+        "Bank of Maharashtra Hit by ₹92 Crore Cyber Heist",
+        "Israeli Police Injured as Anti-Government Demonstrations Turn Violent"
+      ]
     }
   ],
-  "last_run": "2026-12-19T05:46:13.546587+00:00"
+  "last_run": "2026-12-20T05:39:59.629426+00:00"
 }
