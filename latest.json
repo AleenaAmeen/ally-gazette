@@ -1,74 +1,74 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-20",
-  "date_long": "Sunday, 20 December 2026",
-  "edition": "Sunday Review",
+  "date": "2026-12-21",
+  "date_long": "Monday, 21 December 2026",
+  "edition": "Market Monday",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "20 Dec 2026, 11:08 IST",
+  "generated": "21 Dec 2026, 11:47 IST",
   "weather": {
     "city": "Hyderabad",
-    "temp": 26,
-    "desc": "Overcast",
-    "max": 29,
+    "temp": 28,
+    "desc": "Mostly clear",
+    "max": 30,
     "min": 19,
     "rain": 0
   },
   "headlines": [
     {
-      "title": "Asansol Coal Mine Blast Toll Hits 42 Amid Continued Rescue Operations",
-      "outlets": 6,
-      "link": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece"
+      "title": "Parliament Winter Session begins amid opposition protests over trade deals.",
+      "outlets": 4,
+      "link": "https://www.siasat.com/winter-session-of-parliament-to-commence-today-3605139/"
     },
     {
-      "title": "Telangana Reports Zero Fresh Nipah Cases for Seventh Straight Day",
+      "title": "PM Modi takes a swipe at Opposition, calls them ‘Naraaz Fufas’ in Winter Session address",
       "outlets": 4,
-      "link": "https://www.thehindu.com/news/national/telangana/no-fresh-nipah-cases-reported-in-telangana-for-seventh-consecutive-day/article71835748.ece"
+      "link": "https://www.thehindu.com/news/national/winter-session-of-parliament-pm-modi-press-conference/article71840180.ece"
     },
     {
-      "title": "Four Arrested Following Gang Rape Incident in Tamil Nadu's Tirunelveli",
+      "title": "21 Indian seafarers safe following tanker drone attacks near Iraq.",
       "outlets": 4,
-      "link": "https://www.hindustantimes.com/india-news/woman-gang-raped-at-home-in-tamil-nadu-tirunelveli-all-four-accused-arrested-dmk-calls-vijay-dummy-cm-101797738693911.html"
+      "link": "https://www.thehindu.com/news/national/21-indian-seafarers-safe-after-drone-attack-on-tanker-off-iraq/article71839974.ece"
     },
     {
-      "title": "Bank of Maharashtra Hit by ₹92 Crore Cyber Heist",
+      "title": "Telangana Woman, Lover Murder Husband For Insurance. A Phone Stuck In Car Cracks Case",
       "outlets": 4,
-      "link": "https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece"
+      "link": "https://www.ndtv.com/india-news/telangana-woman-lover-murder-husband-for-insurance-a-phone-stuck-in-car-cracks-case-12492437#publisher=newsstand"
     },
     {
-      "title": "Israeli Police Injured as Anti-Government Demonstrations Turn Violent",
-      "outlets": 4,
-      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+      "title": "West Bengal coal mine blast death toll reaches 42 as search continues.",
+      "outlets": 3,
+      "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-chinakuri-mine-tragedy/article71840003.ece"
     }
   ],
   "hyderabad": [
-    "WHO Assesses Telangana Nipah Virus Public Health Risk as Low",
-    "High Court Clears Path for Khairatabad Assembly By-Election",
-    "Hyderabad City Briefing: December 20 Updates"
+    "Telangana woman, boyfriend kill husband to claim Rs 65 lakh insurance, stage murder as road accident",
+    "HYDERABAD - 21-12-2026",
+    "Telangana: Youth caught using AI-edited hall ticket to impersonate candidate in police exam in Kukatpally"
   ],
   "markets": {
     "Nifty 50": {
-      "value": "25,729",
-      "change_pct": 0.27
+      "value": "25,586",
+      "change_pct": -0.55
     },
     "Sensex": {
-      "value": "83,654",
-      "change_pct": 0.08
+      "value": "83,250",
+      "change_pct": -0.48
     },
     "Gold ₹/10g": {
-      "value": "₹109,136",
-      "change_pct": -1.3
+      "value": "₹109,005",
+      "change_pct": -0.12
     },
     "USD/INR": {
-      "value": "₹92.31",
-      "change_pct": 0.02
+      "value": "₹92.34",
+      "change_pct": 0.05
     },
     "S&P 500": {
       "value": "7,301",
       "change_pct": 1.46
     },
     "Bitcoin": {
-      "value": "$46,360",
-      "change_pct": 1.44
+      "value": "$45,746",
+      "change_pct": -2.77
     }
   }
 }
