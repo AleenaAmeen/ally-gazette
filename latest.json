@@ -1,74 +1,74 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-23",
-  "date_long": "Wednesday, 23 December 2026",
-  "edition": "Reddit Wednesday",
+  "date": "2026-12-24",
+  "date_long": "Thursday, 24 December 2026",
+  "edition": "Dev Thursday",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "23 Dec 2026, 12:02 IST",
+  "generated": "24 Dec 2026, 12:12 IST",
   "weather": {
     "city": "Hyderabad",
-    "temp": 28,
-    "desc": "Overcast",
-    "max": 29,
+    "temp": 26,
+    "desc": "Clear",
+    "max": 28,
     "min": 19,
     "rain": 0
   },
   "headlines": [
     {
-      "title": "Trump says no immediate Iran plan after meeting Israel's Eisenkot",
+      "title": "SpaceX restricts Starlink in Ukraine over unauthorised drone activities",
       "outlets": 5,
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "India bans foreigners from joining domestic anti-government protests",
+      "title": "All ten accused arrested following fatal Bengal mine blast",
       "outlets": 4,
-      "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-case-all-10-accused-arrested-mining-firm-director-and-gm-held/article71851372.ece"
     },
     {
-      "title": "Dense fog disrupts over 100 flights at Delhi airport",
-      "outlets": 4,
-      "link": "https://www.thehindu.com/news/cities/Delhi/over-100-flights-face-delays-as-dense-fog-impacts-operations-at-delhi-airport/article71847740.ece"
-    },
-    {
-      "title": "Kunal Kamra cancels Mumbai show after Shiv Sena threats",
-      "outlets": 4,
-      "link": "https://www.siasat.com/goons-have-won-again-kunal-kamra-cancels-mumbai-show-3606292/"
-    },
-    {
-      "title": "ED raids premises linked to Punjabi singer Gippy Grewal",
+      "title": "Akhilesh Yadav raises objections with Priyanka Gandhi regarding remarks",
       "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/punjab/ed-raids-premises-linked-to-punjabi-actor-singer-gippy-grewal/article71847842.ece"
+      "link": "https://www.ndtv.com/india-news/in-meet-with-priyanka-gandhi-akhilesh-yadavs-complaint-against-rahul-gandhi-traitor-attacks-on-allies-12506904#publisher=newsstand"
+    },
+    {
+      "title": "Opposition stages protests in Lok Sabha during winter session",
+      "outlets": 3,
+      "link": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece"
+    },
+    {
+      "title": "Ukraine and Russia observe temporary two-day Christmas ceasefire",
+      "outlets": 3,
+      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
     }
   ],
   "hyderabad": [
-    "Telangana SIR 2026 | Final electoral roll out, deletion rate highest in the country at 22%",
-    "CM announces ₹6 cr. cash reward to those winning Olympic Gold from Telangana",
-    "Revanth Reddy cash-for-vote case: ED moves Telangana HC over Rs 50L"
+    "Telangana seeks ₹30,000 crore Central aid to mitigate Super El Niño impact",
+    "HYDERABAD - 24-12-2026",
+    "Missing Hyderabad home guard found dead in Uppal after nine days"
   ],
   "markets": {
     "Nifty 50": {
-      "value": "25,375",
-      "change_pct": -0.73
+      "value": "25,328",
+      "change_pct": -0.78
     },
     "Sensex": {
-      "value": "82,653",
-      "change_pct": -0.75
+      "value": "82,334",
+      "change_pct": -0.76
     },
     "Gold ₹/10g": {
-      "value": "₹107,764",
-      "change_pct": 0.59
+      "value": "₹109,560",
+      "change_pct": 1.53
     },
     "USD/INR": {
-      "value": "₹92.90",
-      "change_pct": 0.56
+      "value": "₹92.83",
+      "change_pct": 0.09
     },
     "S&P 500": {
-      "value": "7,349",
-      "change_pct": 0.66
+      "value": "7,378",
+      "change_pct": 0.82
     },
     "Bitcoin": {
-      "value": "$47,179",
-      "change_pct": 4.88
+      "value": "$47,766",
+      "change_pct": -0.45
     }
   }
 }
