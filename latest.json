@@ -1,74 +1,74 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-24",
-  "date_long": "Thursday, 24 December 2026",
-  "edition": "Dev Thursday",
+  "date": "2026-12-25",
+  "date_long": "Friday, 25 December 2026",
+  "edition": "Build Friday",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "24 Dec 2026, 12:12 IST",
+  "generated": "25 Dec 2026, 12:27 IST",
   "weather": {
     "city": "Hyderabad",
     "temp": 26,
-    "desc": "Clear",
+    "desc": "Overcast",
     "max": 28,
-    "min": 19,
+    "min": 18,
     "rain": 0
   },
   "headlines": [
     {
-      "title": "SpaceX restricts Starlink in Ukraine over unauthorised drone activities",
+      "title": "Leaders pay tributes to Vajpayee on birth anniversary",
       "outlets": 5,
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.thehindu.com/news/national/leaders-pay-tribute-former-pm-vajpayee-birth-annivesary/article71855572.ece"
     },
     {
-      "title": "All ten accused arrested following fatal Bengal mine blast",
+      "title": "CBI brings back Mahadev app accused Anil Agrawal from Dubai",
       "outlets": 4,
-      "link": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-case-all-10-accused-arrested-mining-firm-director-and-gm-held/article71851372.ece"
+      "link": "https://www.thehindu.com/news/national/mahadev-app-betting-case-cbi-brings-back-key-accused-anil-agrawal-from-dubai/article71855680.ece"
     },
     {
-      "title": "Akhilesh Yadav raises objections with Priyanka Gandhi regarding remarks",
+      "title": "Fresh Kashmir snowfall disrupts Srinagar airport and traffic",
       "outlets": 3,
-      "link": "https://www.ndtv.com/india-news/in-meet-with-priyanka-gandhi-akhilesh-yadavs-complaint-against-rahul-gandhi-traitor-attacks-on-allies-12506904#publisher=newsstand"
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/fresh-snowfall-in-kashmir-hits-srinagar-airport-operations/article71855733.ece"
     },
     {
-      "title": "Opposition stages protests in Lok Sabha during winter session",
+      "title": "Bus crash in Keralam injures 19 Hyderabad pilgrims",
       "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece"
+      "link": "https://www.siasat.com/bus-falls-into-gorge-19-sabarimala-pilgrims-from-hyderabad-hurt-3607623/"
     },
     {
-      "title": "Ukraine and Russia observe temporary two-day Christmas ceasefire",
+      "title": "Odisha hails Cabinet approval for two railway projects",
       "outlets": 3,
-      "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.thehindu.com/news/national/odisha/odisha-govt-hails-union-cabinets-approval-of-two-key-railway-projects/article71852679.ece"
     }
   ],
   "hyderabad": [
-    "Telangana seeks ₹30,000 crore Central aid to mitigate Super El Niño impact",
-    "HYDERABAD - 24-12-2026",
-    "Missing Hyderabad home guard found dead in Uppal after nine days"
+    "Centre clears ₹10,287 crore to widen Hyderabad-Vijayawada highway",
+    "Hyderabad gold rates hold above ₹1.29 lakh per 10g",
+    "Hyderabad man arrested for chain-snatching for daughter's wedding"
   ],
   "markets": {
     "Nifty 50": {
-      "value": "25,328",
-      "change_pct": -0.78
+      "value": "25,280",
+      "change_pct": -0.96
     },
     "Sensex": {
-      "value": "82,334",
-      "change_pct": -0.76
+      "value": "82,179",
+      "change_pct": -0.95
     },
     "Gold ₹/10g": {
-      "value": "₹109,560",
-      "change_pct": 1.53
+      "value": "₹108,860",
+      "change_pct": 0.89
     },
     "USD/INR": {
-      "value": "₹92.83",
+      "value": "₹92.93",
       "change_pct": 0.09
     },
     "S&P 500": {
-      "value": "7,378",
-      "change_pct": 0.82
+      "value": "7,431",
+      "change_pct": 0.71
     },
     "Bitcoin": {
-      "value": "$47,766",
-      "change_pct": -0.45
+      "value": "$49,743",
+      "change_pct": 5.84
     }
   }
 }
