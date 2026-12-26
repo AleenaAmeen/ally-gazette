@@ -1,49 +1,49 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-25",
-  "date_long": "Friday, 25 December 2026",
-  "edition": "Build Friday",
+  "date": "2026-12-26",
+  "date_long": "Saturday, 26 December 2026",
+  "edition": "Weekend Saturday",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "25 Dec 2026, 12:27 IST",
+  "generated": "26 Dec 2026, 12:07 IST",
   "weather": {
     "city": "Hyderabad",
-    "temp": 26,
-    "desc": "Overcast",
+    "temp": 27,
+    "desc": "Mostly clear",
     "max": 28,
     "min": 18,
     "rain": 0
   },
   "headlines": [
     {
-      "title": "Leaders pay tributes to Vajpayee on birth anniversary",
+      "title": "Congress releases first list of 51 candidates for Punjab polls",
       "outlets": 5,
-      "link": "https://www.thehindu.com/news/national/leaders-pay-tribute-former-pm-vajpayee-birth-annivesary/article71855572.ece"
+      "link": "https://www.thehindu.com/news/national/punjab/congress-releases-first-list-of-51-candidates-for-punjab-assembly-polls/article71857206.ece"
     },
     {
-      "title": "CBI brings back Mahadev app accused Anil Agrawal from Dubai",
+      "title": "Four tourists killed as boulder crushes cab on Jammu-Srinagar highway",
       "outlets": 4,
-      "link": "https://www.thehindu.com/news/national/mahadev-app-betting-case-cbi-brings-back-key-accused-anil-agrawal-from-dubai/article71855680.ece"
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/at-least-four-tourists-killed-as-boulder-crushes-cab-on-jammu-srinagar-highway/article71858342.ece"
     },
     {
-      "title": "Fresh Kashmir snowfall disrupts Srinagar airport and traffic",
-      "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/fresh-snowfall-in-kashmir-hits-srinagar-airport-operations/article71855733.ece"
-    },
-    {
-      "title": "Bus crash in Keralam injures 19 Hyderabad pilgrims",
-      "outlets": 3,
+      "title": "Bus falls into Kerala gorge, injuring 19 Hyderabad pilgrims",
+      "outlets": 4,
       "link": "https://www.siasat.com/bus-falls-into-gorge-19-sabarimala-pilgrims-from-hyderabad-hurt-3607623/"
     },
     {
-      "title": "Odisha hails Cabinet approval for two railway projects",
+      "title": "Search operations underway following Meghalaya rat-hole coal mine blast",
       "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/odisha/odisha-govt-hails-union-cabinets-approval-of-two-key-railway-projects/article71852679.ece"
+      "link": "https://www.thehindu.com/news/national/meghalaya/sdrf-team-deployed-at-meghalaya-mine-blast-site-search-underway-for-those-feared-trapped/article71858445.ece"
+    },
+    {
+      "title": "Avalanche hits J&K village, killing three and leaving child missing",
+      "outlets": 3,
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/several-killed-7-year-old-girl-missing-after-avalanche-hits-village-in-jammu-kashmirs-bandipora/article71858427.ece"
     }
   ],
   "hyderabad": [
-    "Centre clears ₹10,287 crore to widen Hyderabad-Vijayawada highway",
-    "Hyderabad gold rates hold above ₹1.29 lakh per 10g",
-    "Hyderabad man arrested for chain-snatching for daughter's wedding"
+    "Hyderabad medical student booked for taking female students’ photos",
+    "Gold rate today in Hyderabad, December 26, 2026: Check 22K, 24K and 18K gold prices",
+    "AI-morphed images of female MBBS students found on classmate’s devices"
   ],
   "markets": {
     "Nifty 50": {
@@ -67,8 +67,8 @@
       "change_pct": 0.71
     },
     "Bitcoin": {
-      "value": "$49,743",
-      "change_pct": 5.84
+      "value": "$48,924",
+      "change_pct": -0.54
     }
   }
 }
