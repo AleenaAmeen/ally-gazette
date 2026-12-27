@@ -1,49 +1,49 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-26",
-  "date_long": "Saturday, 26 December 2026",
-  "edition": "Weekend Saturday",
+  "date": "2026-12-27",
+  "date_long": "Sunday, 27 December 2026",
+  "edition": "Sunday Review",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "26 Dec 2026, 12:07 IST",
+  "generated": "27 Dec 2026, 12:01 IST",
   "weather": {
     "city": "Hyderabad",
-    "temp": 27,
-    "desc": "Mostly clear",
-    "max": 28,
-    "min": 18,
-    "rain": 0
+    "temp": 22,
+    "desc": "Overcast",
+    "max": 24,
+    "min": 20,
+    "rain": 16
   },
   "headlines": [
     {
-      "title": "Congress releases first list of 51 candidates for Punjab polls",
+      "title": "Hezbollah military commander killed in Israeli strike",
+      "outlets": 4,
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "title": "Nine killed in highway crash returning from Tirupati",
+      "outlets": 4,
+      "link": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece"
+    },
+    {
+      "title": "Ten Assam workers killed in Meghalaya mine blast",
+      "outlets": 4,
+      "link": "https://www.siasat.com/meghalaya-mine-blast-autopsy-of-8-workers-in-assam-on-saturday-3608294/"
+    },
+    {
+      "title": "Unrest grows in Bangladesh border town ahead of Hasina return",
       "outlets": 5,
-      "link": "https://www.thehindu.com/news/national/punjab/congress-releases-first-list-of-51-candidates-for-punjab-assembly-polls/article71857206.ece"
+      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Four tourists killed as boulder crushes cab on Jammu-Srinagar highway",
-      "outlets": 4,
-      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/at-least-four-tourists-killed-as-boulder-crushes-cab-on-jammu-srinagar-highway/article71858342.ece"
-    },
-    {
-      "title": "Bus falls into Kerala gorge, injuring 19 Hyderabad pilgrims",
-      "outlets": 4,
-      "link": "https://www.siasat.com/bus-falls-into-gorge-19-sabarimala-pilgrims-from-hyderabad-hurt-3607623/"
-    },
-    {
-      "title": "Search operations underway following Meghalaya rat-hole coal mine blast",
+      "title": "Bengal mine rescue enters 14th day with 20 trapped",
       "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/meghalaya/sdrf-team-deployed-at-meghalaya-mine-blast-site-search-underway-for-those-feared-trapped/article71858445.ece"
-    },
-    {
-      "title": "Avalanche hits J&K village, killing three and leaving child missing",
-      "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/several-killed-7-year-old-girl-missing-after-avalanche-hits-village-in-jammu-kashmirs-bandipora/article71858427.ece"
+      "link": "https://www.thehindu.com/news/national/west-bengal/asansol-bengal-mine-blast-14th-day-updates/article71861302.ece"
     }
   ],
   "hyderabad": [
-    "Hyderabad medical student booked for taking female students’ photos",
-    "Gold rate today in Hyderabad, December 26, 2026: Check 22K, 24K and 18K gold prices",
-    "AI-morphed images of female MBBS students found on classmate’s devices"
+    "Annual report 2026: Telangana records 3,524 NDPS cases, 7,577 arrests up to December 10; 617 students booked in drug cases",
+    "Security officer part of Zimbabwean delegation found dead at Hyderabad hotel",
+    "Telangana reports no new Nipah case on Saturday"
   ],
   "markets": {
     "Nifty 50": {
@@ -67,8 +67,8 @@
       "change_pct": 0.71
     },
     "Bitcoin": {
-      "value": "$48,924",
-      "change_pct": -0.54
+      "value": "$49,218",
+      "change_pct": -1.28
     }
   }
 }
