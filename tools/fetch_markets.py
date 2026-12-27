@@ -125,13 +125,16 @@ def run() -> dict:
     except Exception as e:  # noqa: BLE001
         log.warning("movers failed: %s", e)
     movers.sort(key=lambda x: x["change_pct"], reverse=True)
+    # On a day when most stocks fall, the "top 3" can include a faller: keep only real gains and real losses.
+    gainers = [x for x in movers if x["change_pct"] >= 0.005]
+    losers = [x for x in reversed(movers) if x["change_pct"] <= -0.005]
 
     data = {
         "tiles": tiles,
         "gold_inr_series": [(d, round(v, 0)) for d, v in gold_inr[-60:]],
         "silver_inr_kg": (silver[-1][1] * fx[-1][1] / TROY_OZ_G * 1000) if silver and fx else None,
-        "gainers": movers[:3],
-        "losers": list(reversed(movers[-3:])) if len(movers) >= 6 else [],
+        "gainers": gainers[:3],
+        "losers": losers[:3],
         "failed": failed,
     }
     save_json(RAW / "markets.json", data)

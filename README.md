@@ -1,6 +1,6 @@
 # Ally Gazette
 
-A daily news brief for Hyderabad, built and published automatically every morning.
+A daily news brief for Hyderabad, built and published automatically every day.
 
 Live edition: https://aleenaameen.github.io/ally-gazette
 
@@ -10,7 +10,7 @@ I built this in one night to get hands-on experience with AI coding tools. Most 
 
 ## What it does
 
-- Runs on GitHub Actions at about 06:13 IST every day
+- Runs on GitHub Actions every day (scheduled for 06:13 IST, but GitHub usually starts it several hours late)
 - Pulls headlines, markets, weather, space launches and trending topics from free sources (RSS feeds, Yahoo Finance, Open-Meteo, Launch Library 2, NASA APOD, Hacker News, Reddit and others)
 - Groups the same story across outlets and ranks stories by how many outlets cover them and how recent they are
 - Uses Gemini, at most 3 API calls a day, to write short summaries

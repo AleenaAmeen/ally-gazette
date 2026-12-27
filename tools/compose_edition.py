@@ -7,14 +7,14 @@ from __future__ import annotations
 
 import re
 import sys
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from rapidfuzz import fuzz
 
 sys.path.insert(0, str(Path(__file__).parent))
 import summarize_gemini as gem  # noqa: E402
-from common import RAW, SETTINGS, STATE, TZ, cfg, load_json, log, now, save_json  # noqa: E402
+from common import RAW, SETTINGS, STATE, TZ, cfg, is_clean, load_json, log, now, save_json  # noqa: E402
 
 DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
 
@@ -27,6 +27,17 @@ def first_sentence(text: str, max_words: int = 28) -> str:
     if len(words) < 6:
         words = text.split()
     return " ".join(words[:max_words]) + ("…" if len(words) > max_words else "")
+
+
+def is_promo(title: str) -> bool:
+    """A social-media caption posing as a headline: several hashtags, or far too long."""
+    return len(re.findall(r"#\w+", title)) >= 2 or len(title.split()) > 30
+
+
+def upcoming(launches: list[dict]) -> list[dict]:
+    """Launch Library keeps a launch in its "upcoming" list for a while after lift-off: drop those."""
+    t = datetime.now(timezone.utc)
+    return [x for x in launches if x.get("net") and datetime.fromisoformat(x["net"].replace("Z", "+00:00")) > t]
 
 
 def slim(story: dict) -> dict:
@@ -95,8 +106,9 @@ SPECIALS = {
     "build_recipe": 'Return null (put 3 ideas in "ideas" instead of 2).',
     "weekend": 'Return {"title": "Weekend culture", "bullets": [4 bullets <= 20 words from input.trends about '
                'entertainment, fashion, gaming and social media]}',
-    "week_review": 'Return {"title": "The week in 10 stories", "bullets": [up to 10 bullets "<Day>: <= 14 words" '
-                   'chosen from input.week_headlines, most important first]}',
+    "week_review": 'Return {"title": "The week in 10 stories", "bullets": [10 bullets "<Day>: <= 14 words" '
+                   'chosen from input.week_headlines, most important first; use several from the same day if needed; '
+                   'fewer than 10 only if there are fewer than 10 different stories]}',
 }
 
 
@@ -122,20 +134,24 @@ def run(day: str | None = None) -> dict:
     sections = pick_sections(ranked, top, lim, drop)
 
     # social pulse: Reddit, or Hacker News + Google Trends when Reddit is blocked
-    reddit = social.get("reddit") or []
+    reddit = [r for r in social.get("reddit") or [] if is_clean(r["title"])]
     n_reddit = 6 if special == "reddit_best" else lim["reddit"]
-    hn = (social.get("hn") or {}).get("front", [])
+    hn = [h for h in (social.get("hn") or {}).get("front", []) if is_clean(h["title"])]
+    show_hn = [h for h in (social.get("hn") or {}).get("show", []) if is_clean(h["title"])]
+    github = [g for g in social.get("github") or [] if is_clean(g["name"], g["desc"])]
     pulse = {
         "reddit": reddit[:n_reddit],
         "hn": [] if reddit else hn[: (6 if special == "reddit_best" else lim["reddit"])],
-        "x": (social.get("x_india") or [])[: lim["x_trends"]],
-        "x_world": (social.get("x_world") or [])[:4],
-        "github": (social.get("github") or [])[: (5 if special == "github_deep" else lim["github"])],
-        "show_hn": (social.get("hn") or {}).get("show", [])[:3] if special == "github_deep" else [],
+        "x": [x for x in social.get("x_india") or [] if is_clean(x)][: lim["x_trends"]],
+        "x_world": [x for x in social.get("x_world") or [] if is_clean(x)][:4],
+        "github": github[: (5 if special == "github_deep" else lim["github"])],
+        "show_hn": show_hn[:3] if special == "github_deep" else [],
     }
 
-    gtrends = rss["sections"].get("google_trends", [])
-    trend_topics = [{"label": w["label"], "items": w["items"][:2]} for w in (misc.get("watchlist") or [])]
+    gtrends = [g for g in rss["sections"].get("google_trends", []) if is_clean(g["title"], g.get("news", ""))]
+    trend_topics = [{"label": w["label"], "items": ([i for i in w["items"] if not is_promo(i["title"])] or w["items"])[:2]}
+                    for w in (misc.get("watchlist") or [])]
+    launches = upcoming(space.get("launches") or [])
     platforms = pick_platforms(hist, lim["platforms"])
 
     week_headlines = [{"date": e["date"], "titles": e["top"][:4]} for e in hist.get("editions", [])[-7:]]
@@ -149,14 +165,14 @@ def run(day: str | None = None) -> dict:
                     for t in markets.get("tiles", [])],
         "gainers": markets.get("gainers", []), "losers": markets.get("losers", []),
         "ai_news": [s["title"] for s in ranked["sections"].get("tech", [])[:10]],
-        "show_hn": [h["title"] for h in (social.get("hn") or {}).get("show", [])[:8]],
+        "show_hn": [h["title"] for h in show_hn[:8]],
         "product_hunt": [i["title"] for i in rss["sections"].get("product_hunt", [])[:10]],
         "platforms_today": [{"name": p["name"], "use": p["use"]} for p in platforms],
         "trends": [{"label": t["label"], "headlines": [i["title"] for i in t["items"]]} for t in trend_topics]
                   + [{"label": "Google Trends India", "headlines": [g["title"] for g in gtrends[:8]]}],
         "business": [s["title"] for s in ranked["sections"].get("business", [])[:12]],
         "space_extra": [s["title"] for s in ranked["sections"].get("space", [])[:8]],
-        "launches": [f'{l["name"]} ({l["provider"]}, {l["net"][:10]})' for l in space.get("launches", [])[:6]],
+        "launches": [f'{l["name"]} ({l["provider"]}, {l["net"][:10]})' for l in launches[:6]],
         "github": [f'{g["name"]}: {g["desc"]}' for g in pulse["github"]],
         "week_headlines": week_headlines,
         "n_ideas": 3 if special == "build_recipe" else lim["ideas"],
@@ -180,7 +196,7 @@ def run(day: str | None = None) -> dict:
     trends = []
     for t in trend_topics:
         if t["items"]:
-            trends.append({"label": t["label"], "line": tlines.get(t["label"]) or t["items"][0]["title"],
+            trends.append({"label": t["label"], "line": tlines.get(t["label"]) or first_sentence(re.sub(r"(\s*#\w+)+\s*$", "", t["items"][0]["title"]), 20),
                            "link": t["items"][0]["link"]})
     rising = [{"title": g["title"], "traffic": g.get("traffic", ""), "news": g.get("news", "")} for g in gtrends[:6]]
 
@@ -204,11 +220,11 @@ def run(day: str | None = None) -> dict:
         "markets": {**markets, "line": (written or {}).get("market_line") or auto_market_line()},
         "top": top,
         "sections": sections,
-        "launches": space.get("launches", [])[: (4 if special == "space_deep" else 1)],
+        "launches": launches[: (4 if special == "space_deep" else 1)],
         "apod": space.get("apod") if special == "space_deep" else None,
         "trends": trends[:n_trends],
         "rising": rising[: (4 if special == "weekend" else 3)],
-        "wiki": (misc.get("wiki") or [])[:3],
+        "wiki": [w for w in misc.get("wiki") or [] if is_clean(w["title"])][:3],
         "pulse": pulse,
         "ideas": (written or {}).get("ideas", [])[: payload["n_ideas"]],
         "platforms": platforms,
@@ -217,6 +233,10 @@ def run(day: str | None = None) -> dict:
         "ai_written": bool(written),
         "gemini_calls": gem.calls_used(),
     }
+    # The model may return fewer than 10 bullets: make the title state the real number.
+    if special == "week_review" and isinstance(ed["special"], dict) and ed["special"].get("bullets"):
+        bullets = ed["special"]["bullets"][:10]
+        ed["special"] = {"title": f"The week in {len(bullets)} stories", "bullets": bullets}
     # Fallback specials that need no AI
     if not ed["special"] and special == "week_review" and week_headlines:
         ed["special"] = {"title": "The week in review",

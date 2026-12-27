@@ -41,7 +41,8 @@ def reddit(subs: list[str], per_sub: int = 3) -> list[dict]:
 
 
 def x_trends(place: str = "india", n: int = 10) -> list[str]:
-    t = get(f"https://trends24.in/{place}/").text
+    # Decode as UTF-8 ourselves: the site sends no charset, so .text guesses Latin-1 and garbles Hindi tags.
+    t = get(f"https://trends24.in/{place}/").content.decode("utf-8", errors="replace")
     names = re.findall(r'<a[^>]*href="https://(?:twitter|x)\.com/search\?q=[^"]*"[^>]*>([^<]+)</a>', t)
     seen, out = set(), []
     for nm in names:

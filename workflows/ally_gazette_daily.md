@@ -54,7 +54,7 @@ Open `.tmp/out/site/index.html` to view it. On GitHub: Actions → "Ally Gazette
 ## Budgets and limits
 - **Length:** about 900–1,100 words (2 printed A4 pages). `render_report.py` warns above 1,100. Item counts are in `config/settings.yaml → limits`. The day special *replaces* a regular slot.
 - **Gemini:** hard limit `gemini.max_calls` (default 3): 1 cluster-merge call, 1 batched write and 1 retry.
-- **Schedule:** cron `43 0 * * *` (06:13 IST). GitHub cron often starts 5–30 minutes late. Avoid scheduling on the hour.
+- **Schedule:** cron `43 0 * * *` (06:13 IST). GitHub starts it late: 18–27 Dec 2026 editions all finished between 11:10 and 12:32 IST. Avoid scheduling on the hour.
 - **GitHub disables crons** after 60 days of repo inactivity. The daily `state/history.json` commit keeps it active.
 
 ## Known source behaviour (update as you learn)
@@ -71,6 +71,13 @@ Open `.tmp/out/site/index.html` to view it. On GitHub: Actions → "Ally Gazette
   - **Indian Express returns 403 to GitHub's servers** (it works from home). It was replaced by Hindustan Times, India Today and The Print, all OK from GitHub.
   - Reddit (429/404) and NASA `DEMO_KEY` (503) fail there too, as they do from home. The fallbacks cover them.
   - Actions bumped to `checkout@v5` and `setup-python@v6`, because Node 20 is deprecated on runners.
+
+- **2026-12-27 (fixes after reading the live page):**
+  - trends24 sends no charset, so `requests` guessed Latin-1 and garbled Hindi tags. `x_trends` now decodes UTF-8 itself.
+  - Launch Library's "upcoming" list still includes launches that already happened. `compose_edition.upcoming()` drops them.
+  - Wikipedia's most-read list can include adult pages. Trend lists now skip `blocked_terms` in `config/settings.yaml`.
+  - Google News can return social captions full of hashtags as headlines. `is_promo()` skips them when there is another item.
+  - "vEen before" was TechCrunch's own typo in its feed summary, shown because Gemini had skipped that item. The prompt now asks for every item.
 
 ## Gemini notes (2026-12-09)
 - **Key format:** new AI Studio keys don't start with `AIza` and are about 53 characters. That's fine.

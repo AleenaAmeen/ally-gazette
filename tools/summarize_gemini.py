@@ -90,6 +90,10 @@ WRITE_INSTRUCTIONS = """You are the editor of "Ally Gazette", a crisp daily brie
 who follows AI, tech, markets, gold, geopolitics/war, space and culture. Write in plain, neutral, factual
 English. Never invent facts beyond the given headlines/snippets; if unsure, stay general. No clickbait.
 
+"items" must contain one entry for EVERY id in top_stories and in every section, each with a headline and a summary.
+"trends" must contain one entry for EVERY label in input.trends, with the label copied exactly.
+Fix obvious typos from the snippets in your own text.
+
 Return ONLY JSON with this shape:
 {
  "items": {"<id>": {"headline": "<= 12 words, rewritten clearly", "summary": "<= 25 words", "why": "<= 14 words: why it matters (only for top stories, else empty)"}},

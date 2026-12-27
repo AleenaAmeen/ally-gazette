@@ -37,6 +37,9 @@ limits:
   ideas: 2
   platforms: 2
 
+# Trend lists (Wikipedia, Google Trends, X, Hacker News, GitHub, Reddit) skip items containing these whole words
+blocked_terms: [xxx, porn, porno, pornography, pornhub, xvideos, xnxx, xhamster, onlyfans, hentai, nude, nudes, "sex tape", "sex video"]
+
 # Clustering: titles with similarity >= this are the same story
 cluster_threshold: 62
 

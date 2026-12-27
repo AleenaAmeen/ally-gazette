@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import re
 import threading
 import time
 from datetime import datetime
@@ -45,6 +46,15 @@ TZ = ZoneInfo(SETTINGS.get("timezone", "Asia/Kolkata"))
 
 def now() -> datetime:
     return datetime.now(TZ)
+
+
+_blocked = SETTINGS.get("blocked_terms") or []
+_BLOCKED_RE = re.compile(r"(?<![a-z0-9])(?:" + "|".join(map(re.escape, _blocked)) + r")(?![a-z0-9])", re.I) if _blocked else None
+
+
+def is_clean(*texts: str) -> bool:
+    """False if any text contains a whole word from settings.blocked_terms."""
+    return not (_BLOCKED_RE and any(_BLOCKED_RE.search(t or "") for t in texts))
 
 
 def session() -> requests.Session:

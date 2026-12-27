@@ -189,10 +189,10 @@ footer{margin-top:22px;border-top:3px double var(--ink);padding-top:8px;font-siz
     <h2 class="sec">📈 Markets & gold <small>{{ e.markets.tiles[0].asof if e.markets.tiles else '' }}</small></h2>
     {% if e.markets.line %}<p style="margin:0 0 8px">{{ e.markets.line }}</p>{% endif %}
     {% if gold_svg %}<div class="chart" id="goldchart"><div class="small">Gold, ₹ per 10 g · international spot equivalent (excl. duty & GST)</div>{{ gold_svg|safe }}<div class="tt"></div></div>{% endif %}
-    {% if e.markets.gainers %}
+    {% if e.markets.gainers or e.markets.losers %}
     <div class="movers">
-      <div><div class="small"><b>Nifty gainers</b></div>{% for m in e.markets.gainers %}<div>{{ m.symbol }} <span class="up">▲ {{ '%.2f'|format(m.change_pct) }}%</span></div>{% endfor %}</div>
-      <div><div class="small"><b>Nifty losers</b></div>{% for m in e.markets.losers %}<div>{{ m.symbol }} <span class="down">▼ {{ '%.2f'|format(m.change_pct|abs) }}%</span></div>{% endfor %}</div>
+      <div><div class="small"><b>Nifty gainers</b></div>{% for m in e.markets.gainers %}<div>{{ m.symbol }} <span class="up">▲ {{ '%.2f'|format(m.change_pct) }}%</span></div>{% else %}<div class="small">None today</div>{% endfor %}</div>
+      <div><div class="small"><b>Nifty losers</b></div>{% for m in e.markets.losers %}<div>{{ m.symbol }} <span class="down">▼ {{ '%.2f'|format(m.change_pct|abs) }}%</span></div>{% else %}<div class="small">None today</div>{% endfor %}</div>
     </div>
     {% endif %}
     {% if e.special and e.edition.special == 'markets_week' %}{{ special_block(e.special)|safe }}{% endif %}
@@ -261,7 +261,8 @@ footer{margin-top:22px;border-top:3px double var(--ink);padding-top:8px;font-siz
 function flip(){const r=document.documentElement;const dark=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=dark?'light':'dark';try{localStorage.setItem('ag-theme',r.dataset.theme)}catch(e){}}
 try{const t=localStorage.getItem('ag-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}
 document.querySelectorAll('[data-net]').forEach(el=>{const d=new Date(el.dataset.net);const h=(d-Date.now())/36e5;
-  el.textContent=d.toLocaleString('en-IN',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+(h>0?` (in ${h<48?Math.round(h)+'h':Math.round(h/24)+'d'})`:'')});
+  el.textContent=d.toLocaleString('en-IN',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})+(h>0?` (in ${h<48?Math.round(h)+'h':Math.round(h/24)+'d'})`:'');
+  if(h<=0){const b=el.parentElement.querySelector('b');if(b)b.textContent='Was due:'}});
 const gc=document.getElementById('goldchart');
 if(gc){const tt=gc.querySelector('.tt');const svg=gc.querySelector('svg');const pts=[...svg.querySelectorAll('[data-v]')];const dot=svg.querySelector('#gdot');const cross=svg.querySelector('#gx');
   svg.addEventListener('mousemove',ev=>{const b=svg.getBoundingClientRect();const x=(ev.clientX-b.left)*svg.viewBox.baseVal.width/b.width;
