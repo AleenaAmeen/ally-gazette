@@ -1,74 +1,74 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-27",
-  "date_long": "Sunday, 27 December 2026",
-  "edition": "Sunday Review",
+  "date": "2026-12-28",
+  "date_long": "Monday, 28 December 2026",
+  "edition": "Market Monday",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "27 Dec 2026, 12:01 IST",
+  "generated": "28 Dec 2026, 12:52 IST",
   "weather": {
     "city": "Hyderabad",
-    "temp": 22,
-    "desc": "Overcast",
-    "max": 24,
-    "min": 20,
-    "rain": 16
+    "temp": 28,
+    "desc": "Mostly clear",
+    "max": 28,
+    "min": 18,
+    "rain": 2
   },
   "headlines": [
     {
-      "title": "Hezbollah military commander killed in Israeli strike",
-      "outlets": 4,
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      "title": "Ousted Bangladesh PM Sheikh Hasina arrives at India border for return",
+      "outlets": 8,
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss"
     },
     {
-      "title": "Nine killed in highway crash returning from Tirupati",
-      "outlets": 4,
-      "link": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece"
-    },
-    {
-      "title": "Ten Assam workers killed in Meghalaya mine blast",
-      "outlets": 4,
-      "link": "https://www.siasat.com/meghalaya-mine-blast-autopsy-of-8-workers-in-assam-on-saturday-3608294/"
-    },
-    {
-      "title": "Unrest grows in Bangladesh border town ahead of Hasina return",
+      "title": "Student List candidate Radomir Saičić wins Serbia's presidential election",
       "outlets": 5,
-      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Bengal mine rescue enters 14th day with 20 trapped",
+      "title": "Bengal mine blast rescue operations enter 15th day with 20 trapped",
+      "outlets": 4,
+      "link": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-15th-day-on-december-28-2026-rescue-operations/article71863860.ece"
+    },
+    {
+      "title": "Parliament Winter Session Day 5 features discussions on tribal issues",
       "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/west-bengal/asansol-bengal-mine-blast-14th-day-updates/article71861302.ece"
+      "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece"
+    },
+    {
+      "title": "Singapore charges Megaspeed in first case linked to Nvidia chip scandal",
+      "outlets": 3,
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "hyderabad": [
-    "Annual report 2026: Telangana records 3,524 NDPS cases, 7,577 arrests up to December 10; 617 students booked in drug cases",
-    "Security officer part of Zimbabwean delegation found dead at Hyderabad hotel",
-    "Telangana reports no new Nipah case on Saturday"
+    "HYDERABAD - 28-12-2026",
+    "Medipally aims to become Telangana’s first drug-free village",
+    "Hyderabad, Cyberabad book 271 drunk-driving cases; 47 caught between 6 a.m. and 6 p.m."
   ],
   "markets": {
     "Nifty 50": {
-      "value": "25,280",
-      "change_pct": -0.96
+      "value": "25,299",
+      "change_pct": 0.07
     },
     "Sensex": {
-      "value": "82,179",
-      "change_pct": -0.95
+      "value": "82,293",
+      "change_pct": 0.14
     },
     "Gold ₹/10g": {
-      "value": "₹108,860",
-      "change_pct": 0.89
+      "value": "₹108,598",
+      "change_pct": -0.24
     },
     "USD/INR": {
-      "value": "₹92.93",
-      "change_pct": 0.09
+      "value": "₹93.42",
+      "change_pct": 0.61
     },
     "S&P 500": {
       "value": "7,431",
       "change_pct": 0.71
     },
     "Bitcoin": {
-      "value": "$49,218",
-      "change_pct": -1.28
+      "value": "$47,713",
+      "change_pct": -3.09
     }
   }
 }
