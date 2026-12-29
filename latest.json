@@ -1,74 +1,74 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-28",
-  "date_long": "Monday, 28 December 2026",
-  "edition": "Market Monday",
+  "date": "2026-12-29",
+  "date_long": "Tuesday, 29 December 2026",
+  "edition": "Space Tuesday",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "28 Dec 2026, 12:52 IST",
+  "generated": "29 Dec 2026, 13:10 IST",
   "weather": {
     "city": "Hyderabad",
-    "temp": 28,
-    "desc": "Mostly clear",
-    "max": 28,
-    "min": 18,
+    "temp": 29,
+    "desc": "Clear",
+    "max": 30,
+    "min": 20,
     "rain": 2
   },
   "headlines": [
     {
-      "title": "Ousted Bangladesh PM Sheikh Hasina arrives at India border for return",
-      "outlets": 8,
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss"
-    },
-    {
-      "title": "Student List candidate Radomir Saičić wins Serbia's presidential election",
-      "outlets": 5,
-      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Bengal mine blast rescue operations enter 15th day with 20 trapped",
+      "title": "India calls for restraint and dialogue following US strikes in Cuba",
       "outlets": 4,
-      "link": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-15th-day-on-december-28-2026-rescue-operations/article71863860.ece"
+      "link": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece"
     },
     {
-      "title": "Parliament Winter Session Day 5 features discussions on tribal issues",
-      "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece"
+      "title": "Telangana RTC deploys 7,308 special buses for Sankranti rush",
+      "outlets": 4,
+      "link": "https://www.thehindu.com/news/national/telangana/telangana-rtc-announces-7308-special-buses-in-view-of-sankranti-rush/article71865981.ece"
     },
     {
-      "title": "Singapore charges Megaspeed in first case linked to Nvidia chip scandal",
+      "title": "Over 2,600 kg of plastic waste cleared from Sabarimala routes",
       "outlets": 3,
-      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.thehindu.com/news/national/kerala/over-2648-kg-of-plastic-waste-collected-from-sabarimala-trekking-routes-this-pilgrimage-season/article71867744.ece"
+    },
+    {
+      "title": "KTR challenges CM Revanth to lie detector test in oocyte case",
+      "outlets": 3,
+      "link": "https://www.thehindu.com/news/national/telangana/telangana-oocyte-case-ktr-challenges-cm-revanth-to-lie-detector-test/article71867613.ece"
+    },
+    {
+      "title": "Indian seafarer killed in drone strike on vessel near UAE",
+      "outlets": 3,
+      "link": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece"
     }
   ],
   "hyderabad": [
-    "HYDERABAD - 28-12-2026",
-    "Medipally aims to become Telangana’s first drug-free village",
-    "Hyderabad, Cyberabad book 271 drunk-driving cases; 47 caught between 6 a.m. and 6 p.m."
+    "Hyderabad voter list includes 10 electors aged over 120",
+    "Gold rates steady across major cities and bullion dealers",
+    "AR constable linked to Priya case dies by suicide in Hyderabad"
   ],
   "markets": {
     "Nifty 50": {
-      "value": "25,299",
-      "change_pct": 0.07
+      "value": "25,199",
+      "change_pct": -0.75
     },
     "Sensex": {
-      "value": "82,293",
-      "change_pct": 0.14
+      "value": "81,997",
+      "change_pct": -0.63
     },
     "Gold ₹/10g": {
-      "value": "₹108,598",
-      "change_pct": -0.24
+      "value": "₹109,226",
+      "change_pct": 1.56
     },
     "USD/INR": {
-      "value": "₹93.42",
-      "change_pct": 0.61
-    },
-    "S&P 500": {
-      "value": "7,431",
+      "value": "₹93.50",
       "change_pct": 0.71
     },
+    "S&P 500": {
+      "value": "7,419",
+      "change_pct": -0.16
+    },
     "Bitcoin": {
-      "value": "$47,713",
-      "change_pct": -3.09
+      "value": "$48,763",
+      "change_pct": -0.41
     }
   }
 }
