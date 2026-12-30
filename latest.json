@@ -1,74 +1,74 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-29",
-  "date_long": "Tuesday, 29 December 2026",
-  "edition": "Space Tuesday",
+  "date": "2026-12-30",
+  "date_long": "Wednesday, 30 December 2026",
+  "edition": "Reddit Wednesday",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "29 Dec 2026, 13:10 IST",
+  "generated": "30 Dec 2026, 12:44 IST",
   "weather": {
     "city": "Hyderabad",
     "temp": 29,
     "desc": "Clear",
     "max": 30,
-    "min": 20,
+    "min": 21,
     "rain": 2
   },
   "headlines": [
     {
-      "title": "India calls for restraint and dialogue following US strikes in Cuba",
-      "outlets": 4,
-      "link": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece"
+      "title": "Telangana opposes delimitation by the Centre as CM moves resolution seeking its roll back",
+      "outlets": 6,
+      "link": "https://www.thehindu.com/news/national/telangana/telangana-assembly-adopts-resolution-against-centres-delimitation-legislation/article71871452.ece"
     },
     {
-      "title": "Telangana RTC deploys 7,308 special buses for Sankranti rush",
-      "outlets": 4,
-      "link": "https://www.thehindu.com/news/national/telangana/telangana-rtc-announces-7308-special-buses-in-view-of-sankranti-rush/article71865981.ece"
-    },
-    {
-      "title": "Over 2,600 kg of plastic waste cleared from Sabarimala routes",
+      "title": "Senior diplomat Pavan Kapoor assumes charge as new foreign secretary",
       "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/kerala/over-2648-kg-of-plastic-waste-collected-from-sabarimala-trekking-routes-this-pilgrimage-season/article71867744.ece"
+      "link": "https://www.hindustantimes.com/india-news/pavan-kapoor-assumes-charge-as-india-new-foreign-secretary-mea-senior-diplomat-101798612894468.html"
     },
     {
-      "title": "KTR challenges CM Revanth to lie detector test in oocyte case",
+      "title": "Maldivian presidential aide says denied entry to India, held at Chennai airport for six hours",
       "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/telangana/telangana-oocyte-case-ktr-challenges-cm-revanth-to-lie-detector-test/article71867613.ece"
+      "link": "https://www.thehindu.com/news/national/maldivian-presidential-aide-says-denied-entry-to-india-held-at-chennai-airport-for-six-hours/article71870221.ece"
     },
     {
-      "title": "Indian seafarer killed in drone strike on vessel near UAE",
+      "title": "India remains committed to Kim Davy's extradition: MEA",
       "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/indian-seafarer-killed-in-antiagua-and-barbuda-flagged-mv-ocean-freedom-ship-attack/article71867527.ece"
+      "link": "https://www.thehindu.com/news/national/india-remains-committed-to-kim-davys-extradition-mea/article71870246.ece"
+    },
+    {
+      "title": "Astronauts complete spacewalk to repair ISS cooling system",
+      "outlets": 3,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss"
     }
   ],
   "hyderabad": [
-    "Hyderabad voter list includes 10 electors aged over 120",
-    "Gold rates steady across major cities and bullion dealers",
-    "AR constable linked to Priya case dies by suicide in Hyderabad"
+    "Telangana EVs | Govt extends 100% tax exemption for electric vehicles till end of 2027",
+    "Telangana assembly rejected delimitation law providing for 50 percent increase in seats",
+    "Telangana government to restore State museum with ₹27 crore"
   ],
   "markets": {
     "Nifty 50": {
-      "value": "25,199",
-      "change_pct": -0.75
+      "value": "25,162",
+      "change_pct": -0.45
     },
     "Sensex": {
-      "value": "81,997",
-      "change_pct": -0.63
+      "value": "82,028",
+      "change_pct": -0.19
     },
     "Gold ₹/10g": {
-      "value": "₹109,226",
-      "change_pct": 1.56
+      "value": "₹107,719",
+      "change_pct": 0.54
     },
     "USD/INR": {
-      "value": "₹93.50",
-      "change_pct": 0.71
+      "value": "₹93.64",
+      "change_pct": 0.15
     },
     "S&P 500": {
-      "value": "7,419",
-      "change_pct": -0.16
+      "value": "7,393",
+      "change_pct": -0.34
     },
     "Bitcoin": {
-      "value": "$48,763",
-      "change_pct": -0.41
+      "value": "$48,635",
+      "change_pct": -0.67
     }
   }
 }
