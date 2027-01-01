@@ -1,74 +1,74 @@
 {
   "title": "Ally Gazette",
-  "date": "2026-12-31",
-  "date_long": "Thursday, 31 December 2026",
-  "edition": "Dev Thursday",
+  "date": "2027-01-01",
+  "date_long": "Friday, 01 January 2027",
+  "edition": "Build Friday",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "31 Dec 2026, 12:48 IST",
+  "generated": "01 Jan 2027, 13:08 IST",
   "weather": {
     "city": "Hyderabad",
     "temp": 29,
-    "desc": "Clear",
-    "max": 30,
-    "min": 21,
+    "desc": "Partly cloudy",
+    "max": 29,
+    "min": 20,
     "rain": 0
   },
   "headlines": [
     {
-      "title": "New year ceasefire between Russia and Ukraine appears to hold",
-      "outlets": 3,
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      "title": "Avalanche Buries Kashmir Village, Leaving at Least 60 Dead",
+      "outlets": 7,
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Congress calls Fifth Delimitation Commission a pre-cooked exercise",
-      "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece"
+      "title": "Two Indian Seafarers Missing After Tanker Attack in Strait of Hormuz",
+      "outlets": 5,
+      "link": "https://www.thehindu.com/news/national/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz/article71877866.ece"
     },
     {
-      "title": "Civil services aspirant dies after setting himself on fire in Hyderabad",
-      "outlets": 3,
-      "link": "https://www.hindustantimes.com/india-news/civil-services-aspirant-sets-himself-on-fire-near-dgp-office-in-hyderabad-dies-101798697834987.html"
+      "title": "Trump Raises US Auto Tariffs on Canada to 35 Percent",
+      "outlets": 4,
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "title": "Mysuru cop suspended for singing during Hanuman Jayanti duty",
+      "title": "Tamil Nadu Seeks ₹8,000 Crore Central Aid for Drought Relief",
       "outlets": 3,
-      "link": "https://www.siasat.com/mysuru-cop-suspended-for-singing-devotional-song-at-hanuman-jayanti-duty-3610718/"
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-drought-relief-cm-vijay-writes-to-pm-modi-seeking-8000-crore-central-aid-in-first-phase/article71879048.ece"
     },
     {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "title": "Samajwadi Party May Offer Congress Extra Seats for UP Polls",
       "outlets": 3,
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.hindustantimes.com/india-news/samajwadi-party-may-offer-10-12-more-seats-to-congress-in-48-hours-for-up-2027-polls-101798766751185.html"
     }
   ],
   "hyderabad": [
-    "Telangana HC to pronounce orders in Shailima’s plea",
-    "Gold Rate Today: Check prices in Hyderabad and other cities",
-    "Prathmesh Rathod's fifty powers Falcon Risers Hyderabad in ISPL"
+    "Justice Tapabrata Chakraborty Appointed Telangana High Court Chief Justice",
+    "Lookout Circular Issued Against Kalvakuntla Shailima in Oocyte Case",
+    "Hyderabad Police Bust Four Drug Networks, Arresting 18 Suspects"
   ],
   "markets": {
     "Nifty 50": {
-      "value": "25,124",
-      "change_pct": 0.18
+      "value": "25,303",
+      "change_pct": -0.03
     },
     "Sensex": {
-      "value": "81,480",
-      "change_pct": -0.08
+      "value": "82,333",
+      "change_pct": 0.1
     },
     "Gold ₹/10g": {
-      "value": "₹107,954",
-      "change_pct": 1.55
+      "value": "₹108,330",
+      "change_pct": 1.9
     },
     "USD/INR": {
-      "value": "₹93.75",
-      "change_pct": 0.2
+      "value": "₹93.69",
+      "change_pct": 0.01
     },
     "S&P 500": {
-      "value": "7,331",
-      "change_pct": -0.84
+      "value": "7,266",
+      "change_pct": -0.9
     },
     "Bitcoin": {
-      "value": "$50,947",
-      "change_pct": 2.02
+      "value": "$49,288",
+      "change_pct": -0.07
     }
   }
 }
