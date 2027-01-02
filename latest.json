@@ -1,74 +1,74 @@
 {
   "title": "Ally Gazette",
-  "date": "2027-01-01",
-  "date_long": "Friday, 01 January 2027",
-  "edition": "Build Friday",
+  "date": "2027-01-02",
+  "date_long": "Saturday, 02 January 2027",
+  "edition": "Weekend Saturday",
   "url": "https://aleenaameen.github.io/ally-gazette/",
-  "generated": "01 Jan 2027, 13:08 IST",
+  "generated": "02 Jan 2027, 12:33 IST",
   "weather": {
     "city": "Hyderabad",
-    "temp": 29,
-    "desc": "Partly cloudy",
+    "temp": 28,
+    "desc": "Clear",
     "max": 29,
     "min": 20,
     "rain": 0
   },
   "headlines": [
     {
-      "title": "Avalanche Buries Kashmir Village, Leaving at Least 60 Dead",
-      "outlets": 7,
-      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "title": "Two Indian Seafarers Missing After Tanker Attack in Strait of Hormuz",
-      "outlets": 5,
-      "link": "https://www.thehindu.com/news/national/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz/article71877866.ece"
-    },
-    {
-      "title": "Trump Raises US Auto Tariffs on Canada to 35 Percent",
+      "title": "NHRC orders probe into alleged illegal human egg harvesting in Telangana",
       "outlets": 4,
-      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.hindustantimes.com/india-news/nhrc-orders-probe-into-alleged-illegal-human-egg-harvesting-case-in-telangana-101798870966265.html"
     },
     {
-      "title": "Tamil Nadu Seeks ₹8,000 Crore Central Aid for Drought Relief",
-      "outlets": 3,
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-drought-relief-cm-vijay-writes-to-pm-modi-seeking-8000-crore-central-aid-in-first-phase/article71879048.ece"
+      "title": "Indian national killed after missile debris hits Dubai building",
+      "outlets": 4,
+      "link": "https://www.siasat.com/indian-killed-after-debris-falls-on-building-in-dubai-3612066/"
     },
     {
-      "title": "Samajwadi Party May Offer Congress Extra Seats for UP Polls",
+      "title": "Army intensifies search operations in avalanche-hit Gurez Valley",
       "outlets": 3,
-      "link": "https://www.hindustantimes.com/india-news/samajwadi-party-may-offer-10-12-more-seats-to-congress-in-48-hours-for-up-2027-polls-101798766751185.html"
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/army-intensifies-rescue-operations-in-avalanche-hit-gurez-valley-in-jk/article71882716.ece"
+    },
+    {
+      "title": "West Asia tensions disrupt international flights for Indian carriers",
+      "outlets": 3,
+      "link": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece"
+    },
+    {
+      "title": "ED attaches ₹37 crore in Arunachal fisheries department fund scam",
+      "outlets": 3,
+      "link": "https://www.thehindu.com/news/national/arunachal-pradesh/arunachal-pradesh-ed-attaches-nearly-37-crore-assets-in-fisheries-department-fund-scam/article71882727.ece"
     }
   ],
   "hyderabad": [
-    "Justice Tapabrata Chakraborty Appointed Telangana High Court Chief Justice",
-    "Lookout Circular Issued Against Kalvakuntla Shailima in Oocyte Case",
-    "Hyderabad Police Bust Four Drug Networks, Arresting 18 Suspects"
+    "NHRC seeks reports on Hyderabad egg-harvesting racket",
+    "Chevuru Hari Kiran appointed new GHMC Commissioner",
+    "Telangana records ₹701 crore liquor sales rush over two days"
   ],
   "markets": {
     "Nifty 50": {
-      "value": "25,303",
-      "change_pct": -0.03
+      "value": "25,276",
+      "change_pct": -0.14
     },
     "Sensex": {
-      "value": "82,333",
-      "change_pct": 0.1
+      "value": "82,155",
+      "change_pct": -0.12
     },
     "Gold ₹/10g": {
       "value": "₹108,330",
       "change_pct": 1.9
     },
     "USD/INR": {
-      "value": "₹93.69",
-      "change_pct": 0.01
+      "value": "₹93.55",
+      "change_pct": -0.14
     },
     "S&P 500": {
       "value": "7,266",
       "change_pct": -0.9
     },
     "Bitcoin": {
-      "value": "$49,288",
-      "change_pct": -0.07
+      "value": "$46,881",
+      "change_pct": -4.95
     }
   }
 }
